@@ -1,0 +1,1486 @@
+{
+  "total_chapters": 185,
+  "total_words": 5752,
+  "chapters": [
+    {
+      "id": "ch01",
+      "chapter": 1,
+      "title": "04 Core Nouns",
+      "tier": 1,
+      "file": "04_core_nouns.json",
+      "word_count": 288
+    },
+    {
+      "id": "ch02",
+      "chapter": 2,
+      "title": "Tier A Batch 1",
+      "tier": 2,
+      "file": "05_tierA_batch_01.json",
+      "word_count": 30
+    },
+    {
+      "id": "ch03",
+      "chapter": 3,
+      "title": "Tier A Batch 2",
+      "tier": 2,
+      "file": "05_tierA_batch_02.json",
+      "word_count": 30
+    },
+    {
+      "id": "ch04",
+      "chapter": 4,
+      "title": "Tier A Batch 3",
+      "tier": 2,
+      "file": "05_tierA_batch_03.json",
+      "word_count": 30
+    },
+    {
+      "id": "ch05",
+      "chapter": 5,
+      "title": "Tier A Batch 4",
+      "tier": 2,
+      "file": "05_tierA_batch_04.json",
+      "word_count": 30
+    },
+    {
+      "id": "ch06",
+      "chapter": 6,
+      "title": "Tier A Batch 5",
+      "tier": 2,
+      "file": "05_tierA_batch_05.json",
+      "word_count": 30
+    },
+    {
+      "id": "ch07",
+      "chapter": 7,
+      "title": "Tier A Batch 6",
+      "tier": 2,
+      "file": "05_tierA_batch_06.json",
+      "word_count": 30
+    },
+    {
+      "id": "ch08",
+      "chapter": 8,
+      "title": "Tier A Batch 7",
+      "tier": 2,
+      "file": "05_tierA_batch_07.json",
+      "word_count": 30
+    },
+    {
+      "id": "ch09",
+      "chapter": 9,
+      "title": "Tier A Batch 8",
+      "tier": 2,
+      "file": "05_tierA_batch_08.json",
+      "word_count": 30
+    },
+    {
+      "id": "ch10",
+      "chapter": 10,
+      "title": "Tier A Batch 9",
+      "tier": 2,
+      "file": "05_tierA_batch_09.json",
+      "word_count": 30
+    },
+    {
+      "id": "ch11",
+      "chapter": 11,
+      "title": "Tier A Batch 10",
+      "tier": 2,
+      "file": "05_tierA_batch_10.json",
+      "word_count": 30
+    },
+    {
+      "id": "ch12",
+      "chapter": 12,
+      "title": "Tier A Batch 11",
+      "tier": 2,
+      "file": "05_tierA_batch_11.json",
+      "word_count": 30
+    },
+    {
+      "id": "ch13",
+      "chapter": 13,
+      "title": "Tier A Batch 12",
+      "tier": 2,
+      "file": "05_tierA_batch_12.json",
+      "word_count": 30
+    },
+    {
+      "id": "ch14",
+      "chapter": 14,
+      "title": "Tier A Batch 13",
+      "tier": 2,
+      "file": "05_tierA_batch_13.json",
+      "word_count": 30
+    },
+    {
+      "id": "ch15",
+      "chapter": 15,
+      "title": "Tier A Batch 14",
+      "tier": 2,
+      "file": "05_tierA_batch_14.json",
+      "word_count": 30
+    },
+    {
+      "id": "ch16",
+      "chapter": 16,
+      "title": "Tier A Batch 15",
+      "tier": 2,
+      "file": "05_tierA_batch_15.json",
+      "word_count": 30
+    },
+    {
+      "id": "ch17",
+      "chapter": 17,
+      "title": "Tier A Batch 16",
+      "tier": 2,
+      "file": "05_tierA_batch_16.json",
+      "word_count": 30
+    },
+    {
+      "id": "ch18",
+      "chapter": 18,
+      "title": "Tier A Batch 17",
+      "tier": 2,
+      "file": "05_tierA_batch_17.json",
+      "word_count": 30
+    },
+    {
+      "id": "ch19",
+      "chapter": 19,
+      "title": "Tier A Batch 18",
+      "tier": 2,
+      "file": "05_tierA_batch_18.json",
+      "word_count": 30
+    },
+    {
+      "id": "ch20",
+      "chapter": 20,
+      "title": "Tier A Batch 19",
+      "tier": 2,
+      "file": "05_tierA_batch_19.json",
+      "word_count": 30
+    },
+    {
+      "id": "ch21",
+      "chapter": 21,
+      "title": "Tier A Batch 20",
+      "tier": 2,
+      "file": "05_tierA_batch_20.json",
+      "word_count": 30
+    },
+    {
+      "id": "ch22",
+      "chapter": 22,
+      "title": "Tier A Batch 21",
+      "tier": 2,
+      "file": "05_tierA_batch_21.json",
+      "word_count": 30
+    },
+    {
+      "id": "ch23",
+      "chapter": 23,
+      "title": "Tier A Batch 22",
+      "tier": 2,
+      "file": "05_tierA_batch_22.json",
+      "word_count": 30
+    },
+    {
+      "id": "ch24",
+      "chapter": 24,
+      "title": "Tier A Batch 23",
+      "tier": 2,
+      "file": "05_tierA_batch_23.json",
+      "word_count": 11
+    },
+    {
+      "id": "ch25",
+      "chapter": 25,
+      "title": "Tier B Batch 1",
+      "tier": 3,
+      "file": "06_tierB_batch_01.json",
+      "word_count": 30
+    },
+    {
+      "id": "ch26",
+      "chapter": 26,
+      "title": "Tier B Batch 2",
+      "tier": 3,
+      "file": "06_tierB_batch_02.json",
+      "word_count": 30
+    },
+    {
+      "id": "ch27",
+      "chapter": 27,
+      "title": "Tier B Batch 3",
+      "tier": 3,
+      "file": "06_tierB_batch_03.json",
+      "word_count": 30
+    },
+    {
+      "id": "ch28",
+      "chapter": 28,
+      "title": "Tier B Batch 4",
+      "tier": 3,
+      "file": "06_tierB_batch_04.json",
+      "word_count": 30
+    },
+    {
+      "id": "ch29",
+      "chapter": 29,
+      "title": "Tier B Batch 5",
+      "tier": 3,
+      "file": "06_tierB_batch_05.json",
+      "word_count": 30
+    },
+    {
+      "id": "ch30",
+      "chapter": 30,
+      "title": "Tier B Batch 6",
+      "tier": 3,
+      "file": "06_tierB_batch_06.json",
+      "word_count": 30
+    },
+    {
+      "id": "ch31",
+      "chapter": 31,
+      "title": "Tier B Batch 7",
+      "tier": 3,
+      "file": "06_tierB_batch_07.json",
+      "word_count": 30
+    },
+    {
+      "id": "ch32",
+      "chapter": 32,
+      "title": "Tier B Batch 8",
+      "tier": 3,
+      "file": "06_tierB_batch_08.json",
+      "word_count": 30
+    },
+    {
+      "id": "ch33",
+      "chapter": 33,
+      "title": "Tier B Batch 9",
+      "tier": 3,
+      "file": "06_tierB_batch_09.json",
+      "word_count": 30
+    },
+    {
+      "id": "ch34",
+      "chapter": 34,
+      "title": "Tier B Batch 10",
+      "tier": 3,
+      "file": "06_tierB_batch_10.json",
+      "word_count": 30
+    },
+    {
+      "id": "ch35",
+      "chapter": 35,
+      "title": "Tier B Batch 11",
+      "tier": 3,
+      "file": "06_tierB_batch_11.json",
+      "word_count": 30
+    },
+    {
+      "id": "ch36",
+      "chapter": 36,
+      "title": "Tier B Batch 12",
+      "tier": 3,
+      "file": "06_tierB_batch_12.json",
+      "word_count": 30
+    },
+    {
+      "id": "ch37",
+      "chapter": 37,
+      "title": "Tier B Batch 13",
+      "tier": 3,
+      "file": "06_tierB_batch_13.json",
+      "word_count": 30
+    },
+    {
+      "id": "ch38",
+      "chapter": 38,
+      "title": "Tier B Batch 14",
+      "tier": 3,
+      "file": "06_tierB_batch_14.json",
+      "word_count": 30
+    },
+    {
+      "id": "ch39",
+      "chapter": 39,
+      "title": "Tier B Batch 15",
+      "tier": 3,
+      "file": "06_tierB_batch_15.json",
+      "word_count": 30
+    },
+    {
+      "id": "ch40",
+      "chapter": 40,
+      "title": "Tier B Batch 16",
+      "tier": 3,
+      "file": "06_tierB_batch_16.json",
+      "word_count": 30
+    },
+    {
+      "id": "ch41",
+      "chapter": 41,
+      "title": "Tier B Batch 17",
+      "tier": 3,
+      "file": "06_tierB_batch_17.json",
+      "word_count": 30
+    },
+    {
+      "id": "ch42",
+      "chapter": 42,
+      "title": "Tier B Batch 18",
+      "tier": 3,
+      "file": "06_tierB_batch_18.json",
+      "word_count": 30
+    },
+    {
+      "id": "ch43",
+      "chapter": 43,
+      "title": "Tier B Batch 19",
+      "tier": 3,
+      "file": "06_tierB_batch_19.json",
+      "word_count": 30
+    },
+    {
+      "id": "ch44",
+      "chapter": 44,
+      "title": "Tier B Batch 20",
+      "tier": 3,
+      "file": "06_tierB_batch_20.json",
+      "word_count": 30
+    },
+    {
+      "id": "ch45",
+      "chapter": 45,
+      "title": "Tier B Batch 21",
+      "tier": 3,
+      "file": "06_tierB_batch_21.json",
+      "word_count": 30
+    },
+    {
+      "id": "ch46",
+      "chapter": 46,
+      "title": "Tier B Batch 22",
+      "tier": 3,
+      "file": "06_tierB_batch_22.json",
+      "word_count": 30
+    },
+    {
+      "id": "ch47",
+      "chapter": 47,
+      "title": "Tier B Batch 23",
+      "tier": 3,
+      "file": "06_tierB_batch_23.json",
+      "word_count": 30
+    },
+    {
+      "id": "ch48",
+      "chapter": 48,
+      "title": "Tier B Batch 24",
+      "tier": 3,
+      "file": "06_tierB_batch_24.json",
+      "word_count": 30
+    },
+    {
+      "id": "ch49",
+      "chapter": 49,
+      "title": "Tier B Batch 25",
+      "tier": 3,
+      "file": "06_tierB_batch_25.json",
+      "word_count": 30
+    },
+    {
+      "id": "ch50",
+      "chapter": 50,
+      "title": "Tier B Batch 26",
+      "tier": 3,
+      "file": "06_tierB_batch_26.json",
+      "word_count": 30
+    },
+    {
+      "id": "ch51",
+      "chapter": 51,
+      "title": "Tier B Batch 27",
+      "tier": 3,
+      "file": "06_tierB_batch_27.json",
+      "word_count": 30
+    },
+    {
+      "id": "ch52",
+      "chapter": 52,
+      "title": "Tier B Batch 28",
+      "tier": 3,
+      "file": "06_tierB_batch_28.json",
+      "word_count": 30
+    },
+    {
+      "id": "ch53",
+      "chapter": 53,
+      "title": "Tier B Batch 29",
+      "tier": 3,
+      "file": "06_tierB_batch_29.json",
+      "word_count": 30
+    },
+    {
+      "id": "ch54",
+      "chapter": 54,
+      "title": "Tier B Batch 30",
+      "tier": 3,
+      "file": "06_tierB_batch_30.json",
+      "word_count": 30
+    },
+    {
+      "id": "ch55",
+      "chapter": 55,
+      "title": "Tier B Batch 31",
+      "tier": 3,
+      "file": "06_tierB_batch_31.json",
+      "word_count": 30
+    },
+    {
+      "id": "ch56",
+      "chapter": 56,
+      "title": "Tier B Batch 32",
+      "tier": 3,
+      "file": "06_tierB_batch_32.json",
+      "word_count": 30
+    },
+    {
+      "id": "ch57",
+      "chapter": 57,
+      "title": "Tier B Batch 33",
+      "tier": 3,
+      "file": "06_tierB_batch_33.json",
+      "word_count": 30
+    },
+    {
+      "id": "ch58",
+      "chapter": 58,
+      "title": "Tier B Batch 34",
+      "tier": 3,
+      "file": "06_tierB_batch_34.json",
+      "word_count": 30
+    },
+    {
+      "id": "ch59",
+      "chapter": 59,
+      "title": "Tier B Batch 35",
+      "tier": 3,
+      "file": "06_tierB_batch_35.json",
+      "word_count": 30
+    },
+    {
+      "id": "ch60",
+      "chapter": 60,
+      "title": "Tier B Batch 36",
+      "tier": 3,
+      "file": "06_tierB_batch_36.json",
+      "word_count": 30
+    },
+    {
+      "id": "ch61",
+      "chapter": 61,
+      "title": "Tier B Batch 37",
+      "tier": 3,
+      "file": "06_tierB_batch_37.json",
+      "word_count": 30
+    },
+    {
+      "id": "ch62",
+      "chapter": 62,
+      "title": "Tier B Batch 38",
+      "tier": 3,
+      "file": "06_tierB_batch_38.json",
+      "word_count": 30
+    },
+    {
+      "id": "ch63",
+      "chapter": 63,
+      "title": "Tier B Batch 39",
+      "tier": 3,
+      "file": "06_tierB_batch_39.json",
+      "word_count": 30
+    },
+    {
+      "id": "ch64",
+      "chapter": 64,
+      "title": "Tier B Batch 40",
+      "tier": 3,
+      "file": "06_tierB_batch_40.json",
+      "word_count": 30
+    },
+    {
+      "id": "ch65",
+      "chapter": 65,
+      "title": "Tier B Batch 41",
+      "tier": 3,
+      "file": "06_tierB_batch_41.json",
+      "word_count": 30
+    },
+    {
+      "id": "ch66",
+      "chapter": 66,
+      "title": "Tier B Batch 42",
+      "tier": 3,
+      "file": "06_tierB_batch_42.json",
+      "word_count": 30
+    },
+    {
+      "id": "ch67",
+      "chapter": 67,
+      "title": "Tier B Batch 43",
+      "tier": 3,
+      "file": "06_tierB_batch_43.json",
+      "word_count": 30
+    },
+    {
+      "id": "ch68",
+      "chapter": 68,
+      "title": "Tier B Batch 44",
+      "tier": 3,
+      "file": "06_tierB_batch_44.json",
+      "word_count": 30
+    },
+    {
+      "id": "ch69",
+      "chapter": 69,
+      "title": "Tier B Batch 45",
+      "tier": 3,
+      "file": "06_tierB_batch_45.json",
+      "word_count": 30
+    },
+    {
+      "id": "ch70",
+      "chapter": 70,
+      "title": "Tier B Batch 46",
+      "tier": 3,
+      "file": "06_tierB_batch_46.json",
+      "word_count": 30
+    },
+    {
+      "id": "ch71",
+      "chapter": 71,
+      "title": "Tier B Batch 47",
+      "tier": 3,
+      "file": "06_tierB_batch_47.json",
+      "word_count": 30
+    },
+    {
+      "id": "ch72",
+      "chapter": 72,
+      "title": "Tier B Batch 48",
+      "tier": 3,
+      "file": "06_tierB_batch_48.json",
+      "word_count": 30
+    },
+    {
+      "id": "ch73",
+      "chapter": 73,
+      "title": "Tier B Batch 49",
+      "tier": 3,
+      "file": "06_tierB_batch_49.json",
+      "word_count": 30
+    },
+    {
+      "id": "ch74",
+      "chapter": 74,
+      "title": "Tier B Batch 50",
+      "tier": 3,
+      "file": "06_tierB_batch_50.json",
+      "word_count": 30
+    },
+    {
+      "id": "ch75",
+      "chapter": 75,
+      "title": "Tier B Batch 51",
+      "tier": 3,
+      "file": "06_tierB_batch_51.json",
+      "word_count": 30
+    },
+    {
+      "id": "ch76",
+      "chapter": 76,
+      "title": "Tier B Batch 52",
+      "tier": 3,
+      "file": "06_tierB_batch_52.json",
+      "word_count": 30
+    },
+    {
+      "id": "ch77",
+      "chapter": 77,
+      "title": "Tier B Batch 53",
+      "tier": 3,
+      "file": "06_tierB_batch_53.json",
+      "word_count": 30
+    },
+    {
+      "id": "ch78",
+      "chapter": 78,
+      "title": "Tier B Batch 54",
+      "tier": 3,
+      "file": "06_tierB_batch_54.json",
+      "word_count": 30
+    },
+    {
+      "id": "ch79",
+      "chapter": 79,
+      "title": "Tier B Batch 55",
+      "tier": 3,
+      "file": "06_tierB_batch_55.json",
+      "word_count": 30
+    },
+    {
+      "id": "ch80",
+      "chapter": 80,
+      "title": "Tier B Batch 56",
+      "tier": 3,
+      "file": "06_tierB_batch_56.json",
+      "word_count": 30
+    },
+    {
+      "id": "ch81",
+      "chapter": 81,
+      "title": "Tier B Batch 57",
+      "tier": 3,
+      "file": "06_tierB_batch_57.json",
+      "word_count": 30
+    },
+    {
+      "id": "ch82",
+      "chapter": 82,
+      "title": "Tier B Batch 58",
+      "tier": 3,
+      "file": "06_tierB_batch_58.json",
+      "word_count": 30
+    },
+    {
+      "id": "ch83",
+      "chapter": 83,
+      "title": "Tier B Batch 59",
+      "tier": 3,
+      "file": "06_tierB_batch_59.json",
+      "word_count": 30
+    },
+    {
+      "id": "ch84",
+      "chapter": 84,
+      "title": "Tier B Batch 60",
+      "tier": 3,
+      "file": "06_tierB_batch_60.json",
+      "word_count": 30
+    },
+    {
+      "id": "ch85",
+      "chapter": 85,
+      "title": "Tier B Batch 61",
+      "tier": 3,
+      "file": "06_tierB_batch_61.json",
+      "word_count": 30
+    },
+    {
+      "id": "ch86",
+      "chapter": 86,
+      "title": "Tier B Batch 62",
+      "tier": 3,
+      "file": "06_tierB_batch_62.json",
+      "word_count": 30
+    },
+    {
+      "id": "ch87",
+      "chapter": 87,
+      "title": "Tier B Batch 63",
+      "tier": 3,
+      "file": "06_tierB_batch_63.json",
+      "word_count": 30
+    },
+    {
+      "id": "ch88",
+      "chapter": 88,
+      "title": "Tier B Batch 64",
+      "tier": 3,
+      "file": "06_tierB_batch_64.json",
+      "word_count": 30
+    },
+    {
+      "id": "ch89",
+      "chapter": 89,
+      "title": "Tier B Batch 65",
+      "tier": 3,
+      "file": "06_tierB_batch_65.json",
+      "word_count": 30
+    },
+    {
+      "id": "ch90",
+      "chapter": 90,
+      "title": "Tier B Batch 66",
+      "tier": 3,
+      "file": "06_tierB_batch_66.json",
+      "word_count": 30
+    },
+    {
+      "id": "ch91",
+      "chapter": 91,
+      "title": "Tier B Batch 67",
+      "tier": 3,
+      "file": "06_tierB_batch_67.json",
+      "word_count": 30
+    },
+    {
+      "id": "ch92",
+      "chapter": 92,
+      "title": "Tier B Batch 68",
+      "tier": 3,
+      "file": "06_tierB_batch_68.json",
+      "word_count": 30
+    },
+    {
+      "id": "ch93",
+      "chapter": 93,
+      "title": "Tier B Batch 69",
+      "tier": 3,
+      "file": "06_tierB_batch_69.json",
+      "word_count": 6
+    },
+    {
+      "id": "ch94",
+      "chapter": 94,
+      "title": "Tier C Batch 1",
+      "tier": 4,
+      "file": "07_tierC_batch_01.json",
+      "word_count": 30
+    },
+    {
+      "id": "ch95",
+      "chapter": 95,
+      "title": "Tier C Batch 2",
+      "tier": 4,
+      "file": "07_tierC_batch_02.json",
+      "word_count": 30
+    },
+    {
+      "id": "ch96",
+      "chapter": 96,
+      "title": "Tier C Batch 3",
+      "tier": 4,
+      "file": "07_tierC_batch_03.json",
+      "word_count": 30
+    },
+    {
+      "id": "ch97",
+      "chapter": 97,
+      "title": "Tier C Batch 4",
+      "tier": 4,
+      "file": "07_tierC_batch_04.json",
+      "word_count": 30
+    },
+    {
+      "id": "ch98",
+      "chapter": 98,
+      "title": "Tier C Batch 5",
+      "tier": 4,
+      "file": "07_tierC_batch_05.json",
+      "word_count": 30
+    },
+    {
+      "id": "ch99",
+      "chapter": 99,
+      "title": "Tier C Batch 6",
+      "tier": 4,
+      "file": "07_tierC_batch_06.json",
+      "word_count": 30
+    },
+    {
+      "id": "ch100",
+      "chapter": 100,
+      "title": "Tier C Batch 7",
+      "tier": 4,
+      "file": "07_tierC_batch_07.json",
+      "word_count": 30
+    },
+    {
+      "id": "ch101",
+      "chapter": 101,
+      "title": "Tier C Batch 8",
+      "tier": 4,
+      "file": "07_tierC_batch_08.json",
+      "word_count": 30
+    },
+    {
+      "id": "ch102",
+      "chapter": 102,
+      "title": "Tier C Batch 9",
+      "tier": 4,
+      "file": "07_tierC_batch_09.json",
+      "word_count": 30
+    },
+    {
+      "id": "ch103",
+      "chapter": 103,
+      "title": "Tier C Batch 10",
+      "tier": 4,
+      "file": "07_tierC_batch_10.json",
+      "word_count": 30
+    },
+    {
+      "id": "ch104",
+      "chapter": 104,
+      "title": "Tier C Batch 11",
+      "tier": 4,
+      "file": "07_tierC_batch_11.json",
+      "word_count": 30
+    },
+    {
+      "id": "ch105",
+      "chapter": 105,
+      "title": "Tier C Batch 12",
+      "tier": 4,
+      "file": "07_tierC_batch_12.json",
+      "word_count": 30
+    },
+    {
+      "id": "ch106",
+      "chapter": 106,
+      "title": "Tier C Batch 13",
+      "tier": 4,
+      "file": "07_tierC_batch_13.json",
+      "word_count": 30
+    },
+    {
+      "id": "ch107",
+      "chapter": 107,
+      "title": "Tier C Batch 14",
+      "tier": 4,
+      "file": "07_tierC_batch_14.json",
+      "word_count": 30
+    },
+    {
+      "id": "ch108",
+      "chapter": 108,
+      "title": "Tier C Batch 15",
+      "tier": 4,
+      "file": "07_tierC_batch_15.json",
+      "word_count": 30
+    },
+    {
+      "id": "ch109",
+      "chapter": 109,
+      "title": "Tier C Batch 16",
+      "tier": 4,
+      "file": "07_tierC_batch_16.json",
+      "word_count": 30
+    },
+    {
+      "id": "ch110",
+      "chapter": 110,
+      "title": "Tier C Batch 17",
+      "tier": 4,
+      "file": "07_tierC_batch_17.json",
+      "word_count": 30
+    },
+    {
+      "id": "ch111",
+      "chapter": 111,
+      "title": "Tier C Batch 18",
+      "tier": 4,
+      "file": "07_tierC_batch_18.json",
+      "word_count": 30
+    },
+    {
+      "id": "ch112",
+      "chapter": 112,
+      "title": "Tier C Batch 19",
+      "tier": 4,
+      "file": "07_tierC_batch_19.json",
+      "word_count": 30
+    },
+    {
+      "id": "ch113",
+      "chapter": 113,
+      "title": "Tier C Batch 20",
+      "tier": 4,
+      "file": "07_tierC_batch_20.json",
+      "word_count": 30
+    },
+    {
+      "id": "ch114",
+      "chapter": 114,
+      "title": "Tier C Batch 21",
+      "tier": 4,
+      "file": "07_tierC_batch_21.json",
+      "word_count": 30
+    },
+    {
+      "id": "ch115",
+      "chapter": 115,
+      "title": "Tier C Batch 22",
+      "tier": 4,
+      "file": "07_tierC_batch_22.json",
+      "word_count": 30
+    },
+    {
+      "id": "ch116",
+      "chapter": 116,
+      "title": "Tier C Batch 23",
+      "tier": 4,
+      "file": "07_tierC_batch_23.json",
+      "word_count": 30
+    },
+    {
+      "id": "ch117",
+      "chapter": 117,
+      "title": "Tier C Batch 24",
+      "tier": 4,
+      "file": "07_tierC_batch_24.json",
+      "word_count": 30
+    },
+    {
+      "id": "ch118",
+      "chapter": 118,
+      "title": "Tier C Batch 25",
+      "tier": 4,
+      "file": "07_tierC_batch_25.json",
+      "word_count": 30
+    },
+    {
+      "id": "ch119",
+      "chapter": 119,
+      "title": "Tier C Batch 26",
+      "tier": 4,
+      "file": "07_tierC_batch_26.json",
+      "word_count": 30
+    },
+    {
+      "id": "ch120",
+      "chapter": 120,
+      "title": "Tier C Batch 27",
+      "tier": 4,
+      "file": "07_tierC_batch_27.json",
+      "word_count": 30
+    },
+    {
+      "id": "ch121",
+      "chapter": 121,
+      "title": "Tier C Batch 28",
+      "tier": 4,
+      "file": "07_tierC_batch_28.json",
+      "word_count": 30
+    },
+    {
+      "id": "ch122",
+      "chapter": 122,
+      "title": "Tier C Batch 29",
+      "tier": 4,
+      "file": "07_tierC_batch_29.json",
+      "word_count": 30
+    },
+    {
+      "id": "ch123",
+      "chapter": 123,
+      "title": "Tier C Batch 30",
+      "tier": 4,
+      "file": "07_tierC_batch_30.json",
+      "word_count": 30
+    },
+    {
+      "id": "ch124",
+      "chapter": 124,
+      "title": "Tier C Batch 31",
+      "tier": 4,
+      "file": "07_tierC_batch_31.json",
+      "word_count": 30
+    },
+    {
+      "id": "ch125",
+      "chapter": 125,
+      "title": "Tier C Batch 32",
+      "tier": 4,
+      "file": "07_tierC_batch_32.json",
+      "word_count": 30
+    },
+    {
+      "id": "ch126",
+      "chapter": 126,
+      "title": "Tier C Batch 33",
+      "tier": 4,
+      "file": "07_tierC_batch_33.json",
+      "word_count": 30
+    },
+    {
+      "id": "ch127",
+      "chapter": 127,
+      "title": "Tier C Batch 34",
+      "tier": 4,
+      "file": "07_tierC_batch_34.json",
+      "word_count": 30
+    },
+    {
+      "id": "ch128",
+      "chapter": 128,
+      "title": "Tier C Batch 35",
+      "tier": 4,
+      "file": "07_tierC_batch_35.json",
+      "word_count": 30
+    },
+    {
+      "id": "ch129",
+      "chapter": 129,
+      "title": "Tier C Batch 36",
+      "tier": 4,
+      "file": "07_tierC_batch_36.json",
+      "word_count": 30
+    },
+    {
+      "id": "ch130",
+      "chapter": 130,
+      "title": "Tier C Batch 37",
+      "tier": 4,
+      "file": "07_tierC_batch_37.json",
+      "word_count": 30
+    },
+    {
+      "id": "ch131",
+      "chapter": 131,
+      "title": "Tier C Batch 38",
+      "tier": 4,
+      "file": "07_tierC_batch_38.json",
+      "word_count": 30
+    },
+    {
+      "id": "ch132",
+      "chapter": 132,
+      "title": "Tier C Batch 39",
+      "tier": 4,
+      "file": "07_tierC_batch_39.json",
+      "word_count": 30
+    },
+    {
+      "id": "ch133",
+      "chapter": 133,
+      "title": "Tier C Batch 40",
+      "tier": 4,
+      "file": "07_tierC_batch_40.json",
+      "word_count": 30
+    },
+    {
+      "id": "ch134",
+      "chapter": 134,
+      "title": "Tier C Batch 41",
+      "tier": 4,
+      "file": "07_tierC_batch_41.json",
+      "word_count": 30
+    },
+    {
+      "id": "ch135",
+      "chapter": 135,
+      "title": "Tier C Batch 42",
+      "tier": 4,
+      "file": "07_tierC_batch_42.json",
+      "word_count": 30
+    },
+    {
+      "id": "ch136",
+      "chapter": 136,
+      "title": "Tier C Batch 43",
+      "tier": 4,
+      "file": "07_tierC_batch_43.json",
+      "word_count": 30
+    },
+    {
+      "id": "ch137",
+      "chapter": 137,
+      "title": "Tier C Batch 44",
+      "tier": 4,
+      "file": "07_tierC_batch_44.json",
+      "word_count": 30
+    },
+    {
+      "id": "ch138",
+      "chapter": 138,
+      "title": "Tier C Batch 45",
+      "tier": 4,
+      "file": "07_tierC_batch_45.json",
+      "word_count": 30
+    },
+    {
+      "id": "ch139",
+      "chapter": 139,
+      "title": "Tier C Batch 46",
+      "tier": 4,
+      "file": "07_tierC_batch_46.json",
+      "word_count": 30
+    },
+    {
+      "id": "ch140",
+      "chapter": 140,
+      "title": "Tier C Batch 47",
+      "tier": 4,
+      "file": "07_tierC_batch_47.json",
+      "word_count": 30
+    },
+    {
+      "id": "ch141",
+      "chapter": 141,
+      "title": "Tier C Batch 48",
+      "tier": 4,
+      "file": "07_tierC_batch_48.json",
+      "word_count": 30
+    },
+    {
+      "id": "ch142",
+      "chapter": 142,
+      "title": "Tier C Batch 49",
+      "tier": 4,
+      "file": "07_tierC_batch_49.json",
+      "word_count": 30
+    },
+    {
+      "id": "ch143",
+      "chapter": 143,
+      "title": "Tier C Batch 50",
+      "tier": 4,
+      "file": "07_tierC_batch_50.json",
+      "word_count": 30
+    },
+    {
+      "id": "ch144",
+      "chapter": 144,
+      "title": "Tier C Batch 51",
+      "tier": 4,
+      "file": "07_tierC_batch_51.json",
+      "word_count": 30
+    },
+    {
+      "id": "ch145",
+      "chapter": 145,
+      "title": "Tier C Batch 52",
+      "tier": 4,
+      "file": "07_tierC_batch_52.json",
+      "word_count": 30
+    },
+    {
+      "id": "ch146",
+      "chapter": 146,
+      "title": "Tier C Batch 53",
+      "tier": 4,
+      "file": "07_tierC_batch_53.json",
+      "word_count": 30
+    },
+    {
+      "id": "ch147",
+      "chapter": 147,
+      "title": "Tier C Batch 54",
+      "tier": 4,
+      "file": "07_tierC_batch_54.json",
+      "word_count": 30
+    },
+    {
+      "id": "ch148",
+      "chapter": 148,
+      "title": "Tier C Batch 55",
+      "tier": 4,
+      "file": "07_tierC_batch_55.json",
+      "word_count": 30
+    },
+    {
+      "id": "ch149",
+      "chapter": 149,
+      "title": "Tier C Batch 56",
+      "tier": 4,
+      "file": "07_tierC_batch_56.json",
+      "word_count": 30
+    },
+    {
+      "id": "ch150",
+      "chapter": 150,
+      "title": "Tier C Batch 57",
+      "tier": 4,
+      "file": "07_tierC_batch_57.json",
+      "word_count": 30
+    },
+    {
+      "id": "ch151",
+      "chapter": 151,
+      "title": "Tier C Batch 58",
+      "tier": 4,
+      "file": "07_tierC_batch_58.json",
+      "word_count": 30
+    },
+    {
+      "id": "ch152",
+      "chapter": 152,
+      "title": "Tier C Batch 59",
+      "tier": 4,
+      "file": "07_tierC_batch_59.json",
+      "word_count": 30
+    },
+    {
+      "id": "ch153",
+      "chapter": 153,
+      "title": "Tier C Batch 60",
+      "tier": 4,
+      "file": "07_tierC_batch_60.json",
+      "word_count": 30
+    },
+    {
+      "id": "ch154",
+      "chapter": 154,
+      "title": "Tier C Batch 61",
+      "tier": 4,
+      "file": "07_tierC_batch_61.json",
+      "word_count": 30
+    },
+    {
+      "id": "ch155",
+      "chapter": 155,
+      "title": "Tier C Batch 62",
+      "tier": 4,
+      "file": "07_tierC_batch_62.json",
+      "word_count": 30
+    },
+    {
+      "id": "ch156",
+      "chapter": 156,
+      "title": "Tier C Batch 63",
+      "tier": 4,
+      "file": "07_tierC_batch_63.json",
+      "word_count": 30
+    },
+    {
+      "id": "ch157",
+      "chapter": 157,
+      "title": "Tier C Batch 64",
+      "tier": 4,
+      "file": "07_tierC_batch_64.json",
+      "word_count": 30
+    },
+    {
+      "id": "ch158",
+      "chapter": 158,
+      "title": "Tier C Batch 65",
+      "tier": 4,
+      "file": "07_tierC_batch_65.json",
+      "word_count": 30
+    },
+    {
+      "id": "ch159",
+      "chapter": 159,
+      "title": "Tier C Batch 66",
+      "tier": 4,
+      "file": "07_tierC_batch_66.json",
+      "word_count": 30
+    },
+    {
+      "id": "ch160",
+      "chapter": 160,
+      "title": "Tier C Batch 67",
+      "tier": 4,
+      "file": "07_tierC_batch_67.json",
+      "word_count": 30
+    },
+    {
+      "id": "ch161",
+      "chapter": 161,
+      "title": "Tier C Batch 68",
+      "tier": 4,
+      "file": "07_tierC_batch_68.json",
+      "word_count": 30
+    },
+    {
+      "id": "ch162",
+      "chapter": 162,
+      "title": "Tier C Batch 69",
+      "tier": 4,
+      "file": "07_tierC_batch_69.json",
+      "word_count": 30
+    },
+    {
+      "id": "ch163",
+      "chapter": 163,
+      "title": "Tier C Batch 70",
+      "tier": 4,
+      "file": "07_tierC_batch_70.json",
+      "word_count": 30
+    },
+    {
+      "id": "ch164",
+      "chapter": 164,
+      "title": "Tier C Batch 71",
+      "tier": 4,
+      "file": "07_tierC_batch_71.json",
+      "word_count": 30
+    },
+    {
+      "id": "ch165",
+      "chapter": 165,
+      "title": "Tier C Batch 72",
+      "tier": 4,
+      "file": "07_tierC_batch_72.json",
+      "word_count": 30
+    },
+    {
+      "id": "ch166",
+      "chapter": 166,
+      "title": "Tier C Batch 73",
+      "tier": 4,
+      "file": "07_tierC_batch_73.json",
+      "word_count": 30
+    },
+    {
+      "id": "ch167",
+      "chapter": 167,
+      "title": "Tier C Batch 74",
+      "tier": 4,
+      "file": "07_tierC_batch_74.json",
+      "word_count": 30
+    },
+    {
+      "id": "ch168",
+      "chapter": 168,
+      "title": "Tier C Batch 75",
+      "tier": 4,
+      "file": "07_tierC_batch_75.json",
+      "word_count": 30
+    },
+    {
+      "id": "ch169",
+      "chapter": 169,
+      "title": "Tier C Batch 76",
+      "tier": 4,
+      "file": "07_tierC_batch_76.json",
+      "word_count": 30
+    },
+    {
+      "id": "ch170",
+      "chapter": 170,
+      "title": "Tier C Batch 77",
+      "tier": 4,
+      "file": "07_tierC_batch_77.json",
+      "word_count": 30
+    },
+    {
+      "id": "ch171",
+      "chapter": 171,
+      "title": "Tier C Batch 78",
+      "tier": 4,
+      "file": "07_tierC_batch_78.json",
+      "word_count": 30
+    },
+    {
+      "id": "ch172",
+      "chapter": 172,
+      "title": "Tier C Batch 79",
+      "tier": 4,
+      "file": "07_tierC_batch_79.json",
+      "word_count": 30
+    },
+    {
+      "id": "ch173",
+      "chapter": 173,
+      "title": "Tier C Batch 80",
+      "tier": 4,
+      "file": "07_tierC_batch_80.json",
+      "word_count": 30
+    },
+    {
+      "id": "ch174",
+      "chapter": 174,
+      "title": "Tier C Batch 81",
+      "tier": 4,
+      "file": "07_tierC_batch_81.json",
+      "word_count": 30
+    },
+    {
+      "id": "ch175",
+      "chapter": 175,
+      "title": "Tier C Batch 82",
+      "tier": 4,
+      "file": "07_tierC_batch_82.json",
+      "word_count": 30
+    },
+    {
+      "id": "ch176",
+      "chapter": 176,
+      "title": "Tier C Batch 83",
+      "tier": 4,
+      "file": "07_tierC_batch_83.json",
+      "word_count": 30
+    },
+    {
+      "id": "ch177",
+      "chapter": 177,
+      "title": "Tier C Batch 84",
+      "tier": 4,
+      "file": "07_tierC_batch_84.json",
+      "word_count": 30
+    },
+    {
+      "id": "ch178",
+      "chapter": 178,
+      "title": "Tier C Batch 85",
+      "tier": 4,
+      "file": "07_tierC_batch_85.json",
+      "word_count": 30
+    },
+    {
+      "id": "ch179",
+      "chapter": 179,
+      "title": "Tier C Batch 86",
+      "tier": 4,
+      "file": "07_tierC_batch_86.json",
+      "word_count": 30
+    },
+    {
+      "id": "ch180",
+      "chapter": 180,
+      "title": "Tier C Batch 87",
+      "tier": 4,
+      "file": "07_tierC_batch_87.json",
+      "word_count": 30
+    },
+    {
+      "id": "ch181",
+      "chapter": 181,
+      "title": "Tier C Batch 88",
+      "tier": 4,
+      "file": "07_tierC_batch_88.json",
+      "word_count": 30
+    },
+    {
+      "id": "ch182",
+      "chapter": 182,
+      "title": "Tier C Batch 89",
+      "tier": 4,
+      "file": "07_tierC_batch_89.json",
+      "word_count": 30
+    },
+    {
+      "id": "ch183",
+      "chapter": 183,
+      "title": "Tier C Batch 90",
+      "tier": 4,
+      "file": "07_tierC_batch_90.json",
+      "word_count": 30
+    },
+    {
+      "id": "ch184",
+      "chapter": 184,
+      "title": "Tier C Batch 91",
+      "tier": 4,
+      "file": "07_tierC_batch_91.json",
+      "word_count": 30
+    },
+    {
+      "id": "ch185",
+      "chapter": 185,
+      "title": "Tier C Batch 92",
+      "tier": 4,
+      "file": "07_tierC_batch_92.json",
+      "word_count": 17
+    }
+  ]
+}

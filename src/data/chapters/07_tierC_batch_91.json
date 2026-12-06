@@ -1,0 +1,690 @@
+{
+  "id": "ch184",
+  "chapter": 184,
+  "title": "Tier C Batch 91",
+  "tier": 4,
+  "word_count": 30,
+  "cards": [
+    {
+      "id": "w17710",
+      "korean": "출입국",
+      "english": "Entry into a country",
+      "pos": "명",
+      "rank": 17710,
+      "complexity": "C",
+      "hanja": [
+        "出",
+        "入",
+        "國"
+      ],
+      "breakdown": [
+        {
+          "chunk": "출입국",
+          "type": "word",
+          "meaning": "출입국",
+          "color": "text-gray-300"
+        }
+      ],
+      "example_sentence": "출입국입니다. (Entry into a country.)",
+      "cloze_prompt": "___ 입니다. (Entry into a country)",
+      "cloze_answer": "출입국"
+    },
+    {
+      "id": "w17752",
+      "korean": "클래식",
+      "english": "Classic",
+      "pos": "명",
+      "rank": 17752,
+      "complexity": "C",
+      "hanja": [],
+      "breakdown": [
+        {
+          "chunk": "클래식",
+          "type": "word",
+          "meaning": "클래식",
+          "color": "text-gray-300"
+        }
+      ],
+      "example_sentence": "클래식입니다. (Classic.)",
+      "cloze_prompt": "___ 입니다. (Classic)",
+      "cloze_answer": "클래식"
+    },
+    {
+      "id": "w17797",
+      "korean": "팝송",
+      "english": "Pop song",
+      "pos": "명",
+      "rank": 17797,
+      "complexity": "C",
+      "hanja": [],
+      "breakdown": [
+        {
+          "chunk": "팝송",
+          "type": "word",
+          "meaning": "팝송",
+          "color": "text-gray-300"
+        }
+      ],
+      "example_sentence": "팝송입니다. (Pop song.)",
+      "cloze_prompt": "___ 입니다. (Pop song)",
+      "cloze_answer": "팝송"
+    },
+    {
+      "id": "w17800",
+      "korean": "팩스",
+      "english": "Fax",
+      "pos": "명",
+      "rank": 17800,
+      "complexity": "C",
+      "hanja": [],
+      "breakdown": [
+        {
+          "chunk": "팩스",
+          "type": "word",
+          "meaning": "팩스",
+          "color": "text-gray-300"
+        }
+      ],
+      "example_sentence": "팩스입니다. (Fax.)",
+      "cloze_prompt": "___ 입니다. (Fax)",
+      "cloze_answer": "팩스"
+    },
+    {
+      "id": "w18114",
+      "korean": "국내선",
+      "english": "Domestic airline",
+      "pos": "명",
+      "rank": 18114,
+      "complexity": "C",
+      "hanja": [
+        "國",
+        "內",
+        "線"
+      ],
+      "breakdown": [
+        {
+          "chunk": "국내선",
+          "type": "word",
+          "meaning": "국내선",
+          "color": "text-gray-300"
+        }
+      ],
+      "example_sentence": "국내선입니다. (Domestic airline.)",
+      "cloze_prompt": "___ 입니다. (Domestic airline)",
+      "cloze_answer": "국내선"
+    },
+    {
+      "id": "w18402",
+      "korean": "떡국",
+      "english": "Korean dish consisting of sliced tteok, beef, and egg, traditionally eaten during the Korean New Year",
+      "pos": "명",
+      "rank": 18402,
+      "complexity": "C",
+      "hanja": [],
+      "breakdown": [
+        {
+          "chunk": "떡국",
+          "type": "word",
+          "meaning": "떡국",
+          "color": "text-gray-300"
+        }
+      ],
+      "example_sentence": "떡국입니다. (Korean dish consisting of sliced tteok, beef, and egg, traditionally eaten during the Korean New Year.)",
+      "cloze_prompt": "___ 입니다. (Korean dish consisting of sliced tteok, beef, and egg, traditionally eaten during the Korean New Year)",
+      "cloze_answer": "떡국"
+    },
+    {
+      "id": "w18933",
+      "korean": "시외버스",
+      "english": "Inter-city bus",
+      "pos": "명",
+      "rank": 18933,
+      "complexity": "C",
+      "hanja": [
+        "市",
+        "外"
+      ],
+      "breakdown": [
+        {
+          "chunk": "시외버스",
+          "type": "word",
+          "meaning": "시외버스",
+          "color": "text-gray-300"
+        }
+      ],
+      "example_sentence": "시외버스입니다. (Inter-city bus.)",
+      "cloze_prompt": "___ 입니다. (Inter-city bus)",
+      "cloze_answer": "시외버스"
+    },
+    {
+      "id": "w19003",
+      "korean": "야구장",
+      "english": "Baseball field",
+      "pos": "명",
+      "rank": 19003,
+      "complexity": "C",
+      "hanja": [
+        "野",
+        "球",
+        "場"
+      ],
+      "breakdown": [
+        {
+          "chunk": "야구장",
+          "type": "word",
+          "meaning": "야구장",
+          "color": "text-gray-300"
+        }
+      ],
+      "example_sentence": "야구장입니다. (Baseball field.)",
+      "cloze_prompt": "___ 입니다. (Baseball field)",
+      "cloze_answer": "야구장"
+    },
+    {
+      "id": "w19302",
+      "korean": "작은아들",
+      "english": "Younger son",
+      "pos": "명",
+      "rank": 19302,
+      "complexity": "C",
+      "hanja": [],
+      "breakdown": [
+        {
+          "chunk": "작은아들",
+          "type": "word",
+          "meaning": "작은아들",
+          "color": "text-gray-300"
+        }
+      ],
+      "example_sentence": "작은아들입니다. (Younger son.)",
+      "cloze_prompt": "___ 입니다. (Younger son)",
+      "cloze_answer": "작은아들"
+    },
+    {
+      "id": "w19808",
+      "korean": "형수",
+      "english": "The wife of one’s older brother",
+      "pos": "명",
+      "rank": 19808,
+      "complexity": "C",
+      "hanja": [
+        "兄",
+        "嫂"
+      ],
+      "breakdown": [
+        {
+          "chunk": "형수",
+          "type": "word",
+          "meaning": "형수",
+          "color": "text-gray-300"
+        }
+      ],
+      "example_sentence": "형수입니다. (The wife of one’s older brother.)",
+      "cloze_prompt": "___ 입니다. (The wife of one’s older brother)",
+      "cloze_answer": "형수"
+    },
+    {
+      "id": "w20077",
+      "korean": "관광버스",
+      "english": "Tourist bus",
+      "pos": "명",
+      "rank": 20077,
+      "complexity": "C",
+      "hanja": [
+        "觀",
+        "光"
+      ],
+      "breakdown": [
+        {
+          "chunk": "관광버스",
+          "type": "word",
+          "meaning": "관광버스",
+          "color": "text-gray-300"
+        }
+      ],
+      "example_sentence": "관광버스입니다. (Tourist bus.)",
+      "cloze_prompt": "___ 입니다. (Tourist bus)",
+      "cloze_answer": "관광버스"
+    },
+    {
+      "id": "w20155",
+      "korean": "그저께",
+      "english": "The day before yesterday",
+      "pos": "명",
+      "rank": 20155,
+      "complexity": "C",
+      "hanja": [],
+      "breakdown": [
+        {
+          "chunk": "그저께",
+          "type": "word",
+          "meaning": "그저께",
+          "color": "text-gray-300"
+        }
+      ],
+      "example_sentence": "그저께입니다. (The day before yesterday.)",
+      "cloze_prompt": "___ 입니다. (The day before yesterday)",
+      "cloze_answer": "그저께"
+    },
+    {
+      "id": "w20268",
+      "korean": "냉방",
+      "english": "A cold or unheated room",
+      "pos": "명",
+      "rank": 20268,
+      "complexity": "C",
+      "hanja": [
+        "冷",
+        "房"
+      ],
+      "breakdown": [
+        {
+          "chunk": "냉방",
+          "type": "word",
+          "meaning": "냉방",
+          "color": "text-gray-300"
+        }
+      ],
+      "example_sentence": "냉방입니다. (A cold or unheated room.)",
+      "cloze_prompt": "___ 입니다. (A cold or unheated room)",
+      "cloze_answer": "냉방"
+    },
+    {
+      "id": "w20303",
+      "korean": "눈병",
+      "english": "An eye disease",
+      "pos": "명",
+      "rank": 20303,
+      "complexity": "C",
+      "hanja": [
+        "病"
+      ],
+      "breakdown": [
+        {
+          "chunk": "눈병",
+          "type": "word",
+          "meaning": "눈병",
+          "color": "text-gray-300"
+        }
+      ],
+      "example_sentence": "눈병입니다. (An eye disease.)",
+      "cloze_prompt": "___ 입니다. (An eye disease)",
+      "cloze_answer": "눈병"
+    },
+    {
+      "id": "w20677",
+      "korean": "배추김치",
+      "english": "Pickled cabbage",
+      "pos": "명",
+      "rank": 20677,
+      "complexity": "C",
+      "hanja": [],
+      "breakdown": [
+        {
+          "chunk": "배추김치",
+          "type": "word",
+          "meaning": "배추김치",
+          "color": "text-gray-300"
+        }
+      ],
+      "example_sentence": "배추김치입니다. (Pickled cabbage.)",
+      "cloze_prompt": "___ 입니다. (Pickled cabbage)",
+      "cloze_answer": "배추김치"
+    },
+    {
+      "id": "w20933",
+      "korean": "색연필",
+      "english": "Colored pencil",
+      "pos": "명",
+      "rank": 20933,
+      "complexity": "C",
+      "hanja": [
+        "色",
+        "鉛",
+        "筆"
+      ],
+      "breakdown": [
+        {
+          "chunk": "색연필",
+          "type": "word",
+          "meaning": "색연필",
+          "color": "text-gray-300"
+        }
+      ],
+      "example_sentence": "색연필입니다. (Colored pencil.)",
+      "cloze_prompt": "___ 입니다. (Colored pencil)",
+      "cloze_answer": "색연필"
+    },
+    {
+      "id": "w21016",
+      "korean": "소아과",
+      "english": "Pediatrics",
+      "pos": "명",
+      "rank": 21016,
+      "complexity": "C",
+      "hanja": [
+        "小",
+        "兒",
+        "科"
+      ],
+      "breakdown": [
+        {
+          "chunk": "소아과",
+          "type": "word",
+          "meaning": "소아과",
+          "color": "text-gray-300"
+        }
+      ],
+      "example_sentence": "소아과입니다. (Pediatrics.)",
+      "cloze_prompt": "___ 입니다. (Pediatrics)",
+      "cloze_answer": "소아과"
+    },
+    {
+      "id": "w21230",
+      "korean": "양력",
+      "english": "The solar calendar",
+      "pos": "명",
+      "rank": 21230,
+      "complexity": "C",
+      "hanja": [
+        "陽",
+        "曆"
+      ],
+      "breakdown": [
+        {
+          "chunk": "양력",
+          "type": "word",
+          "meaning": "양력",
+          "color": "text-gray-300"
+        }
+      ],
+      "example_sentence": "양력입니다. (The solar calendar.)",
+      "cloze_prompt": "___ 입니다. (The solar calendar)",
+      "cloze_answer": "양력"
+    },
+    {
+      "id": "w21595",
+      "korean": "작은어머니",
+      "english": "An aunt younger than your mother",
+      "pos": "명",
+      "rank": 21595,
+      "complexity": "C",
+      "hanja": [],
+      "breakdown": [
+        {
+          "chunk": "작은어머니",
+          "type": "word",
+          "meaning": "작은어머니",
+          "color": "text-gray-300"
+        }
+      ],
+      "example_sentence": "작은어머니입니다. (An aunt younger than your mother.)",
+      "cloze_prompt": "___ 입니다. (An aunt younger than your mother)",
+      "cloze_answer": "작은어머니"
+    },
+    {
+      "id": "w21959",
+      "korean": "축구장",
+      "english": "Soccer field",
+      "pos": "명",
+      "rank": 21959,
+      "complexity": "C",
+      "hanja": [
+        "蹴",
+        "球",
+        "場"
+      ],
+      "breakdown": [
+        {
+          "chunk": "축구장",
+          "type": "word",
+          "meaning": "축구장",
+          "color": "text-gray-300"
+        }
+      ],
+      "example_sentence": "축구장입니다. (Soccer field.)",
+      "cloze_prompt": "___ 입니다. (Soccer field)",
+      "cloze_answer": "축구장"
+    },
+    {
+      "id": "w22159",
+      "korean": "조선료리",
+      "english": "Korean food",
+      "pos": "명",
+      "rank": 22159,
+      "complexity": "C",
+      "hanja": [
+        "朝",
+        "鮮",
+        "料",
+        "理"
+      ],
+      "breakdown": [
+        {
+          "chunk": "조선료리",
+          "type": "word",
+          "meaning": "조선료리",
+          "color": "text-gray-300"
+        }
+      ],
+      "example_sentence": "조선료리입니다. (Korean food.)",
+      "cloze_prompt": "___ 입니다. (Korean food)",
+      "cloze_answer": "조선료리"
+    },
+    {
+      "id": "w22829",
+      "korean": "넉",
+      "english": "The fourth",
+      "pos": "관",
+      "rank": 22829,
+      "complexity": "C",
+      "hanja": [],
+      "breakdown": [
+        {
+          "chunk": "넉",
+          "type": "word",
+          "meaning": "넉",
+          "color": "text-gray-300"
+        }
+      ],
+      "example_sentence": "넉입니다. (The fourth.)",
+      "cloze_prompt": "___ 입니다. (The fourth)",
+      "cloze_answer": "넉"
+    },
+    {
+      "id": "w23452",
+      "korean": "복사기",
+      "english": "Memeograph",
+      "pos": "명",
+      "rank": 23452,
+      "complexity": "C",
+      "hanja": [
+        "複",
+        "寫",
+        "機"
+      ],
+      "breakdown": [
+        {
+          "chunk": "복사기",
+          "type": "word",
+          "meaning": "복사기",
+          "color": "text-gray-300"
+        }
+      ],
+      "example_sentence": "복사기입니다. (Memeograph.)",
+      "cloze_prompt": "___ 입니다. (Memeograph)",
+      "cloze_answer": "복사기"
+    },
+    {
+      "id": "w24058",
+      "korean": "아드님",
+      "english": "Your esteemed son",
+      "pos": "명",
+      "rank": 24058,
+      "complexity": "C",
+      "hanja": [],
+      "breakdown": [
+        {
+          "chunk": "아드님",
+          "type": "word",
+          "meaning": "아드님",
+          "color": "text-gray-300"
+        }
+      ],
+      "example_sentence": "아드님입니다. (Your esteemed son.)",
+      "cloze_prompt": "___ 입니다. (Your esteemed son)",
+      "cloze_answer": "아드님"
+    },
+    {
+      "id": "w25684",
+      "korean": "결석하다",
+      "english": "To be absent",
+      "pos": "동",
+      "rank": 25684,
+      "complexity": "C",
+      "hanja": [
+        "缺",
+        "席"
+      ],
+      "breakdown": [
+        {
+          "chunk": "결석하",
+          "type": "stem",
+          "meaning": "word stem",
+          "color": "emerald"
+        },
+        {
+          "chunk": "다",
+          "type": "verb_ending",
+          "meaning": "verb ending",
+          "color": "emerald"
+        }
+      ],
+      "example_sentence": "결석하다입니다. (To be absent.)",
+      "cloze_prompt": "___ 입니다. (To be absent)",
+      "cloze_answer": "결석하다"
+    },
+    {
+      "id": "w26081",
+      "korean": "기념일",
+      "english": "Commemoration day",
+      "pos": "명",
+      "rank": 26081,
+      "complexity": "C",
+      "hanja": [
+        "記",
+        "念",
+        "日"
+      ],
+      "breakdown": [
+        {
+          "chunk": "기념일",
+          "type": "word",
+          "meaning": "기념일",
+          "color": "text-gray-300"
+        }
+      ],
+      "example_sentence": "기념일입니다. (Commemoration day.)",
+      "cloze_prompt": "___ 입니다. (Commemoration day)",
+      "cloze_answer": "기념일"
+    },
+    {
+      "id": "w26255",
+      "korean": "내후년",
+      "english": "The year after next year",
+      "pos": "명",
+      "rank": 26255,
+      "complexity": "C",
+      "hanja": [
+        "後",
+        "年"
+      ],
+      "breakdown": [
+        {
+          "chunk": "내후년",
+          "type": "word",
+          "meaning": "내후년",
+          "color": "text-gray-300"
+        }
+      ],
+      "example_sentence": "내후년입니다. (The year after next year.)",
+      "cloze_prompt": "___ 입니다. (The year after next year)",
+      "cloze_answer": "내후년"
+    },
+    {
+      "id": "w26587",
+      "korean": "따님",
+      "english": "honorific of 딸 (ttal, “daughter”)",
+      "pos": "명",
+      "rank": 26587,
+      "complexity": "C",
+      "hanja": [],
+      "breakdown": [
+        {
+          "chunk": "따님",
+          "type": "word",
+          "meaning": "따님",
+          "color": "text-gray-300"
+        }
+      ],
+      "example_sentence": "따님입니다. (honorific of 딸 (ttal, “daughter”).)",
+      "cloze_prompt": "___ 입니다. (honorific of 딸 (ttal, “daughter”))",
+      "cloze_answer": "따님"
+    },
+    {
+      "id": "w27929",
+      "korean": "식품점",
+      "english": "Grocery store",
+      "pos": "명",
+      "rank": 27929,
+      "complexity": "C",
+      "hanja": [
+        "食",
+        "品",
+        "店"
+      ],
+      "breakdown": [
+        {
+          "chunk": "식품점",
+          "type": "word",
+          "meaning": "식품점",
+          "color": "text-gray-300"
+        }
+      ],
+      "example_sentence": "식품점입니다. (Grocery store.)",
+      "cloze_prompt": "___ 입니다. (Grocery store)",
+      "cloze_answer": "식품점"
+    },
+    {
+      "id": "w28129",
+      "korean": "약혼녀",
+      "english": "A girl who is engaged",
+      "pos": "명",
+      "rank": 28129,
+      "complexity": "C",
+      "hanja": [
+        "約",
+        "婚",
+        "女"
+      ],
+      "breakdown": [
+        {
+          "chunk": "약혼녀",
+          "type": "word",
+          "meaning": "약혼녀",
+          "color": "text-gray-300"
+        }
+      ],
+      "example_sentence": "약혼녀입니다. (A girl who is engaged.)",
+      "cloze_prompt": "___ 입니다. (A girl who is engaged)",
+      "cloze_answer": "약혼녀"
+    }
+  ],
+  "blueprint": [
+    "Tier 4 vocabulary (Complexity C)",
+    "Advanced and specialized vocabulary",
+    "Build comprehensive lexical coverage",
+    "Use for context-rich reading practice"
+  ],
+  "mode": "pattern_recognition"
+}

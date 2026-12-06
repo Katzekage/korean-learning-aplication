@@ -1,0 +1,692 @@
+{
+  "id": "ch23",
+  "chapter": 23,
+  "title": "Tier A Batch 22",
+  "tier": 2,
+  "word_count": 30,
+  "cards": [
+    {
+      "id": "w12030",
+      "korean": "일본어",
+      "english": "Japanese",
+      "pos": "명",
+      "rank": 12030,
+      "complexity": "A",
+      "hanja": [
+        "日",
+        "本",
+        "語"
+      ],
+      "breakdown": [
+        {
+          "chunk": "일본어",
+          "type": "word",
+          "meaning": "일본어",
+          "color": "text-gray-300"
+        }
+      ],
+      "example_sentence": "일본어입니다. (Japanese.)",
+      "cloze_prompt": "___ 입니다. (Japanese)",
+      "cloze_answer": "일본어"
+    },
+    {
+      "id": "w12246",
+      "korean": "갈비",
+      "english": "The ribs",
+      "pos": "명",
+      "rank": 12246,
+      "complexity": "A",
+      "hanja": [],
+      "breakdown": [
+        {
+          "chunk": "갈비",
+          "type": "word",
+          "meaning": "갈비",
+          "color": "text-gray-300"
+        }
+      ],
+      "example_sentence": "갈비입니다. (The ribs.)",
+      "cloze_prompt": "___ 입니다. (The ribs)",
+      "cloze_answer": "갈비"
+    },
+    {
+      "id": "w12580",
+      "korean": "서른",
+      "english": "Thirty",
+      "pos": "수",
+      "rank": 12580,
+      "complexity": "A",
+      "hanja": [],
+      "breakdown": [
+        {
+          "chunk": "서른",
+          "type": "word",
+          "meaning": "서른",
+          "color": "text-gray-300"
+        }
+      ],
+      "example_sentence": "서른입니다. (Thirty.)",
+      "cloze_prompt": "___ 입니다. (Thirty)",
+      "cloze_answer": "서른"
+    },
+    {
+      "id": "w12669",
+      "korean": "아홉",
+      "english": "Nine",
+      "pos": "수",
+      "rank": 12669,
+      "complexity": "A",
+      "hanja": [],
+      "breakdown": [
+        {
+          "chunk": "아홉",
+          "type": "word",
+          "meaning": "아홉",
+          "color": "text-gray-300"
+        }
+      ],
+      "example_sentence": "아홉입니다. (Nine.)",
+      "cloze_prompt": "___ 입니다. (Nine)",
+      "cloze_answer": "아홉"
+    },
+    {
+      "id": "w12818",
+      "korean": "장미",
+      "english": "A rose",
+      "pos": "명",
+      "rank": 12818,
+      "complexity": "A",
+      "hanja": [
+        "薔",
+        "薇"
+      ],
+      "breakdown": [
+        {
+          "chunk": "장미",
+          "type": "word",
+          "meaning": "장미",
+          "color": "text-gray-300"
+        }
+      ],
+      "example_sentence": "장미입니다. (A rose.)",
+      "cloze_prompt": "___ 입니다. (A rose)",
+      "cloze_answer": "장미"
+    },
+    {
+      "id": "w12965",
+      "korean": "파란색",
+      "english": "Blue",
+      "pos": "명",
+      "rank": 12965,
+      "complexity": "A",
+      "hanja": [
+        "色"
+      ],
+      "breakdown": [
+        {
+          "chunk": "파란색",
+          "type": "word",
+          "meaning": "파란색",
+          "color": "text-gray-300"
+        }
+      ],
+      "example_sentence": "파란색입니다. (Blue.)",
+      "cloze_prompt": "___ 입니다. (Blue)",
+      "cloze_answer": "파란색"
+    },
+    {
+      "id": "w13192",
+      "korean": "냉면",
+      "english": "Cold noodles soup",
+      "pos": "명",
+      "rank": 13192,
+      "complexity": "A",
+      "hanja": [
+        "冷",
+        "麵"
+      ],
+      "breakdown": [
+        {
+          "chunk": "냉면",
+          "type": "word",
+          "meaning": "냉면",
+          "color": "text-gray-300"
+        }
+      ],
+      "example_sentence": "냉면입니다. (Cold noodles soup.)",
+      "cloze_prompt": "___ 입니다. (Cold noodles soup)",
+      "cloze_answer": "냉면"
+    },
+    {
+      "id": "w13411",
+      "korean": "비빔밥",
+      "english": "Vegetarian dish of rice and vegetables",
+      "pos": "명",
+      "rank": 13411,
+      "complexity": "A",
+      "hanja": [],
+      "breakdown": [
+        {
+          "chunk": "비빔밥",
+          "type": "word",
+          "meaning": "비빔밥",
+          "color": "text-gray-300"
+        }
+      ],
+      "example_sentence": "비빔밥입니다. (Vegetarian dish of rice and vegetables.)",
+      "cloze_prompt": "___ 입니다. (Vegetarian dish of rice and vegetables)",
+      "cloze_answer": "비빔밥"
+    },
+    {
+      "id": "w13584",
+      "korean": "여든",
+      "english": "Eighty",
+      "pos": "수",
+      "rank": 13584,
+      "complexity": "A",
+      "hanja": [],
+      "breakdown": [
+        {
+          "chunk": "여든",
+          "type": "word",
+          "meaning": "여든",
+          "color": "text-gray-300"
+        }
+      ],
+      "example_sentence": "여든입니다. (Eighty.)",
+      "cloze_prompt": "___ 입니다. (Eighty)",
+      "cloze_answer": "여든"
+    },
+    {
+      "id": "w13695",
+      "korean": "일흔",
+      "english": "Seventy",
+      "pos": "수",
+      "rank": 13695,
+      "complexity": "A",
+      "hanja": [],
+      "breakdown": [
+        {
+          "chunk": "일흔",
+          "type": "word",
+          "meaning": "일흔",
+          "color": "text-gray-300"
+        }
+      ],
+      "example_sentence": "일흔입니다. (Seventy.)",
+      "cloze_prompt": "___ 입니다. (Seventy)",
+      "cloze_answer": "일흔"
+    },
+    {
+      "id": "w13987",
+      "korean": "화요일",
+      "english": "Tuesday",
+      "pos": "명",
+      "rank": 13987,
+      "complexity": "A",
+      "hanja": [
+        "火",
+        "曜",
+        "日"
+      ],
+      "breakdown": [
+        {
+          "chunk": "화요일",
+          "type": "word",
+          "meaning": "화요일",
+          "color": "text-gray-300"
+        }
+      ],
+      "example_sentence": "화요일입니다. (Tuesday.)",
+      "cloze_prompt": "___ 입니다. (Tuesday)",
+      "cloze_answer": "화요일"
+    },
+    {
+      "id": "w14518",
+      "korean": "선물하다",
+      "english": "Give a gift",
+      "pos": "동",
+      "rank": 14518,
+      "complexity": "A",
+      "hanja": [
+        "膳",
+        "物"
+      ],
+      "breakdown": [
+        {
+          "chunk": "선물하",
+          "type": "stem",
+          "meaning": "word stem",
+          "color": "emerald"
+        },
+        {
+          "chunk": "다",
+          "type": "verb_ending",
+          "meaning": "verb ending",
+          "color": "emerald"
+        }
+      ],
+      "example_sentence": "선물하다입니다. (Give a gift.)",
+      "cloze_prompt": "___ 입니다. (Give a gift)",
+      "cloze_answer": "선물하다"
+    },
+    {
+      "id": "w14611",
+      "korean": "얼음과자",
+      "english": "Ice cream",
+      "pos": "명",
+      "rank": 14611,
+      "complexity": "A",
+      "hanja": [
+        "菓",
+        "子"
+      ],
+      "breakdown": [
+        {
+          "chunk": "얼음과자",
+          "type": "word",
+          "meaning": "얼음과자",
+          "color": "text-gray-300"
+        }
+      ],
+      "example_sentence": "얼음과자입니다. (Ice cream.)",
+      "cloze_prompt": "___ 입니다. (Ice cream)",
+      "cloze_answer": "얼음과자"
+    },
+    {
+      "id": "w14695",
+      "korean": "요리하다",
+      "english": "To cook (food)",
+      "pos": "동",
+      "rank": 14695,
+      "complexity": "A",
+      "hanja": [
+        "理"
+      ],
+      "breakdown": [
+        {
+          "chunk": "요리하",
+          "type": "stem",
+          "meaning": "word stem",
+          "color": "emerald"
+        },
+        {
+          "chunk": "다",
+          "type": "verb_ending",
+          "meaning": "verb ending",
+          "color": "emerald"
+        }
+      ],
+      "example_sentence": "요리하다입니다. (To cook (food).)",
+      "cloze_prompt": "___ 입니다. (To cook (food))",
+      "cloze_answer": "요리하다"
+    },
+    {
+      "id": "w14947",
+      "korean": "칠",
+      "english": "Seven",
+      "pos": "수",
+      "rank": 14947,
+      "complexity": "A",
+      "hanja": [
+        "七"
+      ],
+      "breakdown": [
+        {
+          "chunk": "칠",
+          "type": "word",
+          "meaning": "칠",
+          "color": "text-gray-300"
+        }
+      ],
+      "example_sentence": "칠입니다. (Seven.)",
+      "cloze_prompt": "___ 입니다. (Seven)",
+      "cloze_answer": "칠"
+    },
+    {
+      "id": "w15360",
+      "korean": "다섯째",
+      "english": "Fifth",
+      "pos": "수",
+      "rank": 15360,
+      "complexity": "A",
+      "hanja": [],
+      "breakdown": [
+        {
+          "chunk": "다섯째",
+          "type": "word",
+          "meaning": "다섯째",
+          "color": "text-gray-300"
+        }
+      ],
+      "example_sentence": "다섯째입니다. (Fifth.)",
+      "cloze_prompt": "___ 입니다. (Fifth)",
+      "cloze_answer": "다섯째"
+    },
+    {
+      "id": "w15475",
+      "korean": "맛없다",
+      "english": "Bad flavor",
+      "pos": "형",
+      "rank": 15475,
+      "complexity": "A",
+      "hanja": [],
+      "breakdown": [
+        {
+          "chunk": "맛없",
+          "type": "stem",
+          "meaning": "word stem",
+          "color": "emerald"
+        },
+        {
+          "chunk": "다",
+          "type": "verb_ending",
+          "meaning": "verb ending",
+          "color": "emerald"
+        }
+      ],
+      "example_sentence": "맛없다입니다. (Bad flavor.)",
+      "cloze_prompt": "___ 입니다. (Bad flavor)",
+      "cloze_answer": "맛없다"
+    },
+    {
+      "id": "w15575",
+      "korean": "백",
+      "english": "Hundreds of",
+      "pos": "수",
+      "rank": 15575,
+      "complexity": "A",
+      "hanja": [
+        "百"
+      ],
+      "breakdown": [
+        {
+          "chunk": "백",
+          "type": "word",
+          "meaning": "백",
+          "color": "text-gray-300"
+        }
+      ],
+      "example_sentence": "백입니다. (Hundreds of.)",
+      "cloze_prompt": "___ 입니다. (Hundreds of)",
+      "cloze_answer": "백"
+    },
+    {
+      "id": "w15648",
+      "korean": "사십",
+      "english": "40",
+      "pos": "수",
+      "rank": 15648,
+      "complexity": "A",
+      "hanja": [
+        "四",
+        "十"
+      ],
+      "breakdown": [
+        {
+          "chunk": "사십",
+          "type": "word",
+          "meaning": "사십",
+          "color": "text-gray-300"
+        }
+      ],
+      "example_sentence": "사십입니다. (40.)",
+      "cloze_prompt": "___ 입니다. (40)",
+      "cloze_answer": "사십"
+    },
+    {
+      "id": "w16291",
+      "korean": "팔",
+      "english": "eight",
+      "pos": "수",
+      "rank": 16291,
+      "complexity": "A",
+      "hanja": [
+        "八"
+      ],
+      "breakdown": [
+        {
+          "chunk": "팔",
+          "type": "word",
+          "meaning": "팔",
+          "color": "text-gray-300"
+        }
+      ],
+      "example_sentence": "팔입니다. (eight.)",
+      "cloze_prompt": "___ 입니다. (eight)",
+      "cloze_answer": "팔"
+    },
+    {
+      "id": "w17194",
+      "korean": "실례하다",
+      "english": "To be impolite",
+      "pos": "동",
+      "rank": 17194,
+      "complexity": "A",
+      "hanja": [
+        "失",
+        "禮"
+      ],
+      "breakdown": [
+        {
+          "chunk": "실례하",
+          "type": "stem",
+          "meaning": "word stem",
+          "color": "emerald"
+        },
+        {
+          "chunk": "다",
+          "type": "verb_ending",
+          "meaning": "verb ending",
+          "color": "emerald"
+        }
+      ],
+      "example_sentence": "실례하다입니다. (To be impolite.)",
+      "cloze_prompt": "___ 입니다. (To be impolite)",
+      "cloze_answer": "실례하다"
+    },
+    {
+      "id": "w17283",
+      "korean": "여섯",
+      "english": "Six",
+      "pos": "수",
+      "rank": 17283,
+      "complexity": "A",
+      "hanja": [],
+      "breakdown": [
+        {
+          "chunk": "여섯",
+          "type": "word",
+          "meaning": "여섯",
+          "color": "text-gray-300"
+        }
+      ],
+      "example_sentence": "여섯입니다. (Six.)",
+      "cloze_prompt": "___ 입니다. (Six)",
+      "cloze_answer": "여섯"
+    },
+    {
+      "id": "w17406",
+      "korean": "육",
+      "english": "The number six",
+      "pos": "수",
+      "rank": 17406,
+      "complexity": "A",
+      "hanja": [],
+      "breakdown": [
+        {
+          "chunk": "육",
+          "type": "word",
+          "meaning": "육",
+          "color": "text-gray-300"
+        }
+      ],
+      "example_sentence": "육입니다. (The number six.)",
+      "cloze_prompt": "___ 입니다. (The number six)",
+      "cloze_answer": "육"
+    },
+    {
+      "id": "w17461",
+      "korean": "일곱",
+      "english": "Seven",
+      "pos": "수",
+      "rank": 17461,
+      "complexity": "A",
+      "hanja": [],
+      "breakdown": [
+        {
+          "chunk": "일곱",
+          "type": "word",
+          "meaning": "일곱",
+          "color": "text-gray-300"
+        }
+      ],
+      "example_sentence": "일곱입니다. (Seven.)",
+      "cloze_prompt": "___ 입니다. (Seven)",
+      "cloze_answer": "일곱"
+    },
+    {
+      "id": "w18764",
+      "korean": "삼십",
+      "english": "30",
+      "pos": "수",
+      "rank": 18764,
+      "complexity": "A",
+      "hanja": [
+        "三",
+        "十"
+      ],
+      "breakdown": [
+        {
+          "chunk": "삼십",
+          "type": "word",
+          "meaning": "삼십",
+          "color": "text-gray-300"
+        }
+      ],
+      "example_sentence": "삼십입니다. (30.)",
+      "cloze_prompt": "___ 입니다. (30)",
+      "cloze_answer": "삼십"
+    },
+    {
+      "id": "w19100",
+      "korean": "오십",
+      "english": "Fifty",
+      "pos": "수",
+      "rank": 19100,
+      "complexity": "A",
+      "hanja": [
+        "五",
+        "十"
+      ],
+      "breakdown": [
+        {
+          "chunk": "오십",
+          "type": "word",
+          "meaning": "오십",
+          "color": "text-gray-300"
+        }
+      ],
+      "example_sentence": "오십입니다. (Fifty.)",
+      "cloze_prompt": "___ 입니다. (Fifty)",
+      "cloze_answer": "오십"
+    },
+    {
+      "id": "w19454",
+      "korean": "중국어",
+      "english": "Chinese",
+      "pos": "명",
+      "rank": 19454,
+      "complexity": "A",
+      "hanja": [
+        "中",
+        "國",
+        "語"
+      ],
+      "breakdown": [
+        {
+          "chunk": "중국어",
+          "type": "word",
+          "meaning": "중국어",
+          "color": "text-gray-300"
+        }
+      ],
+      "example_sentence": "중국어입니다. (Chinese.)",
+      "cloze_prompt": "___ 입니다. (Chinese)",
+      "cloze_answer": "중국어"
+    },
+    {
+      "id": "w19607",
+      "korean": "칠십",
+      "english": "Seventy",
+      "pos": "수",
+      "rank": 19607,
+      "complexity": "A",
+      "hanja": [
+        "七",
+        "十"
+      ],
+      "breakdown": [
+        {
+          "chunk": "칠십",
+          "type": "word",
+          "meaning": "칠십",
+          "color": "text-gray-300"
+        }
+      ],
+      "example_sentence": "칠십입니다. (Seventy.)",
+      "cloze_prompt": "___ 입니다. (Seventy)",
+      "cloze_answer": "칠십"
+    },
+    {
+      "id": "w20314",
+      "korean": "다섯째",
+      "english": "Fifth",
+      "pos": "관",
+      "rank": 20314,
+      "complexity": "A",
+      "hanja": [],
+      "breakdown": [
+        {
+          "chunk": "다섯째",
+          "type": "word",
+          "meaning": "다섯째",
+          "color": "text-gray-300"
+        }
+      ],
+      "example_sentence": "다섯째입니다. (Fifth.)",
+      "cloze_prompt": "___ 입니다. (Fifth)",
+      "cloze_answer": "다섯째"
+    },
+    {
+      "id": "w20886",
+      "korean": "사탕",
+      "english": "Sugar",
+      "pos": "명",
+      "rank": 20886,
+      "complexity": "A",
+      "hanja": [
+        "沙",
+        "糖"
+      ],
+      "breakdown": [
+        {
+          "chunk": "사탕",
+          "type": "word",
+          "meaning": "사탕",
+          "color": "text-gray-300"
+        }
+      ],
+      "example_sentence": "사탕입니다. (Sugar.)",
+      "cloze_prompt": "___ 입니다. (Sugar)",
+      "cloze_answer": "사탕"
+    }
+  ],
+  "blueprint": [
+    "Tier 2 vocabulary (Complexity A, rank >500)",
+    "Extend your foundation with mid-frequency words",
+    "Mix with Tier 1 in Boss Mode for interleaving",
+    "Aim for 85%+ accuracy before moving to Tier 3"
+  ],
+  "mode": "pattern_recognition"
+}

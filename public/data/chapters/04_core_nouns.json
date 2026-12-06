@@ -1,0 +1,715 @@
+{
+  "id": "ch01",
+  "chapter": 1,
+  "title": "04 Core Nouns",
+  "tier": 1,
+  "pos_category": "nouns",
+  "word_count": 288,
+  "cards": [
+    {
+      "id": "w1",
+      "korean": "것",
+      "english": "A thing or an object",
+      "pos": "의",
+      "rank": 1,
+      "complexity": "A",
+      "hanja": [],
+      "breakdown": [
+        {
+          "chunk": "것",
+          "type": "word",
+          "meaning": "것",
+          "color": "text-gray-300"
+        }
+      ],
+      "example_sentence": "것입니다. (A thing or an object.)",
+      "cloze_prompt": "___ 입니다. (A thing or an object)",
+      "cloze_answer": "것"
+    },
+    {
+      "id": "w2",
+      "korean": "하다",
+      "english": "To do",
+      "pos": "동",
+      "rank": 2,
+      "complexity": "A",
+      "hanja": [],
+      "breakdown": [
+        {
+          "chunk": "하",
+          "type": "stem",
+          "meaning": "word stem",
+          "color": "emerald"
+        },
+        {
+          "chunk": "다",
+          "type": "verb_ending",
+          "meaning": "verb ending",
+          "color": "emerald"
+        }
+      ],
+      "example_sentence": "하다입니다. (To do.)",
+      "cloze_prompt": "___ 입니다. (To do)",
+      "cloze_answer": "하다"
+    },
+    {
+      "id": "w3",
+      "korean": "있다",
+      "english": "1. to be (in a place); to exist 2. to have",
+      "pos": "보",
+      "rank": 3,
+      "complexity": "A",
+      "hanja": [],
+      "breakdown": [
+        {
+          "chunk": "있",
+          "type": "stem",
+          "meaning": "word stem",
+          "color": "emerald"
+        },
+        {
+          "chunk": "다",
+          "type": "verb_ending",
+          "meaning": "verb ending",
+          "color": "emerald"
+        }
+      ],
+      "example_sentence": "있다입니다. (1. to be (in a place); to exist 2. to have.)",
+      "cloze_prompt": "___ 입니다. (1. to be (in a place); to exist 2. to have)",
+      "cloze_answer": "있다"
+    },
+    {
+      "id": "w4",
+      "korean": "있다",
+      "english": "To be",
+      "pos": "형",
+      "rank": 4,
+      "complexity": "A",
+      "hanja": [],
+      "breakdown": [
+        {
+          "chunk": "있",
+          "type": "stem",
+          "meaning": "word stem",
+          "color": "emerald"
+        },
+        {
+          "chunk": "다",
+          "type": "verb_ending",
+          "meaning": "verb ending",
+          "color": "emerald"
+        }
+      ],
+      "example_sentence": "있다입니다. (To be.)",
+      "cloze_prompt": "___ 입니다. (To be)",
+      "cloze_answer": "있다"
+    },
+    {
+      "id": "w5",
+      "korean": "되다",
+      "english": "to become; (of a time) to come, to arrive",
+      "pos": "동",
+      "rank": 5,
+      "complexity": "A",
+      "hanja": [],
+      "breakdown": [
+        {
+          "chunk": "되",
+          "type": "stem",
+          "meaning": "word stem",
+          "color": "emerald"
+        },
+        {
+          "chunk": "다",
+          "type": "verb_ending",
+          "meaning": "verb ending",
+          "color": "emerald"
+        }
+      ],
+      "example_sentence": "되다입니다. (to become; (of a time) to come, to arrive.)",
+      "cloze_prompt": "___ 입니다. (to become; (of a time) to come, to arrive)",
+      "cloze_answer": "되다"
+    },
+    {
+      "id": "w6",
+      "korean": "수",
+      "english": "way, method, means",
+      "pos": "의",
+      "rank": 6,
+      "complexity": "A",
+      "hanja": [],
+      "breakdown": [
+        {
+          "chunk": "수",
+          "type": "word",
+          "meaning": "수",
+          "color": "text-gray-300"
+        }
+      ],
+      "example_sentence": "수입니다. (way, method, means.)",
+      "cloze_prompt": "___ 입니다. (way, method, means)",
+      "cloze_answer": "수"
+    },
+    {
+      "id": "w7",
+      "korean": "하다",
+      "english": "To do",
+      "pos": "보",
+      "rank": 7,
+      "complexity": "A",
+      "hanja": [],
+      "breakdown": [
+        {
+          "chunk": "하",
+          "type": "stem",
+          "meaning": "word stem",
+          "color": "emerald"
+        },
+        {
+          "chunk": "다",
+          "type": "verb_ending",
+          "meaning": "verb ending",
+          "color": "emerald"
+        }
+      ],
+      "example_sentence": "하다입니다. (To do.)",
+      "cloze_prompt": "___ 입니다. (To do)",
+      "cloze_answer": "하다"
+    },
+    {
+      "id": "w8",
+      "korean": "나",
+      "english": "I",
+      "pos": "대",
+      "rank": 8,
+      "complexity": "A",
+      "hanja": [],
+      "breakdown": [
+        {
+          "chunk": "나",
+          "type": "word",
+          "meaning": "나",
+          "color": "text-gray-300"
+        }
+      ],
+      "example_sentence": "나입니다. (I.)",
+      "cloze_prompt": "___ 입니다. (I)",
+      "cloze_answer": "나"
+    },
+    {
+      "id": "w9",
+      "korean": "그",
+      "english": "He, That",
+      "pos": "관",
+      "rank": 9,
+      "complexity": "A",
+      "hanja": [],
+      "breakdown": [
+        {
+          "chunk": "그",
+          "type": "word",
+          "meaning": "그",
+          "color": "text-gray-300"
+        }
+      ],
+      "example_sentence": "그입니다. (He, That.)",
+      "cloze_prompt": "___ 입니다. (He, That)",
+      "cloze_answer": "그"
+    },
+    {
+      "id": "w10",
+      "korean": "없다",
+      "english": "Do not exist, absent",
+      "pos": "형",
+      "rank": 10,
+      "complexity": "A",
+      "hanja": [],
+      "breakdown": [
+        {
+          "chunk": "없",
+          "type": "stem",
+          "meaning": "word stem",
+          "color": "emerald"
+        },
+        {
+          "chunk": "다",
+          "type": "verb_ending",
+          "meaning": "verb ending",
+          "color": "emerald"
+        }
+      ],
+      "example_sentence": "없다입니다. (Do not exist, absent.)",
+      "cloze_prompt": "___ 입니다. (Do not exist, absent)",
+      "cloze_answer": "없다"
+    },
+    {
+      "id": "w11",
+      "korean": "않다",
+      "english": "To not do",
+      "pos": "보",
+      "rank": 11,
+      "complexity": "A",
+      "hanja": [],
+      "breakdown": [
+        {
+          "chunk": "않",
+          "type": "stem",
+          "meaning": "word stem",
+          "color": "emerald"
+        },
+        {
+          "chunk": "다",
+          "type": "verb_ending",
+          "meaning": "verb ending",
+          "color": "emerald"
+        }
+      ],
+      "example_sentence": "않다입니다. (To not do.)",
+      "cloze_prompt": "___ 입니다. (To not do)",
+      "cloze_answer": "않다"
+    },
+    {
+      "id": "w12",
+      "korean": "사람",
+      "english": "Person",
+      "pos": "명",
+      "rank": 12,
+      "complexity": "A",
+      "hanja": [],
+      "breakdown": [
+        {
+          "chunk": "사람",
+          "type": "word",
+          "meaning": "사람",
+          "color": "text-gray-300"
+        }
+      ],
+      "example_sentence": "사람입니다. (Person.)",
+      "cloze_prompt": "___ 입니다. (Person)",
+      "cloze_answer": "사람"
+    },
+    {
+      "id": "w13",
+      "korean": "우리",
+      "english": "we, our",
+      "pos": "대",
+      "rank": 13,
+      "complexity": "A",
+      "hanja": [],
+      "breakdown": [
+        {
+          "chunk": "우리",
+          "type": "word",
+          "meaning": "우리",
+          "color": "text-gray-300"
+        }
+      ],
+      "example_sentence": "우리입니다. (we, our.)",
+      "cloze_prompt": "___ 입니다. (we, our)",
+      "cloze_answer": "우리"
+    },
+    {
+      "id": "w14",
+      "korean": "이",
+      "english": "A person, This",
+      "pos": "관",
+      "rank": 14,
+      "complexity": "A",
+      "hanja": [],
+      "breakdown": [
+        {
+          "chunk": "",
+          "type": "stem",
+          "meaning": "word stem",
+          "color": "text-gray-300"
+        },
+        {
+          "chunk": "이",
+          "type": "subject_particle",
+          "meaning": "subject particle",
+          "color": "cyan"
+        }
+      ],
+      "example_sentence": "이입니다. (A person, This.)",
+      "cloze_prompt": "___ 입니다. (A person, This)",
+      "cloze_answer": "이"
+    },
+    {
+      "id": "w15",
+      "korean": "그",
+      "english": "He, That",
+      "pos": "대",
+      "rank": 15,
+      "complexity": "A",
+      "hanja": [],
+      "breakdown": [
+        {
+          "chunk": "그",
+          "type": "word",
+          "meaning": "그",
+          "color": "text-gray-300"
+        }
+      ],
+      "example_sentence": "그입니다. (He, That.)",
+      "cloze_prompt": "___ 입니다. (He, That)",
+      "cloze_answer": "그"
+    },
+    {
+      "id": "w16",
+      "korean": "아니다",
+      "english": "To not be",
+      "pos": "형",
+      "rank": 16,
+      "complexity": "A",
+      "hanja": [],
+      "breakdown": [
+        {
+          "chunk": "아니",
+          "type": "stem",
+          "meaning": "word stem",
+          "color": "emerald"
+        },
+        {
+          "chunk": "다",
+          "type": "verb_ending",
+          "meaning": "verb ending",
+          "color": "emerald"
+        }
+      ],
+      "example_sentence": "아니다입니다. (To not be.)",
+      "cloze_prompt": "___ 입니다. (To not be)",
+      "cloze_answer": "아니다"
+    },
+    {
+      "id": "w17",
+      "korean": "보다",
+      "english": "To see, to watch, to look at",
+      "pos": "동",
+      "rank": 17,
+      "complexity": "A",
+      "hanja": [],
+      "breakdown": [
+        {
+          "chunk": "보",
+          "type": "stem",
+          "meaning": "word stem",
+          "color": "emerald"
+        },
+        {
+          "chunk": "다",
+          "type": "verb_ending",
+          "meaning": "verb ending",
+          "color": "emerald"
+        }
+      ],
+      "example_sentence": "보다입니다. (To see, to watch, to look at.)",
+      "cloze_prompt": "___ 입니다. (To see, to watch, to look at)",
+      "cloze_answer": "보다"
+    },
+    {
+      "id": "w19",
+      "korean": "때",
+      "english": "occasion; time",
+      "pos": "명",
+      "rank": 19,
+      "complexity": "A",
+      "hanja": [],
+      "breakdown": [
+        {
+          "chunk": "때",
+          "type": "word",
+          "meaning": "때",
+          "color": "text-gray-300"
+        }
+      ],
+      "example_sentence": "때입니다. (occasion; time.)",
+      "cloze_prompt": "___ 입니다. (occasion; time)",
+      "cloze_answer": "때"
+    },
+    {
+      "id": "w20",
+      "korean": "거",
+      "english": "thing",
+      "pos": "의",
+      "rank": 20,
+      "complexity": "A",
+      "hanja": [],
+      "breakdown": [
+        {
+          "chunk": "거",
+          "type": "word",
+          "meaning": "거",
+          "color": "text-gray-300"
+        }
+      ],
+      "example_sentence": "거입니다. (thing.)",
+      "cloze_prompt": "___ 입니다. (thing)",
+      "cloze_answer": "거"
+    },
+    {
+      "id": "w21",
+      "korean": "보다",
+      "english": "to try out (+auxiliary)",
+      "pos": "보",
+      "rank": 21,
+      "complexity": "A",
+      "hanja": [],
+      "breakdown": [
+        {
+          "chunk": "보",
+          "type": "stem",
+          "meaning": "word stem",
+          "color": "emerald"
+        },
+        {
+          "chunk": "다",
+          "type": "verb_ending",
+          "meaning": "verb ending",
+          "color": "emerald"
+        }
+      ],
+      "example_sentence": "보다입니다. (to try out (+auxiliary).)",
+      "cloze_prompt": "___ 입니다. (to try out (+auxiliary))",
+      "cloze_answer": "보다"
+    },
+    {
+      "id": "w22",
+      "korean": "같다",
+      "english": "To be similar",
+      "pos": "형",
+      "rank": 22,
+      "complexity": "A",
+      "hanja": [],
+      "breakdown": [
+        {
+          "chunk": "같",
+          "type": "stem",
+          "meaning": "word stem",
+          "color": "emerald"
+        },
+        {
+          "chunk": "다",
+          "type": "verb_ending",
+          "meaning": "verb ending",
+          "color": "emerald"
+        }
+      ],
+      "example_sentence": "같다입니다. (To be similar.)",
+      "cloze_prompt": "___ 입니다. (To be similar)",
+      "cloze_answer": "같다"
+    },
+    {
+      "id": "w23",
+      "korean": "주다",
+      "english": "To give, to do for a person",
+      "pos": "보",
+      "rank": 23,
+      "complexity": "A",
+      "hanja": [],
+      "breakdown": [
+        {
+          "chunk": "주",
+          "type": "stem",
+          "meaning": "word stem",
+          "color": "emerald"
+        },
+        {
+          "chunk": "다",
+          "type": "verb_ending",
+          "meaning": "verb ending",
+          "color": "emerald"
+        }
+      ],
+      "example_sentence": "주다입니다. (To give, to do for a person.)",
+      "cloze_prompt": "___ 입니다. (To give, to do for a person)",
+      "cloze_answer": "주다"
+    },
+    {
+      "id": "w25",
+      "korean": "가다",
+      "english": "To go",
+      "pos": "동",
+      "rank": 25,
+      "complexity": "A",
+      "hanja": [],
+      "breakdown": [
+        {
+          "chunk": "가",
+          "type": "stem",
+          "meaning": "word stem",
+          "color": "emerald"
+        },
+        {
+          "chunk": "다",
+          "type": "verb_ending",
+          "meaning": "verb ending",
+          "color": "emerald"
+        }
+      ],
+      "example_sentence": "가다입니다. (To go.)",
+      "cloze_prompt": "___ 입니다. (To go)",
+      "cloze_answer": "가다"
+    },
+    {
+      "id": "w26",
+      "korean": "년",
+      "english": "Year",
+      "pos": "의",
+      "rank": 26,
+      "complexity": "A",
+      "hanja": [
+        "年"
+      ],
+      "breakdown": [
+        {
+          "chunk": "년",
+          "type": "word",
+          "meaning": "년",
+          "color": "text-gray-300"
+        }
+      ],
+      "example_sentence": "년입니다. (Year.)",
+      "cloze_prompt": "___ 입니다. (Year)",
+      "cloze_answer": "년"
+    },
+    {
+      "id": "w27",
+      "korean": "한",
+      "english": "One, a single",
+      "pos": "관",
+      "rank": 27,
+      "complexity": "A",
+      "hanja": [],
+      "breakdown": [
+        {
+          "chunk": "한",
+          "type": "word",
+          "meaning": "한",
+          "color": "text-gray-300"
+        }
+      ],
+      "example_sentence": "한입니다. (One, a single.)",
+      "cloze_prompt": "___ 입니다. (One, a single)",
+      "cloze_answer": "한"
+    },
+    {
+      "id": "w28",
+      "korean": "말",
+      "english": "words,speaking",
+      "pos": "명",
+      "rank": 28,
+      "complexity": "A",
+      "hanja": [],
+      "breakdown": [
+        {
+          "chunk": "말",
+          "type": "word",
+          "meaning": "말",
+          "color": "text-gray-300"
+        }
+      ],
+      "example_sentence": "말입니다. (words,speaking.)",
+      "cloze_prompt": "___ 입니다. (words,speaking)",
+      "cloze_answer": "말"
+    },
+    {
+      "id": "w29",
+      "korean": "일",
+      "english": "Work",
+      "pos": "명",
+      "rank": 29,
+      "complexity": "A",
+      "hanja": [],
+      "breakdown": [
+        {
+          "chunk": "일",
+          "type": "word",
+          "meaning": "일",
+          "color": "text-gray-300"
+        }
+      ],
+      "example_sentence": "일입니다. (Work.)",
+      "cloze_prompt": "___ 입니다. (Work)",
+      "cloze_answer": "일"
+    },
+    {
+      "id": "w30",
+      "korean": "이",
+      "english": "A person, This",
+      "pos": "대",
+      "rank": 30,
+      "complexity": "A",
+      "hanja": [],
+      "breakdown": [
+        {
+          "chunk": "",
+          "type": "stem",
+          "meaning": "word stem",
+          "color": "text-gray-300"
+        },
+        {
+          "chunk": "이",
+          "type": "subject_particle",
+          "meaning": "subject particle",
+          "color": "cyan"
+        }
+      ],
+      "example_sentence": "이입니다. (A person, This.)",
+      "cloze_prompt": "___ 입니다. (A person, This)",
+      "cloze_answer": "이"
+    },
+    {
+      "id": "w31",
+      "korean": "때문",
+      "english": "Because of",
+      "pos": "의",
+      "rank": 31,
+      "complexity": "A",
+      "hanja": [],
+      "breakdown": [
+        {
+          "chunk": "때문",
+          "type": "word",
+          "meaning": "때문",
+          "color": "text-gray-300"
+        }
+      ],
+      "example_sentence": "때문입니다. (Because of.)",
+      "cloze_prompt": "___ 입니다. (Because of)",
+      "cloze_answer": "때문"
+    },
+    {
+      "id": "w32",
+      "korean": "말하다",
+      "english": "Speak",
+      "pos": "동",
+      "rank": 32,
+      "complexity": "A",
+      "hanja": [],
+      "breakdown": [
+        {
+          "chunk": "말하",
+          "type": "stem",
+          "meaning": "word stem",
+          "color": "emerald"
+        },
+        {
+          "chunk": "다",
+          "type": "verb_ending",
+          "meaning": "verb ending",
+          "color": "emerald"
+        }
+      ],
+      "example_sentence": "말하다입니다. (Speak.)",
+      "cloze_prompt": "___ 입니다. (Speak)",
+      "cloze_answer": "말하다"
+    }
+  ],
+  "blueprint": [
+    "Core nouns - Tier 1 (most frequent)",
+    "Build passive recognition and active recall",
+    "Practice until response time < 1.2 seconds",
+    "Master these before advancing to Tier 2"
+  ],
+  "mode": "pattern_recognition"
+}

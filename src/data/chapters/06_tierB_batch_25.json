@@ -1,0 +1,726 @@
+{
+  "id": "ch49",
+  "chapter": 49,
+  "title": "Tier B Batch 25",
+  "tier": 3,
+  "word_count": 30,
+  "cards": [
+    {
+      "id": "w1805",
+      "korean": "달려가다",
+      "english": "Run, rush, dash",
+      "pos": "동",
+      "rank": 1805,
+      "complexity": "B",
+      "hanja": [],
+      "breakdown": [
+        {
+          "chunk": "달려가",
+          "type": "stem",
+          "meaning": "word stem",
+          "color": "emerald"
+        },
+        {
+          "chunk": "다",
+          "type": "verb_ending",
+          "meaning": "verb ending",
+          "color": "emerald"
+        }
+      ],
+      "example_sentence": "달려가다입니다. (Run, rush, dash.)",
+      "cloze_prompt": "___ 입니다. (Run, rush, dash)",
+      "cloze_answer": "달려가다"
+    },
+    {
+      "id": "w1806",
+      "korean": "방문",
+      "english": "A visit",
+      "pos": "명",
+      "rank": 1806,
+      "complexity": "B",
+      "hanja": [
+        "訪",
+        "問"
+      ],
+      "breakdown": [
+        {
+          "chunk": "방문",
+          "type": "word",
+          "meaning": "방문",
+          "color": "text-gray-300"
+        }
+      ],
+      "example_sentence": "방문입니다. (A visit.)",
+      "cloze_prompt": "___ 입니다. (A visit)",
+      "cloze_answer": "방문"
+    },
+    {
+      "id": "w1807",
+      "korean": "불만",
+      "english": "Dissatisfaction",
+      "pos": "명",
+      "rank": 1807,
+      "complexity": "B",
+      "hanja": [
+        "滿"
+      ],
+      "breakdown": [
+        {
+          "chunk": "불만",
+          "type": "word",
+          "meaning": "불만",
+          "color": "text-gray-300"
+        }
+      ],
+      "example_sentence": "불만입니다. (Dissatisfaction.)",
+      "cloze_prompt": "___ 입니다. (Dissatisfaction)",
+      "cloze_answer": "불만"
+    },
+    {
+      "id": "w1808",
+      "korean": "불편하다",
+      "english": "To be unpleasant",
+      "pos": "형",
+      "rank": 1808,
+      "complexity": "B",
+      "hanja": [
+        "便"
+      ],
+      "breakdown": [
+        {
+          "chunk": "불편하",
+          "type": "stem",
+          "meaning": "word stem",
+          "color": "emerald"
+        },
+        {
+          "chunk": "다",
+          "type": "verb_ending",
+          "meaning": "verb ending",
+          "color": "emerald"
+        }
+      ],
+      "example_sentence": "불편하다입니다. (To be unpleasant.)",
+      "cloze_prompt": "___ 입니다. (To be unpleasant)",
+      "cloze_answer": "불편하다"
+    },
+    {
+      "id": "w1809",
+      "korean": "실제",
+      "english": "The truth, a fact",
+      "pos": "명",
+      "rank": 1809,
+      "complexity": "B",
+      "hanja": [
+        "實",
+        "際"
+      ],
+      "breakdown": [
+        {
+          "chunk": "실제",
+          "type": "word",
+          "meaning": "실제",
+          "color": "text-gray-300"
+        }
+      ],
+      "example_sentence": "실제입니다. (The truth, a fact.)",
+      "cloze_prompt": "___ 입니다. (The truth, a fact)",
+      "cloze_answer": "실제"
+    },
+    {
+      "id": "w1810",
+      "korean": "종",
+      "english": "A sort, kind, species",
+      "pos": "명",
+      "rank": 1810,
+      "complexity": "B",
+      "hanja": [
+        "種"
+      ],
+      "breakdown": [
+        {
+          "chunk": "종",
+          "type": "word",
+          "meaning": "종",
+          "color": "text-gray-300"
+        }
+      ],
+      "example_sentence": "종입니다. (A sort, kind, species.)",
+      "cloze_prompt": "___ 입니다. (A sort, kind, species)",
+      "cloze_answer": "종"
+    },
+    {
+      "id": "w1811",
+      "korean": "피",
+      "english": "Blood (is flowing)",
+      "pos": "명",
+      "rank": 1811,
+      "complexity": "B",
+      "hanja": [],
+      "breakdown": [
+        {
+          "chunk": "피",
+          "type": "word",
+          "meaning": "피",
+          "color": "text-gray-300"
+        }
+      ],
+      "example_sentence": "피입니다. (Blood (is flowing).)",
+      "cloze_prompt": "___ 입니다. (Blood (is flowing))",
+      "cloze_answer": "피"
+    },
+    {
+      "id": "w1814",
+      "korean": "관객",
+      "english": "Spectator",
+      "pos": "명",
+      "rank": 1814,
+      "complexity": "B",
+      "hanja": [
+        "觀",
+        "客"
+      ],
+      "breakdown": [
+        {
+          "chunk": "관객",
+          "type": "word",
+          "meaning": "관객",
+          "color": "text-gray-300"
+        }
+      ],
+      "example_sentence": "관객입니다. (Spectator.)",
+      "cloze_prompt": "___ 입니다. (Spectator)",
+      "cloze_answer": "관객"
+    },
+    {
+      "id": "w1818",
+      "korean": "밀리미터",
+      "english": "Millimeter",
+      "pos": "의",
+      "rank": 1818,
+      "complexity": "B",
+      "hanja": [],
+      "breakdown": [
+        {
+          "chunk": "밀리미터",
+          "type": "word",
+          "meaning": "밀리미터",
+          "color": "text-gray-300"
+        }
+      ],
+      "example_sentence": "밀리미터입니다. (Millimeter.)",
+      "cloze_prompt": "___ 입니다. (Millimeter)",
+      "cloze_answer": "밀리미터"
+    },
+    {
+      "id": "w1820",
+      "korean": "숫자",
+      "english": "A figure, number",
+      "pos": "명",
+      "rank": 1820,
+      "complexity": "B",
+      "hanja": [
+        "數",
+        "字"
+      ],
+      "breakdown": [
+        {
+          "chunk": "숫자",
+          "type": "word",
+          "meaning": "숫자",
+          "color": "text-gray-300"
+        }
+      ],
+      "example_sentence": "숫자입니다. (A figure, number.)",
+      "cloze_prompt": "___ 입니다. (A figure, number)",
+      "cloze_answer": "숫자"
+    },
+    {
+      "id": "w1821",
+      "korean": "열",
+      "english": "Heat",
+      "pos": "명",
+      "rank": 1821,
+      "complexity": "B",
+      "hanja": [
+        "熱"
+      ],
+      "breakdown": [
+        {
+          "chunk": "열",
+          "type": "word",
+          "meaning": "열",
+          "color": "text-gray-300"
+        }
+      ],
+      "example_sentence": "열입니다. (Heat.)",
+      "cloze_prompt": "___ 입니다. (Heat)",
+      "cloze_answer": "열"
+    },
+    {
+      "id": "w1827",
+      "korean": "계산",
+      "english": "Calculation",
+      "pos": "명",
+      "rank": 1827,
+      "complexity": "B",
+      "hanja": [
+        "計",
+        "算"
+      ],
+      "breakdown": [
+        {
+          "chunk": "계산",
+          "type": "word",
+          "meaning": "계산",
+          "color": "text-gray-300"
+        }
+      ],
+      "example_sentence": "계산입니다. (Calculation.)",
+      "cloze_prompt": "___ 입니다. (Calculation)",
+      "cloze_answer": "계산"
+    },
+    {
+      "id": "w1829",
+      "korean": "놀랍다",
+      "english": "To be surprising",
+      "pos": "형",
+      "rank": 1829,
+      "complexity": "B",
+      "hanja": [],
+      "breakdown": [
+        {
+          "chunk": "놀랍",
+          "type": "stem",
+          "meaning": "word stem",
+          "color": "emerald"
+        },
+        {
+          "chunk": "다",
+          "type": "verb_ending",
+          "meaning": "verb ending",
+          "color": "emerald"
+        }
+      ],
+      "example_sentence": "놀랍다입니다. (To be surprising.)",
+      "cloze_prompt": "___ 입니다. (To be surprising)",
+      "cloze_answer": "놀랍다"
+    },
+    {
+      "id": "w1832",
+      "korean": "예전",
+      "english": "Old days, former days",
+      "pos": "명",
+      "rank": 1832,
+      "complexity": "B",
+      "hanja": [],
+      "breakdown": [
+        {
+          "chunk": "예전",
+          "type": "word",
+          "meaning": "예전",
+          "color": "text-gray-300"
+        }
+      ],
+      "example_sentence": "예전입니다. (Old days, former days.)",
+      "cloze_prompt": "___ 입니다. (Old days, former days)",
+      "cloze_answer": "예전"
+    },
+    {
+      "id": "w1833",
+      "korean": "저",
+      "english": "That",
+      "pos": "감",
+      "rank": 1833,
+      "complexity": "B",
+      "hanja": [],
+      "breakdown": [
+        {
+          "chunk": "저",
+          "type": "word",
+          "meaning": "저",
+          "color": "text-gray-300"
+        }
+      ],
+      "example_sentence": "저입니다. (That.)",
+      "cloze_prompt": "___ 입니다. (That)",
+      "cloze_answer": "저"
+    },
+    {
+      "id": "w1834",
+      "korean": "전기",
+      "english": "Electricity",
+      "pos": "명",
+      "rank": 1834,
+      "complexity": "B",
+      "hanja": [
+        "電",
+        "氣"
+      ],
+      "breakdown": [
+        {
+          "chunk": "전기",
+          "type": "word",
+          "meaning": "전기",
+          "color": "text-gray-300"
+        }
+      ],
+      "example_sentence": "전기입니다. (Electricity.)",
+      "cloze_prompt": "___ 입니다. (Electricity)",
+      "cloze_answer": "전기"
+    },
+    {
+      "id": "w1837",
+      "korean": "틀리다",
+      "english": "To be turned, warped 2) go wrong, be mistaken",
+      "pos": "동",
+      "rank": 1837,
+      "complexity": "B",
+      "hanja": [],
+      "breakdown": [
+        {
+          "chunk": "틀리",
+          "type": "stem",
+          "meaning": "word stem",
+          "color": "emerald"
+        },
+        {
+          "chunk": "다",
+          "type": "verb_ending",
+          "meaning": "verb ending",
+          "color": "emerald"
+        }
+      ],
+      "example_sentence": "틀리다입니다. (To be turned, warped 2) go wrong, be mistaken.)",
+      "cloze_prompt": "___ 입니다. (To be turned, warped 2) go wrong, be mistaken)",
+      "cloze_answer": "틀리다"
+    },
+    {
+      "id": "w1840",
+      "korean": "모델",
+      "english": "Model",
+      "pos": "명",
+      "rank": 1840,
+      "complexity": "B",
+      "hanja": [],
+      "breakdown": [
+        {
+          "chunk": "모델",
+          "type": "word",
+          "meaning": "모델",
+          "color": "text-gray-300"
+        }
+      ],
+      "example_sentence": "모델입니다. (Model.)",
+      "cloze_prompt": "___ 입니다. (Model)",
+      "cloze_answer": "모델"
+    },
+    {
+      "id": "w1841",
+      "korean": "붓다",
+      "english": "to pour (water, liquid)",
+      "pos": "동",
+      "rank": 1841,
+      "complexity": "B",
+      "hanja": [],
+      "breakdown": [
+        {
+          "chunk": "붓",
+          "type": "stem",
+          "meaning": "word stem",
+          "color": "emerald"
+        },
+        {
+          "chunk": "다",
+          "type": "verb_ending",
+          "meaning": "verb ending",
+          "color": "emerald"
+        }
+      ],
+      "example_sentence": "붓다입니다. (to pour (water, liquid).)",
+      "cloze_prompt": "___ 입니다. (to pour (water, liquid))",
+      "cloze_answer": "붓다"
+    },
+    {
+      "id": "w1848",
+      "korean": "고모",
+      "english": "A paternal aunt",
+      "pos": "명",
+      "rank": 1848,
+      "complexity": "B",
+      "hanja": [
+        "姑",
+        "母"
+      ],
+      "breakdown": [
+        {
+          "chunk": "고모",
+          "type": "word",
+          "meaning": "고모",
+          "color": "text-gray-300"
+        }
+      ],
+      "example_sentence": "고모입니다. (A paternal aunt.)",
+      "cloze_prompt": "___ 입니다. (A paternal aunt)",
+      "cloze_answer": "고모"
+    },
+    {
+      "id": "w1849",
+      "korean": "궁금하다",
+      "english": "To wonder or be curious about",
+      "pos": "형",
+      "rank": 1849,
+      "complexity": "B",
+      "hanja": [],
+      "breakdown": [
+        {
+          "chunk": "궁금하",
+          "type": "stem",
+          "meaning": "word stem",
+          "color": "emerald"
+        },
+        {
+          "chunk": "다",
+          "type": "verb_ending",
+          "meaning": "verb ending",
+          "color": "emerald"
+        }
+      ],
+      "example_sentence": "궁금하다입니다. (To wonder or be curious about.)",
+      "cloze_prompt": "___ 입니다. (To wonder or be curious about)",
+      "cloze_answer": "궁금하다"
+    },
+    {
+      "id": "w1851",
+      "korean": "딱",
+      "english": "tightly; in a perfectly fitting manner",
+      "pos": "부",
+      "rank": 1851,
+      "complexity": "B",
+      "hanja": [],
+      "breakdown": [
+        {
+          "chunk": "딱",
+          "type": "word",
+          "meaning": "딱",
+          "color": "text-gray-300"
+        }
+      ],
+      "example_sentence": "딱입니다. (tightly; in a perfectly fitting manner.)",
+      "cloze_prompt": "___ 입니다. (tightly; in a perfectly fitting manner)",
+      "cloze_answer": "딱"
+    },
+    {
+      "id": "w1860",
+      "korean": "약하다",
+      "english": "To be weak",
+      "pos": "형",
+      "rank": 1860,
+      "complexity": "B",
+      "hanja": [
+        "弱"
+      ],
+      "breakdown": [
+        {
+          "chunk": "약하",
+          "type": "stem",
+          "meaning": "word stem",
+          "color": "emerald"
+        },
+        {
+          "chunk": "다",
+          "type": "verb_ending",
+          "meaning": "verb ending",
+          "color": "emerald"
+        }
+      ],
+      "example_sentence": "약하다입니다. (To be weak.)",
+      "cloze_prompt": "___ 입니다. (To be weak)",
+      "cloze_answer": "약하다"
+    },
+    {
+      "id": "w1861",
+      "korean": "잘못하다",
+      "english": "To make a mistake",
+      "pos": "동",
+      "rank": 1861,
+      "complexity": "B",
+      "hanja": [],
+      "breakdown": [
+        {
+          "chunk": "잘못하",
+          "type": "stem",
+          "meaning": "word stem",
+          "color": "emerald"
+        },
+        {
+          "chunk": "다",
+          "type": "verb_ending",
+          "meaning": "verb ending",
+          "color": "emerald"
+        }
+      ],
+      "example_sentence": "잘못하다입니다. (To make a mistake.)",
+      "cloze_prompt": "___ 입니다. (To make a mistake)",
+      "cloze_answer": "잘못하다"
+    },
+    {
+      "id": "w1865",
+      "korean": "공무원",
+      "english": "Public servant",
+      "pos": "명",
+      "rank": 1865,
+      "complexity": "B",
+      "hanja": [
+        "公",
+        "務",
+        "員"
+      ],
+      "breakdown": [
+        {
+          "chunk": "공무원",
+          "type": "word",
+          "meaning": "공무원",
+          "color": "text-gray-300"
+        }
+      ],
+      "example_sentence": "공무원입니다. (Public servant.)",
+      "cloze_prompt": "___ 입니다. (Public servant)",
+      "cloze_answer": "공무원"
+    },
+    {
+      "id": "w1866",
+      "korean": "그만두다",
+      "english": "Stop or discontinue",
+      "pos": "동",
+      "rank": 1866,
+      "complexity": "B",
+      "hanja": [],
+      "breakdown": [
+        {
+          "chunk": "그만두",
+          "type": "stem",
+          "meaning": "word stem",
+          "color": "emerald"
+        },
+        {
+          "chunk": "다",
+          "type": "verb_ending",
+          "meaning": "verb ending",
+          "color": "emerald"
+        }
+      ],
+      "example_sentence": "그만두다입니다. (Stop or discontinue.)",
+      "cloze_prompt": "___ 입니다. (Stop or discontinue)",
+      "cloze_answer": "그만두다"
+    },
+    {
+      "id": "w1877",
+      "korean": "달다",
+      "english": "to be sweet, delicious",
+      "pos": "동",
+      "rank": 1877,
+      "complexity": "B",
+      "hanja": [],
+      "breakdown": [
+        {
+          "chunk": "달",
+          "type": "stem",
+          "meaning": "word stem",
+          "color": "emerald"
+        },
+        {
+          "chunk": "다",
+          "type": "verb_ending",
+          "meaning": "verb ending",
+          "color": "emerald"
+        }
+      ],
+      "example_sentence": "달다입니다. (to be sweet, delicious.)",
+      "cloze_prompt": "___ 입니다. (to be sweet, delicious)",
+      "cloze_answer": "달다"
+    },
+    {
+      "id": "w1891",
+      "korean": "행복하다",
+      "english": "To be happy",
+      "pos": "형",
+      "rank": 1891,
+      "complexity": "B",
+      "hanja": [
+        "幸",
+        "福"
+      ],
+      "breakdown": [
+        {
+          "chunk": "행복하",
+          "type": "stem",
+          "meaning": "word stem",
+          "color": "emerald"
+        },
+        {
+          "chunk": "다",
+          "type": "verb_ending",
+          "meaning": "verb ending",
+          "color": "emerald"
+        }
+      ],
+      "example_sentence": "행복하다입니다. (To be happy.)",
+      "cloze_prompt": "___ 입니다. (To be happy)",
+      "cloze_answer": "행복하다"
+    },
+    {
+      "id": "w1892",
+      "korean": "굽다",
+      "english": "To roast or bake",
+      "pos": "동",
+      "rank": 1892,
+      "complexity": "B",
+      "hanja": [],
+      "breakdown": [
+        {
+          "chunk": "굽",
+          "type": "stem",
+          "meaning": "word stem",
+          "color": "emerald"
+        },
+        {
+          "chunk": "다",
+          "type": "verb_ending",
+          "meaning": "verb ending",
+          "color": "emerald"
+        }
+      ],
+      "example_sentence": "굽다입니다. (To roast or bake.)",
+      "cloze_prompt": "___ 입니다. (To roast or bake)",
+      "cloze_answer": "굽다"
+    },
+    {
+      "id": "w1893",
+      "korean": "기름",
+      "english": "Oil or fat",
+      "pos": "명",
+      "rank": 1893,
+      "complexity": "B",
+      "hanja": [],
+      "breakdown": [
+        {
+          "chunk": "기름",
+          "type": "word",
+          "meaning": "기름",
+          "color": "text-gray-300"
+        }
+      ],
+      "example_sentence": "기름입니다. (Oil or fat.)",
+      "cloze_prompt": "___ 입니다. (Oil or fat)",
+      "cloze_answer": "기름"
+    }
+  ],
+  "blueprint": [
+    "Tier 3 vocabulary (Complexity B)",
+    "Intermediate patterns and less frequent words",
+    "Review frequently to maintain retention",
+    "Combine with Tiers 1-2 for comprehensive drills"
+  ],
+  "mode": "pattern_recognition"
+}

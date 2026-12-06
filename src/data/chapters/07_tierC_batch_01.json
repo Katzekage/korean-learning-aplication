@@ -1,0 +1,693 @@
+{
+  "id": "ch94",
+  "chapter": 94,
+  "title": "Tier C Batch 1",
+  "tier": 4,
+  "word_count": 30,
+  "cards": [
+    {
+      "id": "w69",
+      "korean": "그녀",
+      "english": "She",
+      "pos": "대",
+      "rank": 69,
+      "complexity": "C",
+      "hanja": [
+        "女"
+      ],
+      "breakdown": [
+        {
+          "chunk": "그녀",
+          "type": "word",
+          "meaning": "그녀",
+          "color": "text-gray-300"
+        }
+      ],
+      "example_sentence": "그녀입니다. (She.)",
+      "cloze_prompt": "___ 입니다. (She)",
+      "cloze_answer": "그녀"
+    },
+    {
+      "id": "w79",
+      "korean": "그러다",
+      "english": "and so, and then, well",
+      "pos": "동",
+      "rank": 79,
+      "complexity": "C",
+      "hanja": [],
+      "breakdown": [
+        {
+          "chunk": "그러",
+          "type": "stem",
+          "meaning": "word stem",
+          "color": "emerald"
+        },
+        {
+          "chunk": "다",
+          "type": "verb_ending",
+          "meaning": "verb ending",
+          "color": "emerald"
+        }
+      ],
+      "example_sentence": "그러다입니다. (and so, and then, well.)",
+      "cloze_prompt": "___ 입니다. (and so, and then, well)",
+      "cloze_answer": "그러다"
+    },
+    {
+      "id": "w136",
+      "korean": "정부",
+      "english": "Government",
+      "pos": "명",
+      "rank": 136,
+      "complexity": "C",
+      "hanja": [
+        "政",
+        "府"
+      ],
+      "breakdown": [
+        {
+          "chunk": "정부",
+          "type": "word",
+          "meaning": "정부",
+          "color": "text-gray-300"
+        }
+      ],
+      "example_sentence": "정부입니다. (Government.)",
+      "cloze_prompt": "___ 입니다. (Government)",
+      "cloze_answer": "정부"
+    },
+    {
+      "id": "w180",
+      "korean": "새롭다",
+      "english": "To be new,novel",
+      "pos": "형",
+      "rank": 180,
+      "complexity": "C",
+      "hanja": [],
+      "breakdown": [
+        {
+          "chunk": "새롭",
+          "type": "stem",
+          "meaning": "word stem",
+          "color": "emerald"
+        },
+        {
+          "chunk": "다",
+          "type": "verb_ending",
+          "meaning": "verb ending",
+          "color": "emerald"
+        }
+      ],
+      "example_sentence": "새롭다입니다. (To be new,novel.)",
+      "cloze_prompt": "___ 입니다. (To be new,novel)",
+      "cloze_answer": "새롭다"
+    },
+    {
+      "id": "w188",
+      "korean": "과정",
+      "english": "Process,  course of events",
+      "pos": "명",
+      "rank": 188,
+      "complexity": "C",
+      "hanja": [
+        "過",
+        "程"
+      ],
+      "breakdown": [
+        {
+          "chunk": "과정",
+          "type": "word",
+          "meaning": "과정",
+          "color": "text-gray-300"
+        }
+      ],
+      "example_sentence": "과정입니다. (Process,  course of events.)",
+      "cloze_prompt": "___ 입니다. (Process,  course of events)",
+      "cloze_answer": "과정"
+    },
+    {
+      "id": "w189",
+      "korean": "삶",
+      "english": "Life",
+      "pos": "명",
+      "rank": 189,
+      "complexity": "C",
+      "hanja": [],
+      "breakdown": [
+        {
+          "chunk": "삶",
+          "type": "word",
+          "meaning": "삶",
+          "color": "text-gray-300"
+        }
+      ],
+      "example_sentence": "삶입니다. (Life.)",
+      "cloze_prompt": "___ 입니다. (Life)",
+      "cloze_answer": "삶"
+    },
+    {
+      "id": "w236",
+      "korean": "생명",
+      "english": "Life",
+      "pos": "명",
+      "rank": 236,
+      "complexity": "C",
+      "hanja": [
+        "生",
+        "命"
+      ],
+      "breakdown": [
+        {
+          "chunk": "생명",
+          "type": "word",
+          "meaning": "생명",
+          "color": "text-gray-300"
+        }
+      ],
+      "example_sentence": "생명입니다. (Life.)",
+      "cloze_prompt": "___ 입니다. (Life)",
+      "cloze_answer": "생명"
+    },
+    {
+      "id": "w244",
+      "korean": "사건",
+      "english": "An event,incident",
+      "pos": "명",
+      "rank": 244,
+      "complexity": "C",
+      "hanja": [
+        "事",
+        "件"
+      ],
+      "breakdown": [
+        {
+          "chunk": "사건",
+          "type": "word",
+          "meaning": "사건",
+          "color": "text-gray-300"
+        }
+      ],
+      "example_sentence": "사건입니다. (An event,incident.)",
+      "cloze_prompt": "___ 입니다. (An event,incident)",
+      "cloze_answer": "사건"
+    },
+    {
+      "id": "w262",
+      "korean": "작품",
+      "english": "A work of art",
+      "pos": "명",
+      "rank": 262,
+      "complexity": "C",
+      "hanja": [
+        "作",
+        "品"
+      ],
+      "breakdown": [
+        {
+          "chunk": "작품",
+          "type": "word",
+          "meaning": "작품",
+          "color": "text-gray-300"
+        }
+      ],
+      "example_sentence": "작품입니다. (A work of art.)",
+      "cloze_prompt": "___ 입니다. (A work of art)",
+      "cloze_answer": "작품"
+    },
+    {
+      "id": "w263",
+      "korean": "상황",
+      "english": "State of things",
+      "pos": "명",
+      "rank": 263,
+      "complexity": "C",
+      "hanja": [
+        "狀",
+        "況"
+      ],
+      "breakdown": [
+        {
+          "chunk": "상황",
+          "type": "word",
+          "meaning": "상황",
+          "color": "text-gray-300"
+        }
+      ],
+      "example_sentence": "상황입니다. (State of things.)",
+      "cloze_prompt": "___ 입니다. (State of things)",
+      "cloze_answer": "상황"
+    },
+    {
+      "id": "w268",
+      "korean": "따라서",
+      "english": "therefore; in accordance with",
+      "pos": "부",
+      "rank": 268,
+      "complexity": "C",
+      "hanja": [],
+      "breakdown": [
+        {
+          "chunk": "따라서",
+          "type": "word",
+          "meaning": "따라서",
+          "color": "text-gray-300"
+        }
+      ],
+      "example_sentence": "따라서입니다. (therefore; in accordance with.)",
+      "cloze_prompt": "___ 입니다. (therefore; in accordance with)",
+      "cloze_answer": "따라서"
+    },
+    {
+      "id": "w269",
+      "korean": "상태",
+      "english": "condition,state",
+      "pos": "명",
+      "rank": 269,
+      "complexity": "C",
+      "hanja": [
+        "狀",
+        "態"
+      ],
+      "breakdown": [
+        {
+          "chunk": "상태",
+          "type": "word",
+          "meaning": "상태",
+          "color": "text-gray-300"
+        }
+      ],
+      "example_sentence": "상태입니다. (condition,state.)",
+      "cloze_prompt": "___ 입니다. (condition,state)",
+      "cloze_answer": "상태"
+    },
+    {
+      "id": "w271",
+      "korean": "당시",
+      "english": "At that time",
+      "pos": "명",
+      "rank": 271,
+      "complexity": "C",
+      "hanja": [
+        "當",
+        "時"
+      ],
+      "breakdown": [
+        {
+          "chunk": "당시",
+          "type": "word",
+          "meaning": "당시",
+          "color": "text-gray-300"
+        }
+      ],
+      "example_sentence": "당시입니다. (At that time.)",
+      "cloze_prompt": "___ 입니다. (At that time)",
+      "cloze_answer": "당시"
+    },
+    {
+      "id": "w273",
+      "korean": "더욱",
+      "english": "More and more",
+      "pos": "부",
+      "rank": 273,
+      "complexity": "C",
+      "hanja": [],
+      "breakdown": [
+        {
+          "chunk": "더욱",
+          "type": "word",
+          "meaning": "더욱",
+          "color": "text-gray-300"
+        }
+      ],
+      "example_sentence": "더욱입니다. (More and more.)",
+      "cloze_prompt": "___ 입니다. (More and more)",
+      "cloze_answer": "더욱"
+    },
+    {
+      "id": "w279",
+      "korean": "채",
+      "english": "As it is, no change",
+      "pos": "의",
+      "rank": 279,
+      "complexity": "C",
+      "hanja": [],
+      "breakdown": [
+        {
+          "chunk": "채",
+          "type": "word",
+          "meaning": "채",
+          "color": "text-gray-300"
+        }
+      ],
+      "example_sentence": "채입니다. (As it is, no change.)",
+      "cloze_prompt": "___ 입니다. (As it is, no change)",
+      "cloze_answer": "채"
+    },
+    {
+      "id": "w280",
+      "korean": "현실",
+      "english": "Actuality, reality",
+      "pos": "명",
+      "rank": 280,
+      "complexity": "C",
+      "hanja": [
+        "現",
+        "實"
+      ],
+      "breakdown": [
+        {
+          "chunk": "현실",
+          "type": "word",
+          "meaning": "현실",
+          "color": "text-gray-300"
+        }
+      ],
+      "example_sentence": "현실입니다. (Actuality, reality.)",
+      "cloze_prompt": "___ 입니다. (Actuality, reality)",
+      "cloze_answer": "현실"
+    },
+    {
+      "id": "w292",
+      "korean": "기업",
+      "english": "An enterprise or business",
+      "pos": "명",
+      "rank": 292,
+      "complexity": "C",
+      "hanja": [
+        "企",
+        "業"
+      ],
+      "breakdown": [
+        {
+          "chunk": "기업",
+          "type": "word",
+          "meaning": "기업",
+          "color": "text-gray-300"
+        }
+      ],
+      "example_sentence": "기업입니다. (An enterprise or business.)",
+      "cloze_prompt": "___ 입니다. (An enterprise or business)",
+      "cloze_answer": "기업"
+    },
+    {
+      "id": "w300",
+      "korean": "선거",
+      "english": "An election",
+      "pos": "명",
+      "rank": 300,
+      "complexity": "C",
+      "hanja": [
+        "選",
+        "擧"
+      ],
+      "breakdown": [
+        {
+          "chunk": "선거",
+          "type": "word",
+          "meaning": "선거",
+          "color": "text-gray-300"
+        }
+      ],
+      "example_sentence": "선거입니다. (An election.)",
+      "cloze_prompt": "___ 입니다. (An election)",
+      "cloze_answer": "선거"
+    },
+    {
+      "id": "w325",
+      "korean": "현상",
+      "english": "The present situation, state",
+      "pos": "명",
+      "rank": 325,
+      "complexity": "C",
+      "hanja": [
+        "現",
+        "象"
+      ],
+      "breakdown": [
+        {
+          "chunk": "현상",
+          "type": "word",
+          "meaning": "현상",
+          "color": "text-gray-300"
+        }
+      ],
+      "example_sentence": "현상입니다. (The present situation, state.)",
+      "cloze_prompt": "___ 입니다. (The present situation, state)",
+      "cloze_answer": "현상"
+    },
+    {
+      "id": "w337",
+      "korean": "듯",
+      "english": "To be like something",
+      "pos": "의",
+      "rank": 337,
+      "complexity": "C",
+      "hanja": [],
+      "breakdown": [
+        {
+          "chunk": "듯",
+          "type": "word",
+          "meaning": "듯",
+          "color": "text-gray-300"
+        }
+      ],
+      "example_sentence": "듯입니다. (To be like something.)",
+      "cloze_prompt": "___ 입니다. (To be like something)",
+      "cloze_answer": "듯"
+    },
+    {
+      "id": "w347",
+      "korean": "듯하다",
+      "english": "to be regarded as; to appear to be",
+      "pos": "보",
+      "rank": 347,
+      "complexity": "C",
+      "hanja": [],
+      "breakdown": [
+        {
+          "chunk": "듯하",
+          "type": "stem",
+          "meaning": "word stem",
+          "color": "emerald"
+        },
+        {
+          "chunk": "다",
+          "type": "verb_ending",
+          "meaning": "verb ending",
+          "color": "emerald"
+        }
+      ],
+      "example_sentence": "듯하다입니다. (to be regarded as; to appear to be.)",
+      "cloze_prompt": "___ 입니다. (to be regarded as; to appear to be)",
+      "cloze_answer": "듯하다"
+    },
+    {
+      "id": "w350",
+      "korean": "구조",
+      "english": "Construction or structure",
+      "pos": "명",
+      "rank": 350,
+      "complexity": "C",
+      "hanja": [
+        "構",
+        "造"
+      ],
+      "breakdown": [
+        {
+          "chunk": "구조",
+          "type": "word",
+          "meaning": "구조",
+          "color": "text-gray-300"
+        }
+      ],
+      "example_sentence": "구조입니다. (Construction or structure.)",
+      "cloze_prompt": "___ 입니다. (Construction or structure)",
+      "cloze_answer": "구조"
+    },
+    {
+      "id": "w355",
+      "korean": "오히려",
+      "english": "Rather,preferably",
+      "pos": "부",
+      "rank": 355,
+      "complexity": "C",
+      "hanja": [],
+      "breakdown": [
+        {
+          "chunk": "오히려",
+          "type": "word",
+          "meaning": "오히려",
+          "color": "text-gray-300"
+        }
+      ],
+      "example_sentence": "오히려입니다. (Rather,preferably.)",
+      "cloze_prompt": "___ 입니다. (Rather,preferably)",
+      "cloze_answer": "오히려"
+    },
+    {
+      "id": "w360",
+      "korean": "남",
+      "english": "Others, other people",
+      "pos": "명",
+      "rank": 360,
+      "complexity": "C",
+      "hanja": [],
+      "breakdown": [
+        {
+          "chunk": "남",
+          "type": "word",
+          "meaning": "남",
+          "color": "text-gray-300"
+        }
+      ],
+      "example_sentence": "남입니다. (Others, other people.)",
+      "cloze_prompt": "___ 입니다. (Others, other people)",
+      "cloze_answer": "남"
+    },
+    {
+      "id": "w374",
+      "korean": "의식",
+      "english": "consciousness; awareness",
+      "pos": "명",
+      "rank": 374,
+      "complexity": "C",
+      "hanja": [
+        "意",
+        "識"
+      ],
+      "breakdown": [
+        {
+          "chunk": "의식",
+          "type": "word",
+          "meaning": "의식",
+          "color": "text-gray-300"
+        }
+      ],
+      "example_sentence": "의식입니다. (consciousness; awareness.)",
+      "cloze_prompt": "___ 입니다. (consciousness; awareness)",
+      "cloze_answer": "의식"
+    },
+    {
+      "id": "w388",
+      "korean": "알아보다",
+      "english": "To investigate, examine, search",
+      "pos": "동",
+      "rank": 388,
+      "complexity": "C",
+      "hanja": [],
+      "breakdown": [
+        {
+          "chunk": "알아보",
+          "type": "stem",
+          "meaning": "word stem",
+          "color": "emerald"
+        },
+        {
+          "chunk": "다",
+          "type": "verb_ending",
+          "meaning": "verb ending",
+          "color": "emerald"
+        }
+      ],
+      "example_sentence": "알아보다입니다. (To investigate, examine, search.)",
+      "cloze_prompt": "___ 입니다. (To investigate, examine, search)",
+      "cloze_answer": "알아보다"
+    },
+    {
+      "id": "w392",
+      "korean": "산업",
+      "english": "Industry",
+      "pos": "명",
+      "rank": 392,
+      "complexity": "C",
+      "hanja": [
+        "産",
+        "業"
+      ],
+      "breakdown": [
+        {
+          "chunk": "산업",
+          "type": "word",
+          "meaning": "산업",
+          "color": "text-gray-300"
+        }
+      ],
+      "example_sentence": "산업입니다. (Industry.)",
+      "cloze_prompt": "___ 입니다. (Industry)",
+      "cloze_answer": "산업"
+    },
+    {
+      "id": "w421",
+      "korean": "형태",
+      "english": "Form, shape",
+      "pos": "명",
+      "rank": 421,
+      "complexity": "C",
+      "hanja": [
+        "形",
+        "態"
+      ],
+      "breakdown": [
+        {
+          "chunk": "형태",
+          "type": "word",
+          "meaning": "형태",
+          "color": "text-gray-300"
+        }
+      ],
+      "example_sentence": "형태입니다. (Form, shape.)",
+      "cloze_prompt": "___ 입니다. (Form, shape)",
+      "cloze_answer": "형태"
+    },
+    {
+      "id": "w424",
+      "korean": "작업",
+      "english": "Work",
+      "pos": "명",
+      "rank": 424,
+      "complexity": "C",
+      "hanja": [
+        "作",
+        "業"
+      ],
+      "breakdown": [
+        {
+          "chunk": "작업",
+          "type": "word",
+          "meaning": "작업",
+          "color": "text-gray-300"
+        }
+      ],
+      "example_sentence": "작업입니다. (Work.)",
+      "cloze_prompt": "___ 입니다. (Work)",
+      "cloze_answer": "작업"
+    },
+    {
+      "id": "w434",
+      "korean": "바",
+      "english": "A thing, what",
+      "pos": "의",
+      "rank": 434,
+      "complexity": "C",
+      "hanja": [],
+      "breakdown": [
+        {
+          "chunk": "바",
+          "type": "word",
+          "meaning": "바",
+          "color": "text-gray-300"
+        }
+      ],
+      "example_sentence": "바입니다. (A thing, what.)",
+      "cloze_prompt": "___ 입니다. (A thing, what)",
+      "cloze_answer": "바"
+    }
+  ],
+  "blueprint": [
+    "Tier 4 vocabulary (Complexity C)",
+    "Advanced and specialized vocabulary",
+    "Build comprehensive lexical coverage",
+    "Use for context-rich reading practice"
+  ],
+  "mode": "pattern_recognition"
+}

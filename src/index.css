@@ -1,0 +1,305 @@
+@import url('https://fonts.googleapis.com/css2?family=Noto+Sans+KR:wght@400;500;700&family=Pretendard:wght@400;500;700&display=swap');
+@import "tailwindcss";
+@config "../tailwind.config.js";
+
+
+* {
+  font-family: 'Pretendard', 'Noto Sans KR', sans-serif;
+  /* Prevent zoom on inputs */
+  -webkit-text-size-adjust: 100%;
+}
+
+:root {
+  --pitch-rgb: 5 5 5;
+  --card-rgb: 17 17 17;
+  --text-rgb: 234 234 234;
+  --accent-rgb: 0 255 153;
+
+  --pitch: rgb(var(--pitch-rgb));
+  --card: rgb(var(--card-rgb));
+  --text: rgb(var(--text-rgb));
+  --accent: rgb(var(--accent-rgb));
+
+  color-scheme: dark;
+
+  /* Mobile viewport adjustments */
+  --safe-top: max(0px, env(safe-area-inset-top));
+  --safe-bottom: max(0px, env(safe-area-inset-bottom));
+  --safe-left: max(0px, env(safe-area-inset-left));
+  --safe-right: max(0px, env(safe-area-inset-right));
+}
+
+:root[data-theme="light"] {
+  --pitch-rgb: 248 250 252;
+  --card-rgb: 255 255 255;
+  --text-rgb: 15 23 42;
+  --accent-rgb: 5 150 105;
+
+  --color-gray-950: #ffffff;
+  --color-gray-900: #f1f5f9;
+  --color-gray-800: #e2e8f0;
+  --color-gray-700: #cbd5e1;
+  --color-gray-600: #94a3b8;
+  --color-gray-500: #64748b;
+  --color-gray-400: #475569;
+  --color-gray-300: #334155;
+  --color-gray-200: #0f172a;
+
+  --color-zinc-950: #f1f5f9;
+  --color-zinc-900: #e2e8f0;
+  --color-zinc-800: #cbd5e1;
+  --color-zinc-600: #94a3b8;
+  --color-zinc-500: #64748b;
+  --color-zinc-400: #475569;
+
+  color-scheme: light;
+}
+
+:root[data-theme="paper"] {
+  --pitch-rgb: 245 239 230;
+  --card-rgb: 252 249 244;
+  --text-rgb: 41 37 36;
+  --accent-rgb: 15 118 110;
+
+  --color-gray-950: #fcf9f4;
+  --color-gray-900: #efe7da;
+  --color-gray-800: #ded3c1;
+  --color-gray-700: #cabca6;
+  --color-gray-600: #a8a29e;
+  --color-gray-500: #78716c;
+  --color-gray-400: #57534e;
+  --color-gray-300: #44403c;
+  --color-gray-200: #292524;
+
+  --color-zinc-950: #efe7da;
+  --color-zinc-900: #e5dccb;
+  --color-zinc-800: #cfc2ae;
+  --color-zinc-600: #a8a29e;
+  --color-zinc-500: #78716c;
+  --color-zinc-400: #57534e;
+
+  color-scheme: light;
+}
+
+:root[data-theme="midnight"] {
+  --pitch-rgb: 7 12 24;
+  --card-rgb: 15 23 42;
+  --text-rgb: 226 232 240;
+  --accent-rgb: 56 189 248;
+
+  --color-gray-950: #0b1222;
+  --color-gray-900: #162036;
+  --color-gray-800: #24324d;
+  --color-gray-700: #334155;
+
+  color-scheme: dark;
+}
+
+:root[data-theme="crimson"] {
+  --pitch-rgb: 10 5 7;
+  --card-rgb: 21 11 16;
+  --text-rgb: 243 232 236;
+  --accent-rgb: 251 113 133;
+
+  --color-gray-950: #14090e;
+  --color-gray-900: #211018;
+  --color-gray-800: #361a26;
+  --color-gray-700: #4c2334;
+
+  color-scheme: dark;
+}
+
+html, body, #root {
+  width: 100%;
+  height: 100%;
+  margin: 0;
+  padding: 0;
+  overflow-x: hidden;
+}
+
+body {
+  background-color: var(--pitch);
+  color: var(--text);
+  transition: background-color 0.2s ease, color 0.2s ease;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+#root {
+  min-height: 100dvh; /* 100% of device viewport height */
+  background-color: var(--pitch);
+  display: flex;
+  flex-direction: column;
+}
+
+/* Subtle Relic & Lot Auras (static multi-layer glows avoid 60fps box-shadow repaint lag) */
+.chapter-completed {
+  position: relative;
+  border-color: rgba(16, 185, 129, 0.52);
+  background: radial-gradient(circle at 85% 20%, rgba(16, 185, 129, 0.16), transparent 62%),
+              linear-gradient(135deg, rgba(6, 78, 59, 0.45), rgba(8, 22, 18, 0.92));
+  box-shadow:
+    0 0 13px -2px rgba(16, 185, 129, 0.28),
+    inset 0 0 14px rgba(16, 185, 129, 0.1);
+}
+
+.chapter-completed-text {
+  color: #34d399;
+  text-shadow: 0 0 8px rgba(16, 185, 129, 0.35);
+}
+
+.lot-purple {
+  position: relative;
+  border-color: rgba(168, 85, 247, 0.45);
+  background: radial-gradient(circle at 85% 20%, rgba(168, 85, 247, 0.14), transparent 62%),
+              linear-gradient(135deg, rgba(46, 16, 101, 0.4), rgba(15, 10, 26, 0.92));
+  box-shadow:
+    0 0 12px -2px rgba(168, 85, 247, 0.25),
+    inset 0 0 14px rgba(168, 85, 247, 0.09);
+}
+
+.lot-purple-text {
+  color: #c084fc;
+  text-shadow: 0 0 8px rgba(168, 85, 247, 0.35);
+}
+
+.lot-legendary {
+  position: relative;
+  border-color: rgba(245, 158, 11, 0.48);
+  background: radial-gradient(circle at 85% 20%, rgba(251, 191, 36, 0.14), transparent 62%),
+              linear-gradient(135deg, rgba(69, 39, 5, 0.44), rgba(20, 14, 6, 0.92));
+  box-shadow:
+    0 0 13px -2px rgba(245, 158, 11, 0.28),
+    inset 0 0 14px rgba(251, 191, 36, 0.09);
+}
+
+.lot-legendary-text {
+  color: #fbbf24;
+  text-shadow: 0 0 8px rgba(245, 158, 11, 0.35);
+}
+
+.relic-ascendant {
+  position: relative;
+  border-color: rgba(239, 68, 68, 0.48);
+  background: radial-gradient(circle at 85% 20%, rgba(239, 68, 68, 0.15), transparent 62%),
+              linear-gradient(135deg, rgba(58, 12, 14, 0.52), rgba(20, 8, 10, 0.92));
+  box-shadow:
+    0 0 13px -2px rgba(239, 68, 68, 0.28),
+    inset 0 0 14px rgba(239, 68, 68, 0.1);
+}
+
+.relic-ascendant-text {
+  color: #f87171;
+  text-shadow: 0 0 8px rgba(239, 68, 68, 0.35);
+}
+
+.relic-ascendant-sub {
+  color: rgba(254, 202, 202, 0.78);
+}
+
+:root[data-theme="light"] .chapter-completed,
+:root[data-theme="paper"] .chapter-completed {
+  border-color: rgba(5, 150, 105, 0.45);
+  background: radial-gradient(circle at 85% 20%, rgba(16, 185, 129, 0.13), transparent 62%),
+              linear-gradient(135deg, rgba(236, 253, 245, 0.98), rgba(209, 250, 229, 0.9));
+}
+
+:root[data-theme="light"] .chapter-completed-text,
+:root[data-theme="paper"] .chapter-completed-text {
+  color: #047857;
+  text-shadow: 0 0 6px rgba(16, 185, 129, 0.18);
+}
+
+:root[data-theme="light"] .lot-purple,
+:root[data-theme="paper"] .lot-purple {
+  border-color: rgba(147, 51, 234, 0.42);
+  background: radial-gradient(circle at 85% 20%, rgba(168, 85, 247, 0.11), transparent 62%),
+              linear-gradient(135deg, rgba(250, 245, 255, 0.98), rgba(243, 232, 255, 0.9));
+}
+
+:root[data-theme="light"] .lot-purple-text,
+:root[data-theme="paper"] .lot-purple-text {
+  color: #7e22ce;
+  text-shadow: 0 0 6px rgba(168, 85, 247, 0.18);
+}
+
+:root[data-theme="light"] .lot-legendary,
+:root[data-theme="paper"] .lot-legendary {
+  border-color: rgba(217, 119, 6, 0.45);
+  background: radial-gradient(circle at 85% 20%, rgba(245, 158, 11, 0.12), transparent 62%),
+              linear-gradient(135deg, rgba(255, 251, 235, 0.98), rgba(254, 243, 199, 0.9));
+}
+
+:root[data-theme="light"] .lot-legendary-text,
+:root[data-theme="paper"] .lot-legendary-text {
+  color: #b45309;
+  text-shadow: 0 0 6px rgba(245, 158, 11, 0.2);
+}
+
+:root[data-theme="light"] .relic-ascendant,
+:root[data-theme="paper"] .relic-ascendant {
+  border-color: rgba(220, 38, 38, 0.42);
+  background: radial-gradient(circle at 85% 20%, rgba(239, 68, 68, 0.11), transparent 62%),
+              linear-gradient(135deg, rgba(254, 242, 242, 0.98), rgba(254, 226, 226, 0.9));
+}
+
+:root[data-theme="light"] .relic-ascendant-text,
+:root[data-theme="paper"] .relic-ascendant-text {
+  color: #dc2626;
+  text-shadow: 0 0 6px rgba(239, 68, 68, 0.18);
+}
+
+:root[data-theme="light"] .relic-ascendant-sub,
+:root[data-theme="paper"] .relic-ascendant-sub {
+  color: #991b1b;
+}
+
+/* Mobile-first responsive text sizing */
+@media (max-width: 640px) {
+  html {
+    font-size: 14px;
+  }
+  
+  body, #root {
+    padding-top: var(--safe-top);
+    padding-bottom: var(--safe-bottom);
+    padding-left: var(--safe-left);
+    padding-right: var(--safe-right);
+  }
+}
+
+@media (min-width: 641px) and (max-width: 1024px) {
+  html {
+    font-size: 15px;
+  }
+}
+
+@media (min-width: 1025px) {
+  html {
+    font-size: 16px;
+  }
+}
+
+/* Touch-friendly sizing without distorting compact segmented controls */
+@media (hover: none) and (pointer: coarse) {
+  button, [role="button"], input, textarea, select {
+    min-height: 40px;
+  }
+}
+
+/* Prevent double tap zoom & flash on buttons */
+button, a, input[type="button"], input[type="submit"] {
+  touch-action: manipulation;
+  -webkit-tap-highlight-color: transparent;
+}
+
+/* Skip offscreen layout & paint for large grids/lists */
+.cv-auto {
+  content-visibility: auto;
+  contain-intrinsic-size: 160px;
+}
+
+.cv-row {
+  content-visibility: auto;
+  contain-intrinsic-size: 56px;
+}

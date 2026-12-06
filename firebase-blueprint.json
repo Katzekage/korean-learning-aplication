@@ -1,0 +1,336 @@
+{
+  "entities": {
+    "UserAccount": {
+      "title": "User Account",
+      "description": "Private user account record with isolated email, unique username, cooldown timestamps, profile summary, and learning totals.",
+      "type": "object",
+      "properties": {
+        "uid": {
+          "type": "string",
+          "maxLength": 128,
+          "pattern": "^[a-zA-Z0-9_\\-]+$"
+        },
+        "email": {
+          "type": "string",
+          "format": "email",
+          "maxLength": 200
+        },
+        "displayName": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 40
+        },
+        "username": {
+          "type": "string",
+          "minLength": 3,
+          "maxLength": 20,
+          "pattern": "^[a-z0-9_]{3,20}$"
+        },
+        "displayNameUpdatedAt": {
+          "type": "string",
+          "format": "date-time"
+        },
+        "usernameUpdatedAt": {
+          "type": "string",
+          "format": "date-time"
+        },
+        "photoUrl": {
+          "type": "string",
+          "maxLength": 500
+        },
+        "totalXP": {
+          "type": "integer"
+        },
+        "cefrLevel": {
+          "type": "string",
+          "enum": ["A0", "A1", "A2", "B1", "B2", "C1", "C2"]
+        },
+        "masteredWords": {
+          "type": "integer"
+        },
+        "learnedWords": {
+          "type": "integer"
+        },
+        "purpleWords": {
+          "type": "integer"
+        },
+        "legendaryWords": {
+          "type": "integer"
+        },
+        "ascendantWords": {
+          "type": "integer"
+        },
+        "completedChapters": {
+          "type": "integer"
+        },
+        "ascendantChapters": {
+          "type": "integer"
+        },
+        "currentChapter": {
+          "type": "string",
+          "maxLength": 40
+        },
+        "totalSprints": {
+          "type": "integer"
+        },
+        "dailyStreak": {
+          "type": "integer"
+        },
+        "lastActiveDate": {
+          "type": "string",
+          "maxLength": 10,
+          "pattern": "^$|^[0-9]{4}-[0-9]{2}-[0-9]{2}$"
+        },
+        "weeklyXP": {
+          "type": "integer"
+        },
+        "weekKey": {
+          "type": "string",
+          "maxLength": 10,
+          "pattern": "^[0-9]{4}-[0-9]{2}-[0-9]{2}$"
+        },
+        "createdAt": {
+          "type": "string",
+          "format": "date-time"
+        },
+        "updatedAt": {
+          "type": "string",
+          "format": "date-time"
+        }
+      },
+      "required": ["uid", "email", "displayName", "username", "displayNameUpdatedAt", "usernameUpdatedAt", "photoUrl", "totalXP", "cefrLevel", "masteredWords", "learnedWords", "totalSprints", "dailyStreak", "lastActiveDate", "weeklyXP", "weekKey", "createdAt", "updatedAt"]
+    },
+    "UserVocabProgress": {
+      "title": "User Vocabulary Progress",
+      "description": "Per-word XP map, instant streak counts, and time-gated lot states for syncing across devices.",
+      "type": "object",
+      "properties": {
+        "uid": {
+          "type": "string",
+          "maxLength": 128,
+          "pattern": "^[a-zA-Z0-9_\\-]+$"
+        },
+        "vocabXP": {
+          "type": "object"
+        },
+        "instantCount": {
+          "type": "object"
+        },
+        "wordStates": {
+          "type": "object"
+        },
+        "updatedAt": {
+          "type": "string",
+          "format": "date-time"
+        }
+      },
+      "required": ["uid", "vocabXP", "instantCount", "updatedAt"]
+    },
+    "UserChapterProgress": {
+      "title": "User Chapter Progress",
+      "description": "Per-chapter card review history for AnalysisBoard and ProgressiveDifficulty.",
+      "type": "object",
+      "properties": {
+        "uid": {
+          "type": "string",
+          "maxLength": 128,
+          "pattern": "^[a-zA-Z0-9_\\-]+$"
+        },
+        "progress": {
+          "type": "object"
+        },
+        "updatedAt": {
+          "type": "string",
+          "format": "date-time"
+        }
+      },
+      "required": ["uid", "progress", "updatedAt"]
+    },
+    "UserSprintHistory": {
+      "title": "User Sprint History",
+      "description": "Bounded recent sprint history for cross-device statistics.",
+      "type": "object",
+      "properties": {
+        "uid": {
+          "type": "string",
+          "maxLength": 128,
+          "pattern": "^[a-zA-Z0-9_\\-]+$"
+        },
+        "sprintHistory": {
+          "type": "array"
+        },
+        "updatedAt": {
+          "type": "string",
+          "format": "date-time"
+        }
+      },
+      "required": ["uid", "sprintHistory", "updatedAt"]
+    },
+    "UsernameClaim": {
+      "title": "Username Claim",
+      "description": "Atomic unique handle reservation mapping lowercase username to owner uid with zero PII.",
+      "type": "object",
+      "properties": {
+        "uid": {
+          "type": "string",
+          "maxLength": 128,
+          "pattern": "^[a-zA-Z0-9_\\-]+$"
+        },
+        "createdAt": {
+          "type": "string",
+          "format": "date-time"
+        }
+      },
+      "required": ["uid", "createdAt"]
+    },
+    "FriendLink": {
+      "title": "Friend Link",
+      "description": "Owner-scoped reference to an added friend by friendUid and username.",
+      "type": "object",
+      "properties": {
+        "uid": {
+          "type": "string",
+          "maxLength": 128,
+          "pattern": "^[a-zA-Z0-9_\\-]+$"
+        },
+        "friendUid": {
+          "type": "string",
+          "maxLength": 128,
+          "pattern": "^[a-zA-Z0-9_\\-]+$"
+        },
+        "username": {
+          "type": "string",
+          "minLength": 3,
+          "maxLength": 20,
+          "pattern": "^[a-z0-9_]{3,20}$"
+        },
+        "addedAt": {
+          "type": "string",
+          "format": "date-time"
+        }
+      },
+      "required": ["uid", "friendUid", "username", "addedAt"]
+    },
+    "LeaderboardEntry": {
+      "title": "Leaderboard Entry",
+      "description": "Publicly visible ranking & profile entry for authenticated learners with no PII.",
+      "type": "object",
+      "properties": {
+        "uid": {
+          "type": "string",
+          "maxLength": 128,
+          "pattern": "^[a-zA-Z0-9_\\-]+$"
+        },
+        "displayName": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 40
+        },
+        "username": {
+          "type": "string",
+          "minLength": 3,
+          "maxLength": 20,
+          "pattern": "^[a-z0-9_]{3,20}$"
+        },
+        "photoUrl": {
+          "type": "string",
+          "maxLength": 500
+        },
+        "totalXP": {
+          "type": "integer"
+        },
+        "cefrLevel": {
+          "type": "string",
+          "enum": ["A0", "A1", "A2", "B1", "B2", "C1", "C2"]
+        },
+        "masteredWords": {
+          "type": "integer"
+        },
+        "learnedWords": {
+          "type": "integer"
+        },
+        "purpleWords": {
+          "type": "integer"
+        },
+        "legendaryWords": {
+          "type": "integer"
+        },
+        "ascendantWords": {
+          "type": "integer"
+        },
+        "completedChapters": {
+          "type": "integer"
+        },
+        "ascendantChapters": {
+          "type": "integer"
+        },
+        "currentChapter": {
+          "type": "string",
+          "maxLength": 40
+        },
+        "dailyStreak": {
+          "type": "integer"
+        },
+        "lastActiveDate": {
+          "type": "string",
+          "maxLength": 10,
+          "pattern": "^$|^[0-9]{4}-[0-9]{2}-[0-9]{2}$"
+        },
+        "weeklyXP": {
+          "type": "integer"
+        },
+        "weekKey": {
+          "type": "string",
+          "maxLength": 10,
+          "pattern": "^[0-9]{4}-[0-9]{2}-[0-9]{2}$"
+        },
+        "isOnline": {
+          "type": "boolean"
+        },
+        "lastSeenAt": {
+          "type": "string",
+          "format": "date-time"
+        },
+        "createdAt": {
+          "type": "string",
+          "format": "date-time"
+        },
+        "updatedAt": {
+          "type": "string",
+          "format": "date-time"
+        }
+      },
+      "required": ["uid", "displayName", "username", "photoUrl", "totalXP", "cefrLevel", "masteredWords", "learnedWords", "dailyStreak", "lastActiveDate", "weeklyXP", "weekKey", "createdAt", "updatedAt"]
+    }
+  },
+  "firestore": {
+    "/users/{userId}": {
+      "schema": { "$ref": "#/entities/UserAccount" },
+      "description": "Private user account data and PII isolated per owner."
+    },
+    "/users/{userId}/progress/vocab": {
+      "schema": { "$ref": "#/entities/UserVocabProgress" },
+      "description": "Owner-only synced word XP and instant streak counts."
+    },
+    "/users/{userId}/progress/chapters": {
+      "schema": { "$ref": "#/entities/UserChapterProgress" },
+      "description": "Owner-only synced chapter card review records."
+    },
+    "/users/{userId}/progress/sprints": {
+      "schema": { "$ref": "#/entities/UserSprintHistory" },
+      "description": "Owner-only synced sprint history (bounded to 200 entries)."
+    },
+    "/users/{userId}/friends/{friendId}": {
+      "schema": { "$ref": "#/entities/FriendLink" },
+      "description": "Owner-only friend list references linking friendUid and username."
+    },
+    "/usernames/{username}": {
+      "schema": { "$ref": "#/entities/UsernameClaim" },
+      "description": "Unique lowercase username reservation mapping to user uid (zero PII)."
+    },
+    "/leaderboard/{userId}": {
+      "schema": { "$ref": "#/entities/LeaderboardEntry" },
+      "description": "Public non-PII leaderboard and public profile entries."
+    }
+  }
+}

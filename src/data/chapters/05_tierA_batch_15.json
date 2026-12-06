@@ -1,0 +1,686 @@
+{
+  "id": "ch16",
+  "chapter": 16,
+  "title": "Tier A Batch 15",
+  "tier": 2,
+  "word_count": 30,
+  "cards": [
+    {
+      "id": "w2771",
+      "korean": "셋",
+      "english": "Three",
+      "pos": "수",
+      "rank": 2771,
+      "complexity": "A",
+      "hanja": [],
+      "breakdown": [
+        {
+          "chunk": "셋",
+          "type": "word",
+          "meaning": "셋",
+          "color": "text-gray-300"
+        }
+      ],
+      "example_sentence": "셋입니다. (Three.)",
+      "cloze_prompt": "___ 입니다. (Three)",
+      "cloze_answer": "셋"
+    },
+    {
+      "id": "w2803",
+      "korean": "생선",
+      "english": "Raw fish",
+      "pos": "명",
+      "rank": 2803,
+      "complexity": "A",
+      "hanja": [
+        "生",
+        "鮮"
+      ],
+      "breakdown": [
+        {
+          "chunk": "생선",
+          "type": "word",
+          "meaning": "생선",
+          "color": "text-gray-300"
+        }
+      ],
+      "example_sentence": "생선입니다. (Raw fish.)",
+      "cloze_prompt": "___ 입니다. (Raw fish)",
+      "cloze_answer": "생선"
+    },
+    {
+      "id": "w2812",
+      "korean": "지우다",
+      "english": "To erase",
+      "pos": "동",
+      "rank": 2812,
+      "complexity": "A",
+      "hanja": [],
+      "breakdown": [
+        {
+          "chunk": "지우",
+          "type": "stem",
+          "meaning": "word stem",
+          "color": "emerald"
+        },
+        {
+          "chunk": "다",
+          "type": "verb_ending",
+          "meaning": "verb ending",
+          "color": "emerald"
+        }
+      ],
+      "example_sentence": "지우다입니다. (To erase.)",
+      "cloze_prompt": "___ 입니다. (To erase)",
+      "cloze_answer": "지우다"
+    },
+    {
+      "id": "w2834",
+      "korean": "셋째",
+      "english": "The third",
+      "pos": "수",
+      "rank": 2834,
+      "complexity": "A",
+      "hanja": [],
+      "breakdown": [
+        {
+          "chunk": "셋째",
+          "type": "word",
+          "meaning": "셋째",
+          "color": "text-gray-300"
+        }
+      ],
+      "example_sentence": "셋째입니다. (The third.)",
+      "cloze_prompt": "___ 입니다. (The third)",
+      "cloze_answer": "셋째"
+    },
+    {
+      "id": "w2845",
+      "korean": "졸업",
+      "english": "Graduation",
+      "pos": "명",
+      "rank": 2845,
+      "complexity": "A",
+      "hanja": [
+        "卒",
+        "業"
+      ],
+      "breakdown": [
+        {
+          "chunk": "졸업",
+          "type": "word",
+          "meaning": "졸업",
+          "color": "text-gray-300"
+        }
+      ],
+      "example_sentence": "졸업입니다. (Graduation.)",
+      "cloze_prompt": "___ 입니다. (Graduation)",
+      "cloze_answer": "졸업"
+    },
+    {
+      "id": "w2857",
+      "korean": "닭",
+      "english": "Chicken",
+      "pos": "명",
+      "rank": 2857,
+      "complexity": "A",
+      "hanja": [],
+      "breakdown": [
+        {
+          "chunk": "닭",
+          "type": "word",
+          "meaning": "닭",
+          "color": "text-gray-300"
+        }
+      ],
+      "example_sentence": "닭입니다. (Chicken.)",
+      "cloze_prompt": "___ 입니다. (Chicken)",
+      "cloze_answer": "닭"
+    },
+    {
+      "id": "w2861",
+      "korean": "맥주",
+      "english": "Beer",
+      "pos": "명",
+      "rank": 2861,
+      "complexity": "A",
+      "hanja": [
+        "麥",
+        "酒"
+      ],
+      "breakdown": [
+        {
+          "chunk": "맥주",
+          "type": "word",
+          "meaning": "맥주",
+          "color": "text-gray-300"
+        }
+      ],
+      "example_sentence": "맥주입니다. (Beer.)",
+      "cloze_prompt": "___ 입니다. (Beer)",
+      "cloze_answer": "맥주"
+    },
+    {
+      "id": "w2887",
+      "korean": "교과서",
+      "english": "Textbook",
+      "pos": "명",
+      "rank": 2887,
+      "complexity": "A",
+      "hanja": [
+        "敎",
+        "科",
+        "書"
+      ],
+      "breakdown": [
+        {
+          "chunk": "교과서",
+          "type": "word",
+          "meaning": "교과서",
+          "color": "text-gray-300"
+        }
+      ],
+      "example_sentence": "교과서입니다. (Textbook.)",
+      "cloze_prompt": "___ 입니다. (Textbook)",
+      "cloze_answer": "교과서"
+    },
+    {
+      "id": "w2893",
+      "korean": "돼지",
+      "english": "pig, swine",
+      "pos": "명",
+      "rank": 2893,
+      "complexity": "A",
+      "hanja": [],
+      "breakdown": [
+        {
+          "chunk": "돼지",
+          "type": "word",
+          "meaning": "돼지",
+          "color": "text-gray-300"
+        }
+      ],
+      "example_sentence": "돼지입니다. (pig, swine.)",
+      "cloze_prompt": "___ 입니다. (pig, swine)",
+      "cloze_answer": "돼지"
+    },
+    {
+      "id": "w2899",
+      "korean": "수영",
+      "english": "Swimming",
+      "pos": "명",
+      "rank": 2899,
+      "complexity": "A",
+      "hanja": [
+        "水",
+        "泳"
+      ],
+      "breakdown": [
+        {
+          "chunk": "수영",
+          "type": "word",
+          "meaning": "수영",
+          "color": "text-gray-300"
+        }
+      ],
+      "example_sentence": "수영입니다. (Swimming.)",
+      "cloze_prompt": "___ 입니다. (Swimming)",
+      "cloze_answer": "수영"
+    },
+    {
+      "id": "w2905",
+      "korean": "잊어버리다",
+      "english": "To forget",
+      "pos": "동",
+      "rank": 2905,
+      "complexity": "A",
+      "hanja": [],
+      "breakdown": [
+        {
+          "chunk": "잊어버리",
+          "type": "stem",
+          "meaning": "word stem",
+          "color": "emerald"
+        },
+        {
+          "chunk": "다",
+          "type": "verb_ending",
+          "meaning": "verb ending",
+          "color": "emerald"
+        }
+      ],
+      "example_sentence": "잊어버리다입니다. (To forget.)",
+      "cloze_prompt": "___ 입니다. (To forget)",
+      "cloze_answer": "잊어버리다"
+    },
+    {
+      "id": "w2919",
+      "korean": "기차",
+      "english": "A train",
+      "pos": "명",
+      "rank": 2919,
+      "complexity": "A",
+      "hanja": [
+        "汽",
+        "車"
+      ],
+      "breakdown": [
+        {
+          "chunk": "기차",
+          "type": "word",
+          "meaning": "기차",
+          "color": "text-gray-300"
+        }
+      ],
+      "example_sentence": "기차입니다. (A train.)",
+      "cloze_prompt": "___ 입니다. (A train)",
+      "cloze_answer": "기차"
+    },
+    {
+      "id": "w2932",
+      "korean": "식탁",
+      "english": "Dinner table",
+      "pos": "명",
+      "rank": 2932,
+      "complexity": "A",
+      "hanja": [
+        "食",
+        "卓"
+      ],
+      "breakdown": [
+        {
+          "chunk": "식탁",
+          "type": "word",
+          "meaning": "식탁",
+          "color": "text-gray-300"
+        }
+      ],
+      "example_sentence": "식탁입니다. (Dinner table.)",
+      "cloze_prompt": "___ 입니다. (Dinner table)",
+      "cloze_answer": "식탁"
+    },
+    {
+      "id": "w2950",
+      "korean": "공원",
+      "english": "Park",
+      "pos": "명",
+      "rank": 2950,
+      "complexity": "A",
+      "hanja": [
+        "公",
+        "園"
+      ],
+      "breakdown": [
+        {
+          "chunk": "공원",
+          "type": "word",
+          "meaning": "공원",
+          "color": "text-gray-300"
+        }
+      ],
+      "example_sentence": "공원입니다. (Park.)",
+      "cloze_prompt": "___ 입니다. (Park)",
+      "cloze_answer": "공원"
+    },
+    {
+      "id": "w2970",
+      "korean": "안되다",
+      "english": "cannot; Must not, should not",
+      "pos": "동",
+      "rank": 2970,
+      "complexity": "A",
+      "hanja": [],
+      "breakdown": [
+        {
+          "chunk": "안되",
+          "type": "stem",
+          "meaning": "word stem",
+          "color": "emerald"
+        },
+        {
+          "chunk": "다",
+          "type": "verb_ending",
+          "meaning": "verb ending",
+          "color": "emerald"
+        }
+      ],
+      "example_sentence": "안되다입니다. (cannot; Must not, should not.)",
+      "cloze_prompt": "___ 입니다. (cannot; Must not, should not)",
+      "cloze_answer": "안되다"
+    },
+    {
+      "id": "w2994",
+      "korean": "날짜",
+      "english": "Date",
+      "pos": "명",
+      "rank": 2994,
+      "complexity": "A",
+      "hanja": [],
+      "breakdown": [
+        {
+          "chunk": "날짜",
+          "type": "word",
+          "meaning": "날짜",
+          "color": "text-gray-300"
+        }
+      ],
+      "example_sentence": "날짜입니다. (Date.)",
+      "cloze_prompt": "___ 입니다. (Date)",
+      "cloze_answer": "날짜"
+    },
+    {
+      "id": "w3005",
+      "korean": "샌드위치",
+      "english": "Sandwich",
+      "pos": "명",
+      "rank": 3005,
+      "complexity": "A",
+      "hanja": [],
+      "breakdown": [
+        {
+          "chunk": "샌드위치",
+          "type": "word",
+          "meaning": "샌드위치",
+          "color": "text-gray-300"
+        }
+      ],
+      "example_sentence": "샌드위치입니다. (Sandwich.)",
+      "cloze_prompt": "___ 입니다. (Sandwich)",
+      "cloze_answer": "샌드위치"
+    },
+    {
+      "id": "w3027",
+      "korean": "그쪽",
+      "english": "Those people",
+      "pos": "대",
+      "rank": 3027,
+      "complexity": "A",
+      "hanja": [],
+      "breakdown": [
+        {
+          "chunk": "그쪽",
+          "type": "word",
+          "meaning": "그쪽",
+          "color": "text-gray-300"
+        }
+      ],
+      "example_sentence": "그쪽입니다. (Those people.)",
+      "cloze_prompt": "___ 입니다. (Those people)",
+      "cloze_answer": "그쪽"
+    },
+    {
+      "id": "w3064",
+      "korean": "검은색",
+      "english": "Black or dark",
+      "pos": "명",
+      "rank": 3064,
+      "complexity": "A",
+      "hanja": [
+        "色"
+      ],
+      "breakdown": [
+        {
+          "chunk": "검은색",
+          "type": "word",
+          "meaning": "검은색",
+          "color": "text-gray-300"
+        }
+      ],
+      "example_sentence": "검은색입니다. (Black or dark.)",
+      "cloze_prompt": "___ 입니다. (Black or dark)",
+      "cloze_answer": "검은색"
+    },
+    {
+      "id": "w3081",
+      "korean": "여보세요",
+      "english": "Telephone HELLO",
+      "pos": "감",
+      "rank": 3081,
+      "complexity": "A",
+      "hanja": [],
+      "breakdown": [
+        {
+          "chunk": "여보세요",
+          "type": "word",
+          "meaning": "여보세요",
+          "color": "text-gray-300"
+        }
+      ],
+      "example_sentence": "여보세요입니다. (Telephone HELLO.)",
+      "cloze_prompt": "___ 입니다. (Telephone HELLO)",
+      "cloze_answer": "여보세요"
+    },
+    {
+      "id": "w3090",
+      "korean": "천",
+      "english": "thousand",
+      "pos": "관",
+      "rank": 3090,
+      "complexity": "A",
+      "hanja": [
+        "千"
+      ],
+      "breakdown": [
+        {
+          "chunk": "천",
+          "type": "word",
+          "meaning": "천",
+          "color": "text-gray-300"
+        }
+      ],
+      "example_sentence": "천입니다. (thousand.)",
+      "cloze_prompt": "___ 입니다. (thousand)",
+      "cloze_answer": "천"
+    },
+    {
+      "id": "w3102",
+      "korean": "거",
+      "english": "thing",
+      "pos": "대",
+      "rank": 3102,
+      "complexity": "A",
+      "hanja": [],
+      "breakdown": [
+        {
+          "chunk": "거",
+          "type": "word",
+          "meaning": "거",
+          "color": "text-gray-300"
+        }
+      ],
+      "example_sentence": "거입니다. (thing.)",
+      "cloze_prompt": "___ 입니다. (thing)",
+      "cloze_answer": "거"
+    },
+    {
+      "id": "w3152",
+      "korean": "서쪽",
+      "english": "The west",
+      "pos": "명",
+      "rank": 3152,
+      "complexity": "A",
+      "hanja": [
+        "西"
+      ],
+      "breakdown": [
+        {
+          "chunk": "서쪽",
+          "type": "word",
+          "meaning": "서쪽",
+          "color": "text-gray-300"
+        }
+      ],
+      "example_sentence": "서쪽입니다. (The west.)",
+      "cloze_prompt": "___ 입니다. (The west)",
+      "cloze_answer": "서쪽"
+    },
+    {
+      "id": "w3214",
+      "korean": "경찰서",
+      "english": "A police station",
+      "pos": "명",
+      "rank": 3214,
+      "complexity": "A",
+      "hanja": [
+        "警",
+        "察",
+        "署"
+      ],
+      "breakdown": [
+        {
+          "chunk": "경찰서",
+          "type": "word",
+          "meaning": "경찰서",
+          "color": "text-gray-300"
+        }
+      ],
+      "example_sentence": "경찰서입니다. (A police station.)",
+      "cloze_prompt": "___ 입니다. (A police station)",
+      "cloze_answer": "경찰서"
+    },
+    {
+      "id": "w3217",
+      "korean": "구두",
+      "english": "Shoes or boots",
+      "pos": "명",
+      "rank": 3217,
+      "complexity": "A",
+      "hanja": [],
+      "breakdown": [
+        {
+          "chunk": "구두",
+          "type": "word",
+          "meaning": "구두",
+          "color": "text-gray-300"
+        }
+      ],
+      "example_sentence": "구두입니다. (Shoes or boots.)",
+      "cloze_prompt": "___ 입니다. (Shoes or boots)",
+      "cloze_answer": "구두"
+    },
+    {
+      "id": "w3237",
+      "korean": "사과",
+      "english": "An apple",
+      "pos": "명",
+      "rank": 3237,
+      "complexity": "A",
+      "hanja": [
+        "沙",
+        "果"
+      ],
+      "breakdown": [
+        {
+          "chunk": "사과",
+          "type": "word",
+          "meaning": "사과",
+          "color": "text-gray-300"
+        }
+      ],
+      "example_sentence": "사과입니다. (An apple.)",
+      "cloze_prompt": "___ 입니다. (An apple)",
+      "cloze_answer": "사과"
+    },
+    {
+      "id": "w3287",
+      "korean": "여학생",
+      "english": "Female student",
+      "pos": "명",
+      "rank": 3287,
+      "complexity": "A",
+      "hanja": [
+        "學",
+        "生"
+      ],
+      "breakdown": [
+        {
+          "chunk": "여학생",
+          "type": "word",
+          "meaning": "여학생",
+          "color": "text-gray-300"
+        }
+      ],
+      "example_sentence": "여학생입니다. (Female student.)",
+      "cloze_prompt": "___ 입니다. (Female student)",
+      "cloze_answer": "여학생"
+    },
+    {
+      "id": "w3311",
+      "korean": "냉장고",
+      "english": "Freezer",
+      "pos": "명",
+      "rank": 3311,
+      "complexity": "A",
+      "hanja": [
+        "冷",
+        "藏",
+        "庫"
+      ],
+      "breakdown": [
+        {
+          "chunk": "냉장고",
+          "type": "word",
+          "meaning": "냉장고",
+          "color": "text-gray-300"
+        }
+      ],
+      "example_sentence": "냉장고입니다. (Freezer.)",
+      "cloze_prompt": "___ 입니다. (Freezer)",
+      "cloze_answer": "냉장고"
+    },
+    {
+      "id": "w3343",
+      "korean": "감기",
+      "english": "A cold",
+      "pos": "명",
+      "rank": 3343,
+      "complexity": "A",
+      "hanja": [
+        "感",
+        "氣"
+      ],
+      "breakdown": [
+        {
+          "chunk": "감기",
+          "type": "word",
+          "meaning": "감기",
+          "color": "text-gray-300"
+        }
+      ],
+      "example_sentence": "감기입니다. (A cold.)",
+      "cloze_prompt": "___ 입니다. (A cold)",
+      "cloze_answer": "감기"
+    },
+    {
+      "id": "w3389",
+      "korean": "결혼식",
+      "english": "Wedding",
+      "pos": "명",
+      "rank": 3389,
+      "complexity": "A",
+      "hanja": [
+        "結",
+        "婚",
+        "式"
+      ],
+      "breakdown": [
+        {
+          "chunk": "결혼식",
+          "type": "word",
+          "meaning": "결혼식",
+          "color": "text-gray-300"
+        }
+      ],
+      "example_sentence": "결혼식입니다. (Wedding.)",
+      "cloze_prompt": "___ 입니다. (Wedding)",
+      "cloze_answer": "결혼식"
+    }
+  ],
+  "blueprint": [
+    "Tier 2 vocabulary (Complexity A, rank >500)",
+    "Extend your foundation with mid-frequency words",
+    "Mix with Tier 1 in Boss Mode for interleaving",
+    "Aim for 85%+ accuracy before moving to Tier 3"
+  ],
+  "mode": "pattern_recognition"
+}

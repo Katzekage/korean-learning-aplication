@@ -1,0 +1,146 @@
+[
+  {
+    "id": "ch01",
+    "chapter": 1,
+    "title": "Hangul Foundations",
+    "description": "Master syllable decoding to 1.2 seconds per unit.",
+    "blueprint": [
+      "한글 = 14 consonants (ㄱ-ㅎ) + 10 vowels (ㅏ-ㅟ)",
+      "Each syllable = 1 onset + 1 nucleus + 0-2 codas",
+      "Front vowels (ㅏ, ㅑ, ㅕ) are unrounded; back vowels (ㅗ, ㅜ, ㅡ) are rounded",
+      "Tensed consonants (쌍) = doubled sound from base form"
+    ],
+    "mode": "hangul_speed_blitz",
+    "cards": [
+      {
+        "id": "h001",
+        "pattern_tag": "basic_syllable",
+        "korean": "가",
+        "romanization": "ga",
+        "breakdown": [{ "chunk": "가", "type": "syllable", "meaning": "basic syllable: ㄱ(g) + ㅏ(a)" }]
+      },
+      {
+        "id": "h002",
+        "pattern_tag": "basic_syllable",
+        "korean": "나",
+        "romanization": "na",
+        "breakdown": [{ "chunk": "나", "type": "syllable", "meaning": "basic syllable: ㄴ(n) + ㅏ(a)" }]
+      },
+      {
+        "id": "h003",
+        "pattern_tag": "basic_syllable",
+        "korean": "다",
+        "romanization": "da",
+        "breakdown": [{ "chunk": "다", "type": "syllable", "meaning": "basic syllable: ㄷ(d) + ㅏ(a)" }]
+      },
+      {
+        "id": "h004",
+        "pattern_tag": "tensed_consonant",
+        "korean": "깎다",
+        "romanization": "kkaekda",
+        "breakdown": [
+          { "chunk": "깎", "type": "syllable", "meaning": "tensed consonant ㄲ(kk) + ㅏ(a)" },
+          { "chunk": "다", "type": "syllable", "meaning": "ㄷ(d) + ㅏ(a)" }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "ch02",
+    "chapter": 2,
+    "title": "Essential Particles & Topics",
+    "description": "Build foundation sentence structures with 은/는, 이/가, 을/를.",
+    "blueprint": [
+      "Subject particles: 이/가 (focus) vs 은/는 (topic/contrast)",
+      "Object particles: 을/를 (direct object)",
+      "Location/Direction: 에 (at/to), 에서 (from/at), 으로 (into/by means of)",
+      "Attachment rule: Particle follows noun; tone/contrast shifts meaning"
+    ],
+    "mode": "pattern_recognition",
+    "cards": [
+      {
+        "id": "p001",
+        "pattern_tag": "subject_particle",
+        "korean": "나는 학생이다.",
+        "english": "I am a student.",
+        "cloze_prompt": "Complete: 나___ 학생이다.",
+        "cloze_answer": "는",
+        "breakdown": [
+          { "chunk": "나", "meaning": "I", "type": "noun" },
+          { "chunk": "는", "type": "topic_particle", "meaning": "topic particle" },
+          { "chunk": "학생", "meaning": "student", "type": "noun", "hanja": "學生" },
+          { "chunk": "이다", "meaning": "to be", "type": "copula" }
+        ]
+      },
+      {
+        "id": "p002",
+        "pattern_tag": "subject_particle",
+        "korean": "고양이가 집에 있다.",
+        "english": "The cat is at home.",
+        "cloze_prompt": "Complete: 고양이___ 집에 있다.",
+        "cloze_answer": "가",
+        "breakdown": [
+          { "chunk": "고양이", "meaning": "cat", "type": "noun" },
+          { "chunk": "가", "type": "subject_particle", "meaning": "subject particle" },
+          { "chunk": "집", "meaning": "house", "type": "noun" },
+          { "chunk": "에", "type": "location_particle", "meaning": "at" },
+          { "chunk": "있다", "meaning": "to exist/be", "type": "verb" }
+        ]
+      },
+      {
+        "id": "p003",
+        "pattern_tag": "object_particle",
+        "korean": "나는 물을 마신다.",
+        "english": "I drink water.",
+        "cloze_prompt": "Complete: 나는 물___ 마신다.",
+        "cloze_answer": "을",
+        "breakdown": [
+          { "chunk": "나", "meaning": "I", "type": "noun" },
+          { "chunk": "는", "type": "topic_particle", "meaning": "topic particle" },
+          { "chunk": "물", "meaning": "water", "type": "noun" },
+          { "chunk": "을", "type": "object_particle", "meaning": "object particle" },
+          { "chunk": "마신다", "meaning": "drinks", "type": "verb" }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "ch03",
+    "chapter": 3,
+    "title": "Verb Stems & Tense Endings",
+    "description": "Recognize verb stems and attach tense/politeness markers.",
+    "blueprint": [
+      "Verb stem = base form minus 다",
+      "Present tense: -ㄴ다 (declarative), -어요 (polite), -습니다 (formal)",
+      "Past tense: -았다/-었다 (depends on vowel type)",
+      "Future: -(으)ㄹ 거다 (intention/prediction)"
+    ],
+    "mode": "cloze_production",
+    "cards": [
+      {
+        "id": "v001",
+        "pattern_tag": "present_tense",
+        "korean": "나는 밥을 먹는다.",
+        "english": "I eat rice.",
+        "cloze_prompt": "Fill the present tense ending: 나는 밥을 먹___.",
+        "cloze_answer": "는다",
+        "breakdown": [
+          { "chunk": "먹", "meaning": "eat (stem)", "type": "verb_stem" },
+          { "chunk": "는다", "meaning": "present declarative", "type": "tense_ending" }
+        ]
+      },
+      {
+        "id": "v002",
+        "pattern_tag": "past_tense",
+        "korean": "어제 나는 학교에 갔다.",
+        "english": "Yesterday I went to school.",
+        "cloze_prompt": "Fill the past tense: 어제 나는 학교에 가___.",
+        "cloze_answer": "았다",
+        "breakdown": [
+          { "chunk": "가", "meaning": "go (stem)", "type": "verb_stem" },
+          { "chunk": "았다", "meaning": "past declarative", "type": "tense_ending" }
+        ]
+      }
+    ]
+  }
+]

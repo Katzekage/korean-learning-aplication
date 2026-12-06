@@ -1,0 +1,725 @@
+{
+  "id": "ch179",
+  "chapter": 179,
+  "title": "Tier C Batch 86",
+  "tier": 4,
+  "word_count": 30,
+  "cards": [
+    {
+      "id": "w9923",
+      "korean": "관람",
+      "english": "Inspection or viewing",
+      "pos": "명",
+      "rank": 9923,
+      "complexity": "C",
+      "hanja": [
+        "觀",
+        "覽"
+      ],
+      "breakdown": [
+        {
+          "chunk": "관람",
+          "type": "word",
+          "meaning": "관람",
+          "color": "text-gray-300"
+        }
+      ],
+      "example_sentence": "관람입니다. (Inspection or viewing.)",
+      "cloze_prompt": "___ 입니다. (Inspection or viewing)",
+      "cloze_answer": "관람"
+    },
+    {
+      "id": "w9930",
+      "korean": "교외",
+      "english": "Outside the school or extramural",
+      "pos": "명",
+      "rank": 9930,
+      "complexity": "C",
+      "hanja": [
+        "郊",
+        "外"
+      ],
+      "breakdown": [
+        {
+          "chunk": "교외",
+          "type": "word",
+          "meaning": "교외",
+          "color": "text-gray-300"
+        }
+      ],
+      "example_sentence": "교외입니다. (Outside the school or extramural.)",
+      "cloze_prompt": "___ 입니다. (Outside the school or extramural)",
+      "cloze_answer": "교외"
+    },
+    {
+      "id": "w9931",
+      "korean": "교육비",
+      "english": "Tuition or the cost of a school education",
+      "pos": "명",
+      "rank": 9931,
+      "complexity": "C",
+      "hanja": [
+        "敎",
+        "育",
+        "費"
+      ],
+      "breakdown": [
+        {
+          "chunk": "교육비",
+          "type": "word",
+          "meaning": "교육비",
+          "color": "text-gray-300"
+        }
+      ],
+      "example_sentence": "교육비입니다. (Tuition or the cost of a school education.)",
+      "cloze_prompt": "___ 입니다. (Tuition or the cost of a school education)",
+      "cloze_answer": "교육비"
+    },
+    {
+      "id": "w9945",
+      "korean": "기억되다",
+      "english": "To be remembered",
+      "pos": "동",
+      "rank": 9945,
+      "complexity": "C",
+      "hanja": [
+        "記",
+        "憶"
+      ],
+      "breakdown": [
+        {
+          "chunk": "기억되",
+          "type": "stem",
+          "meaning": "word stem",
+          "color": "emerald"
+        },
+        {
+          "chunk": "다",
+          "type": "verb_ending",
+          "meaning": "verb ending",
+          "color": "emerald"
+        }
+      ],
+      "example_sentence": "기억되다입니다. (To be remembered.)",
+      "cloze_prompt": "___ 입니다. (To be remembered)",
+      "cloze_answer": "기억되다"
+    },
+    {
+      "id": "w9949",
+      "korean": "까다",
+      "english": "Peel or husk",
+      "pos": "동",
+      "rank": 9949,
+      "complexity": "C",
+      "hanja": [],
+      "breakdown": [
+        {
+          "chunk": "까",
+          "type": "stem",
+          "meaning": "word stem",
+          "color": "emerald"
+        },
+        {
+          "chunk": "다",
+          "type": "verb_ending",
+          "meaning": "verb ending",
+          "color": "emerald"
+        }
+      ],
+      "example_sentence": "까다입니다. (Peel or husk.)",
+      "cloze_prompt": "___ 입니다. (Peel or husk)",
+      "cloze_answer": "까다"
+    },
+    {
+      "id": "w9951",
+      "korean": "꽃씨",
+      "english": "Flower seed",
+      "pos": "명",
+      "rank": 9951,
+      "complexity": "C",
+      "hanja": [],
+      "breakdown": [
+        {
+          "chunk": "꽃씨",
+          "type": "word",
+          "meaning": "꽃씨",
+          "color": "text-gray-300"
+        }
+      ],
+      "example_sentence": "꽃씨입니다. (Flower seed.)",
+      "cloze_prompt": "___ 입니다. (Flower seed)",
+      "cloze_answer": "꽃씨"
+    },
+    {
+      "id": "w9952",
+      "korean": "꾸준하다",
+      "english": "Be steady or unflagging",
+      "pos": "형",
+      "rank": 9952,
+      "complexity": "C",
+      "hanja": [],
+      "breakdown": [
+        {
+          "chunk": "꾸준하",
+          "type": "stem",
+          "meaning": "word stem",
+          "color": "emerald"
+        },
+        {
+          "chunk": "다",
+          "type": "verb_ending",
+          "meaning": "verb ending",
+          "color": "emerald"
+        }
+      ],
+      "example_sentence": "꾸준하다입니다. (Be steady or unflagging.)",
+      "cloze_prompt": "___ 입니다. (Be steady or unflagging)",
+      "cloze_answer": "꾸준하다"
+    },
+    {
+      "id": "w9957",
+      "korean": "난방",
+      "english": "A heated room",
+      "pos": "명",
+      "rank": 9957,
+      "complexity": "C",
+      "hanja": [
+        "暖",
+        "房"
+      ],
+      "breakdown": [
+        {
+          "chunk": "난방",
+          "type": "word",
+          "meaning": "난방",
+          "color": "text-gray-300"
+        }
+      ],
+      "example_sentence": "난방입니다. (A heated room.)",
+      "cloze_prompt": "___ 입니다. (A heated room)",
+      "cloze_answer": "난방"
+    },
+    {
+      "id": "w9963",
+      "korean": "내용물",
+      "english": "Contents",
+      "pos": "명",
+      "rank": 9963,
+      "complexity": "C",
+      "hanja": [
+        "內",
+        "容",
+        "物"
+      ],
+      "breakdown": [
+        {
+          "chunk": "내용물",
+          "type": "word",
+          "meaning": "내용물",
+          "color": "text-gray-300"
+        }
+      ],
+      "example_sentence": "내용물입니다. (Contents.)",
+      "cloze_prompt": "___ 입니다. (Contents)",
+      "cloze_answer": "내용물"
+    },
+    {
+      "id": "w9966",
+      "korean": "녹화",
+      "english": "Tree-planting",
+      "pos": "명",
+      "rank": 9966,
+      "complexity": "C",
+      "hanja": [
+        "錄",
+        "畵"
+      ],
+      "breakdown": [
+        {
+          "chunk": "녹화",
+          "type": "word",
+          "meaning": "녹화",
+          "color": "text-gray-300"
+        }
+      ],
+      "example_sentence": "녹화입니다. (Tree-planting.)",
+      "cloze_prompt": "___ 입니다. (Tree-planting)",
+      "cloze_answer": "녹화"
+    },
+    {
+      "id": "w9992",
+      "korean": "뒷골목",
+      "english": "back street; back alley",
+      "pos": "명",
+      "rank": 9992,
+      "complexity": "C",
+      "hanja": [],
+      "breakdown": [
+        {
+          "chunk": "뒷골목",
+          "type": "word",
+          "meaning": "뒷골목",
+          "color": "text-gray-300"
+        }
+      ],
+      "example_sentence": "뒷골목입니다. (back street; back alley.)",
+      "cloze_prompt": "___ 입니다. (back street; back alley)",
+      "cloze_answer": "뒷골목"
+    },
+    {
+      "id": "w9994",
+      "korean": "들어주다",
+      "english": "grant, comply with",
+      "pos": "동",
+      "rank": 9994,
+      "complexity": "C",
+      "hanja": [],
+      "breakdown": [
+        {
+          "chunk": "들어주",
+          "type": "stem",
+          "meaning": "word stem",
+          "color": "emerald"
+        },
+        {
+          "chunk": "다",
+          "type": "verb_ending",
+          "meaning": "verb ending",
+          "color": "emerald"
+        }
+      ],
+      "example_sentence": "들어주다입니다. (grant, comply with.)",
+      "cloze_prompt": "___ 입니다. (grant, comply with)",
+      "cloze_answer": "들어주다"
+    },
+    {
+      "id": "w9996",
+      "korean": "따로따로",
+      "english": "separately, individually",
+      "pos": "부",
+      "rank": 9996,
+      "complexity": "C",
+      "hanja": [],
+      "breakdown": [
+        {
+          "chunk": "따로따로",
+          "type": "word",
+          "meaning": "따로따로",
+          "color": "text-gray-300"
+        }
+      ],
+      "example_sentence": "따로따로입니다. (separately, individually.)",
+      "cloze_prompt": "___ 입니다. (separately, individually)",
+      "cloze_answer": "따로따로"
+    },
+    {
+      "id": "w9999_052",
+      "korean": "뛰어놀다",
+      "english": "play around, round around, frisk",
+      "pos": "동",
+      "rank": 9999,
+      "complexity": "C",
+      "hanja": [],
+      "breakdown": [
+        {
+          "chunk": "뛰어놀",
+          "type": "stem",
+          "meaning": "word stem",
+          "color": "emerald"
+        },
+        {
+          "chunk": "다",
+          "type": "verb_ending",
+          "meaning": "verb ending",
+          "color": "emerald"
+        }
+      ],
+      "example_sentence": "뛰어놀다입니다. (play around, round around, frisk.)",
+      "cloze_prompt": "___ 입니다. (play around, round around, frisk)",
+      "cloze_answer": "뛰어놀다"
+    },
+    {
+      "id": "w9999_053",
+      "korean": "고구려",
+      "english": "Region surrounding seoul",
+      "pos": "고",
+      "rank": 9999,
+      "complexity": "C",
+      "hanja": [
+        "高",
+        "句",
+        "麗"
+      ],
+      "breakdown": [
+        {
+          "chunk": "고구려",
+          "type": "word",
+          "meaning": "고구려",
+          "color": "text-gray-300"
+        }
+      ],
+      "example_sentence": "고구려입니다. (Region surrounding seoul.)",
+      "cloze_prompt": "___ 입니다. (Region surrounding seoul)",
+      "cloze_answer": "고구려"
+    },
+    {
+      "id": "w9999_054",
+      "korean": "고려",
+      "english": "Region surrounding seoul",
+      "pos": "고",
+      "rank": 9999,
+      "complexity": "C",
+      "hanja": [
+        "高",
+        "麗"
+      ],
+      "breakdown": [
+        {
+          "chunk": "고려",
+          "type": "word",
+          "meaning": "고려",
+          "color": "text-gray-300"
+        }
+      ],
+      "example_sentence": "고려입니다. (Region surrounding seoul.)",
+      "cloze_prompt": "___ 입니다. (Region surrounding seoul)",
+      "cloze_answer": "고려"
+    },
+    {
+      "id": "w9999_055",
+      "korean": "금강산",
+      "english": "The Diamond Mountains",
+      "pos": "고",
+      "rank": 9999,
+      "complexity": "C",
+      "hanja": [
+        "剛",
+        "山"
+      ],
+      "breakdown": [
+        {
+          "chunk": "금강산",
+          "type": "word",
+          "meaning": "금강산",
+          "color": "text-gray-300"
+        }
+      ],
+      "example_sentence": "금강산입니다. (The Diamond Mountains.)",
+      "cloze_prompt": "___ 입니다. (The Diamond Mountains)",
+      "cloze_answer": "금강산"
+    },
+    {
+      "id": "w9999_056",
+      "korean": "깍두기",
+      "english": "Sliced white radish kimchee",
+      "pos": "명",
+      "rank": 9999,
+      "complexity": "C",
+      "hanja": [],
+      "breakdown": [
+        {
+          "chunk": "깍두기",
+          "type": "word",
+          "meaning": "깍두기",
+          "color": "text-gray-300"
+        }
+      ],
+      "example_sentence": "깍두기입니다. (Sliced white radish kimchee.)",
+      "cloze_prompt": "___ 입니다. (Sliced white radish kimchee)",
+      "cloze_answer": "깍두기"
+    },
+    {
+      "id": "w9999_057",
+      "korean": "남미",
+      "english": "South america",
+      "pos": "고",
+      "rank": 9999,
+      "complexity": "C",
+      "hanja": [
+        "南",
+        "美"
+      ],
+      "breakdown": [
+        {
+          "chunk": "남미",
+          "type": "word",
+          "meaning": "남미",
+          "color": "text-gray-300"
+        }
+      ],
+      "example_sentence": "남미입니다. (South america.)",
+      "cloze_prompt": "___ 입니다. (South america)",
+      "cloze_answer": "남미"
+    },
+    {
+      "id": "w9999_058",
+      "korean": "대학로",
+      "english": "Daehangno, neighborhood in Seoul north of the Han River",
+      "pos": "고",
+      "rank": 9999,
+      "complexity": "C",
+      "hanja": [
+        "大",
+        "學",
+        "路"
+      ],
+      "breakdown": [
+        {
+          "chunk": "대학로",
+          "type": "word",
+          "meaning": "대학로",
+          "color": "text-gray-300"
+        }
+      ],
+      "example_sentence": "대학로입니다. (Daehangno, neighborhood in Seoul north of the Han River.)",
+      "cloze_prompt": "___ 입니다. (Daehangno, neighborhood in Seoul north of the Han River)",
+      "cloze_answer": "대학로"
+    },
+    {
+      "id": "w9999_059",
+      "korean": "백두산",
+      "english": "Mt. Paekdu (sacred mountain in North)",
+      "pos": "고",
+      "rank": 9999,
+      "complexity": "C",
+      "hanja": [
+        "白",
+        "頭",
+        "山"
+      ],
+      "breakdown": [
+        {
+          "chunk": "백두산",
+          "type": "word",
+          "meaning": "백두산",
+          "color": "text-gray-300"
+        }
+      ],
+      "example_sentence": "백두산입니다. (Mt. Paekdu (sacred mountain in North).)",
+      "cloze_prompt": "___ 입니다. (Mt. Paekdu (sacred mountain in North))",
+      "cloze_answer": "백두산"
+    },
+    {
+      "id": "w9999_060",
+      "korean": "백제",
+      "english": "Historical Korean government",
+      "pos": "고",
+      "rank": 9999,
+      "complexity": "C",
+      "hanja": [
+        "百",
+        "濟"
+      ],
+      "breakdown": [
+        {
+          "chunk": "백제",
+          "type": "word",
+          "meaning": "백제",
+          "color": "text-gray-300"
+        }
+      ],
+      "example_sentence": "백제입니다. (Historical Korean government.)",
+      "cloze_prompt": "___ 입니다. (Historical Korean government)",
+      "cloze_answer": "백제"
+    },
+    {
+      "id": "w9999_061",
+      "korean": "세종대왕",
+      "english": "King sejong, who invented Hangul",
+      "pos": "고",
+      "rank": 9999,
+      "complexity": "C",
+      "hanja": [
+        "世",
+        "宗",
+        "大",
+        "王"
+      ],
+      "breakdown": [
+        {
+          "chunk": "세종대왕",
+          "type": "word",
+          "meaning": "세종대왕",
+          "color": "text-gray-300"
+        }
+      ],
+      "example_sentence": "세종대왕입니다. (King sejong, who invented Hangul.)",
+      "cloze_prompt": "___ 입니다. (King sejong, who invented Hangul)",
+      "cloze_answer": "세종대왕"
+    },
+    {
+      "id": "w9999_062",
+      "korean": "신라",
+      "english": "One dynasty in ancient korea",
+      "pos": "고",
+      "rank": 9999,
+      "complexity": "C",
+      "hanja": [
+        "新",
+        "羅"
+      ],
+      "breakdown": [
+        {
+          "chunk": "신라",
+          "type": "word",
+          "meaning": "신라",
+          "color": "text-gray-300"
+        }
+      ],
+      "example_sentence": "신라입니다. (One dynasty in ancient korea.)",
+      "cloze_prompt": "___ 입니다. (One dynasty in ancient korea)",
+      "cloze_answer": "신라"
+    },
+    {
+      "id": "w9999_063",
+      "korean": "안동",
+      "english": "간고등어 fish common in this city, ANDONG",
+      "pos": "고",
+      "rank": 9999,
+      "complexity": "C",
+      "hanja": [
+        "安",
+        "東"
+      ],
+      "breakdown": [
+        {
+          "chunk": "안동",
+          "type": "word",
+          "meaning": "안동",
+          "color": "text-gray-300"
+        }
+      ],
+      "example_sentence": "안동입니다. (간고등어 fish common in this city, ANDONG.)",
+      "cloze_prompt": "___ 입니다. (간고등어 fish common in this city, ANDONG)",
+      "cloze_answer": "안동"
+    },
+    {
+      "id": "w9999_064",
+      "korean": "전주",
+      "english": "Junju",
+      "pos": "고",
+      "rank": 9999,
+      "complexity": "C",
+      "hanja": [
+        "全",
+        "州"
+      ],
+      "breakdown": [
+        {
+          "chunk": "전주",
+          "type": "word",
+          "meaning": "전주",
+          "color": "text-gray-300"
+        }
+      ],
+      "example_sentence": "전주입니다. (Junju.)",
+      "cloze_prompt": "___ 입니다. (Junju)",
+      "cloze_answer": "전주"
+    },
+    {
+      "id": "w9999_065",
+      "korean": "지리산",
+      "english": "Chili mountain, very beautiful",
+      "pos": "고",
+      "rank": 9999,
+      "complexity": "C",
+      "hanja": [
+        "智",
+        "山"
+      ],
+      "breakdown": [
+        {
+          "chunk": "지리산",
+          "type": "word",
+          "meaning": "지리산",
+          "color": "text-gray-300"
+        }
+      ],
+      "example_sentence": "지리산입니다. (Chili mountain, very beautiful.)",
+      "cloze_prompt": "___ 입니다. (Chili mountain, very beautiful)",
+      "cloze_answer": "지리산"
+    },
+    {
+      "id": "w9999_066",
+      "korean": "평양",
+      "english": "Capital of North Korea",
+      "pos": "고",
+      "rank": 9999,
+      "complexity": "C",
+      "hanja": [
+        "平",
+        "壤"
+      ],
+      "breakdown": [
+        {
+          "chunk": "평양",
+          "type": "word",
+          "meaning": "평양",
+          "color": "text-gray-300"
+        }
+      ],
+      "example_sentence": "평양입니다. (Capital of North Korea.)",
+      "cloze_prompt": "___ 입니다. (Capital of North Korea)",
+      "cloze_answer": "평양"
+    },
+    {
+      "id": "w9999_067",
+      "korean": "조선반도",
+      "english": "The Korean peninsula",
+      "pos": "고",
+      "rank": 9999,
+      "complexity": "C",
+      "hanja": [
+        "朝",
+        "鮮",
+        "半",
+        "島"
+      ],
+      "breakdown": [
+        {
+          "chunk": "조선반도",
+          "type": "word",
+          "meaning": "조선반도",
+          "color": "text-gray-300"
+        }
+      ],
+      "example_sentence": "조선반도입니다. (The Korean peninsula.)",
+      "cloze_prompt": "___ 입니다. (The Korean peninsula)",
+      "cloze_answer": "조선반도"
+    },
+    {
+      "id": "w9999_068",
+      "korean": "조국통일 만세!",
+      "english": "\"Long Live the Reunification of the Homeland\"",
+      "pos": "expression",
+      "rank": 9999,
+      "complexity": "C",
+      "hanja": [
+        "祖",
+        "國",
+        "統",
+        "一",
+        "萬",
+        "歲"
+      ],
+      "breakdown": [
+        {
+          "chunk": "조국통일 만세!",
+          "type": "word",
+          "meaning": "조국통일 만세!",
+          "color": "text-gray-300"
+        }
+      ],
+      "example_sentence": "조국통일 만세!입니다. (\"Long Live the Reunification of the Homeland\".)",
+      "cloze_prompt": "___ 입니다. (\"Long Live the Reunification of the Homeland\")",
+      "cloze_answer": "조국통일 만세!"
+    }
+  ],
+  "blueprint": [
+    "Tier 4 vocabulary (Complexity C)",
+    "Advanced and specialized vocabulary",
+    "Build comprehensive lexical coverage",
+    "Use for context-rich reading practice"
+  ],
+  "mode": "pattern_recognition"
+}

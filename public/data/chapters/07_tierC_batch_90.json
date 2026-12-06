@@ -1,0 +1,701 @@
+{
+  "id": "ch183",
+  "chapter": 183,
+  "title": "Tier C Batch 90",
+  "tier": 4,
+  "word_count": 30,
+  "cards": [
+    {
+      "id": "w12913",
+      "korean": "천둥",
+      "english": "Thunder",
+      "pos": "명",
+      "rank": 12913,
+      "complexity": "C",
+      "hanja": [],
+      "breakdown": [
+        {
+          "chunk": "천둥",
+          "type": "word",
+          "meaning": "천둥",
+          "color": "text-gray-300"
+        }
+      ],
+      "example_sentence": "천둥입니다. (Thunder.)",
+      "cloze_prompt": "___ 입니다. (Thunder)",
+      "cloze_answer": "천둥"
+    },
+    {
+      "id": "w12961",
+      "korean": "퇴원",
+      "english": "Leaving the hospital",
+      "pos": "명",
+      "rank": 12961,
+      "complexity": "C",
+      "hanja": [
+        "退",
+        "院"
+      ],
+      "breakdown": [
+        {
+          "chunk": "퇴원",
+          "type": "word",
+          "meaning": "퇴원",
+          "color": "text-gray-300"
+        }
+      ],
+      "example_sentence": "퇴원입니다. (Leaving the hospital.)",
+      "cloze_prompt": "___ 입니다. (Leaving the hospital)",
+      "cloze_answer": "퇴원"
+    },
+    {
+      "id": "w13080",
+      "korean": "게으르다",
+      "english": "Lazy",
+      "pos": "형",
+      "rank": 13080,
+      "complexity": "C",
+      "hanja": [],
+      "breakdown": [
+        {
+          "chunk": "게으르",
+          "type": "stem",
+          "meaning": "word stem",
+          "color": "emerald"
+        },
+        {
+          "chunk": "다",
+          "type": "verb_ending",
+          "meaning": "verb ending",
+          "color": "emerald"
+        }
+      ],
+      "example_sentence": "게으르다입니다. (Lazy.)",
+      "cloze_prompt": "___ 입니다. (Lazy)",
+      "cloze_answer": "게으르다"
+    },
+    {
+      "id": "w13162",
+      "korean": "기념품",
+      "english": "A momento",
+      "pos": "명",
+      "rank": 13162,
+      "complexity": "C",
+      "hanja": [
+        "記",
+        "念",
+        "品"
+      ],
+      "breakdown": [
+        {
+          "chunk": "기념품",
+          "type": "word",
+          "meaning": "기념품",
+          "color": "text-gray-300"
+        }
+      ],
+      "example_sentence": "기념품입니다. (A momento.)",
+      "cloze_prompt": "___ 입니다. (A momento)",
+      "cloze_answer": "기념품"
+    },
+    {
+      "id": "w13214",
+      "korean": "단풍",
+      "english": "Fall foliage",
+      "pos": "명",
+      "rank": 13214,
+      "complexity": "C",
+      "hanja": [
+        "丹",
+        "楓"
+      ],
+      "breakdown": [
+        {
+          "chunk": "단풍",
+          "type": "word",
+          "meaning": "단풍",
+          "color": "text-gray-300"
+        }
+      ],
+      "example_sentence": "단풍입니다. (Fall foliage.)",
+      "cloze_prompt": "___ 입니다. (Fall foliage)",
+      "cloze_answer": "단풍"
+    },
+    {
+      "id": "w13326",
+      "korean": "문학적",
+      "english": "Literary",
+      "pos": "명",
+      "rank": 13326,
+      "complexity": "C",
+      "hanja": [
+        "文",
+        "學",
+        "的"
+      ],
+      "breakdown": [
+        {
+          "chunk": "문학적",
+          "type": "word",
+          "meaning": "문학적",
+          "color": "text-gray-300"
+        }
+      ],
+      "example_sentence": "문학적입니다. (Literary.)",
+      "cloze_prompt": "___ 입니다. (Literary)",
+      "cloze_answer": "문학적"
+    },
+    {
+      "id": "w13330",
+      "korean": "미끄럽다",
+      "english": "To be slippery",
+      "pos": "형",
+      "rank": 13330,
+      "complexity": "C",
+      "hanja": [],
+      "breakdown": [
+        {
+          "chunk": "미끄럽",
+          "type": "stem",
+          "meaning": "word stem",
+          "color": "emerald"
+        },
+        {
+          "chunk": "다",
+          "type": "verb_ending",
+          "meaning": "verb ending",
+          "color": "emerald"
+        }
+      ],
+      "example_sentence": "미끄럽다입니다. (To be slippery.)",
+      "cloze_prompt": "___ 입니다. (To be slippery)",
+      "cloze_answer": "미끄럽다"
+    },
+    {
+      "id": "w13378",
+      "korean": "복숭아",
+      "english": "Peach",
+      "pos": "명",
+      "rank": 13378,
+      "complexity": "C",
+      "hanja": [],
+      "breakdown": [
+        {
+          "chunk": "복숭아",
+          "type": "word",
+          "meaning": "복숭아",
+          "color": "text-gray-300"
+        }
+      ],
+      "example_sentence": "복숭아입니다. (Peach.)",
+      "cloze_prompt": "___ 입니다. (Peach)",
+      "cloze_answer": "복숭아"
+    },
+    {
+      "id": "w13623",
+      "korean": "외아들",
+      "english": "The only son",
+      "pos": "명",
+      "rank": 13623,
+      "complexity": "C",
+      "hanja": [],
+      "breakdown": [
+        {
+          "chunk": "외아들",
+          "type": "word",
+          "meaning": "외아들",
+          "color": "text-gray-300"
+        }
+      ],
+      "example_sentence": "외아들입니다. (The only son.)",
+      "cloze_prompt": "___ 입니다. (The only son)",
+      "cloze_answer": "외아들"
+    },
+    {
+      "id": "w13715",
+      "korean": "장인",
+      "english": "A man’s father in law, the wife\\\\`s father",
+      "pos": "명",
+      "rank": 13715,
+      "complexity": "C",
+      "hanja": [
+        "丈",
+        "人"
+      ],
+      "breakdown": [
+        {
+          "chunk": "장인",
+          "type": "word",
+          "meaning": "장인",
+          "color": "text-gray-300"
+        }
+      ],
+      "example_sentence": "장인입니다. (A man’s father in law, the wife\\\\`s father.)",
+      "cloze_prompt": "___ 입니다. (A man’s father in law, the wife\\\\`s father)",
+      "cloze_answer": "장인"
+    },
+    {
+      "id": "w14242",
+      "korean": "동서남북",
+      "english": "everywhere; all directions",
+      "pos": "명",
+      "rank": 14242,
+      "complexity": "C",
+      "hanja": [
+        "東",
+        "西",
+        "南",
+        "北"
+      ],
+      "breakdown": [
+        {
+          "chunk": "동서남북",
+          "type": "word",
+          "meaning": "동서남북",
+          "color": "text-gray-300"
+        }
+      ],
+      "example_sentence": "동서남북입니다. (everywhere; all directions.)",
+      "cloze_prompt": "___ 입니다. (everywhere; all directions)",
+      "cloze_answer": "동서남북"
+    },
+    {
+      "id": "w14690",
+      "korean": "외할아버지",
+      "english": "A maternal grandfather",
+      "pos": "명",
+      "rank": 14690,
+      "complexity": "C",
+      "hanja": [
+        "外"
+      ],
+      "breakdown": [
+        {
+          "chunk": "외할아버지",
+          "type": "word",
+          "meaning": "외할아버지",
+          "color": "text-gray-300"
+        }
+      ],
+      "example_sentence": "외할아버지입니다. (A maternal grandfather.)",
+      "cloze_prompt": "___ 입니다. (A maternal grandfather)",
+      "cloze_answer": "외할아버지"
+    },
+    {
+      "id": "w14774",
+      "korean": "입국",
+      "english": "Entering a country",
+      "pos": "명",
+      "rank": 14774,
+      "complexity": "C",
+      "hanja": [
+        "入",
+        "國"
+      ],
+      "breakdown": [
+        {
+          "chunk": "입국",
+          "type": "word",
+          "meaning": "입국",
+          "color": "text-gray-300"
+        }
+      ],
+      "example_sentence": "입국입니다. (Entering a country.)",
+      "cloze_prompt": "___ 입니다. (Entering a country)",
+      "cloze_answer": "입국"
+    },
+    {
+      "id": "w14922",
+      "korean": "체육관",
+      "english": "Gymnasium",
+      "pos": "명",
+      "rank": 14922,
+      "complexity": "C",
+      "hanja": [
+        "體",
+        "育",
+        "館"
+      ],
+      "breakdown": [
+        {
+          "chunk": "체육관",
+          "type": "word",
+          "meaning": "체육관",
+          "color": "text-gray-300"
+        }
+      ],
+      "example_sentence": "체육관입니다. (Gymnasium.)",
+      "cloze_prompt": "___ 입니다. (Gymnasium)",
+      "cloze_answer": "체육관"
+    },
+    {
+      "id": "w14932",
+      "korean": "최소",
+      "english": "At the least, the minimum",
+      "pos": "명",
+      "rank": 14932,
+      "complexity": "C",
+      "hanja": [
+        "最",
+        "小"
+      ],
+      "breakdown": [
+        {
+          "chunk": "최소",
+          "type": "word",
+          "meaning": "최소",
+          "color": "text-gray-300"
+        }
+      ],
+      "example_sentence": "최소입니다. (At the least, the minimum.)",
+      "cloze_prompt": "___ 입니다. (At the least, the minimum)",
+      "cloze_answer": "최소"
+    },
+    {
+      "id": "w14950",
+      "korean": "칼국수",
+      "english": "Knife-cut noodles",
+      "pos": "명",
+      "rank": 14950,
+      "complexity": "C",
+      "hanja": [],
+      "breakdown": [
+        {
+          "chunk": "칼국수",
+          "type": "word",
+          "meaning": "칼국수",
+          "color": "text-gray-300"
+        }
+      ],
+      "example_sentence": "칼국수입니다. (Knife-cut noodles.)",
+      "cloze_prompt": "___ 입니다. (Knife-cut noodles)",
+      "cloze_answer": "칼국수"
+    },
+    {
+      "id": "w14960",
+      "korean": "큰아버지",
+      "english": "Uncle older than one’s father",
+      "pos": "명",
+      "rank": 14960,
+      "complexity": "C",
+      "hanja": [],
+      "breakdown": [
+        {
+          "chunk": "큰아버지",
+          "type": "word",
+          "meaning": "큰아버지",
+          "color": "text-gray-300"
+        }
+      ],
+      "example_sentence": "큰아버지입니다. (Uncle older than one’s father.)",
+      "cloze_prompt": "___ 입니다. (Uncle older than one’s father)",
+      "cloze_answer": "큰아버지"
+    },
+    {
+      "id": "w15251",
+      "korean": "국민적",
+      "english": "National or for citizens",
+      "pos": "명",
+      "rank": 15251,
+      "complexity": "C",
+      "hanja": [
+        "國",
+        "民",
+        "的"
+      ],
+      "breakdown": [
+        {
+          "chunk": "국민적",
+          "type": "word",
+          "meaning": "국민적",
+          "color": "text-gray-300"
+        }
+      ],
+      "example_sentence": "국민적입니다. (National or for citizens.)",
+      "cloze_prompt": "___ 입니다. (National or for citizens)",
+      "cloze_answer": "국민적"
+    },
+    {
+      "id": "w15255",
+      "korean": "국제선",
+      "english": "International airline",
+      "pos": "명",
+      "rank": 15255,
+      "complexity": "C",
+      "hanja": [
+        "國",
+        "際",
+        "線"
+      ],
+      "breakdown": [
+        {
+          "chunk": "국제선",
+          "type": "word",
+          "meaning": "국제선",
+          "color": "text-gray-300"
+        }
+      ],
+      "example_sentence": "국제선입니다. (International airline.)",
+      "cloze_prompt": "___ 입니다. (International airline)",
+      "cloze_answer": "국제선"
+    },
+    {
+      "id": "w15425",
+      "korean": "동양인",
+      "english": "Oriental person, Asian",
+      "pos": "명",
+      "rank": 15425,
+      "complexity": "C",
+      "hanja": [
+        "東",
+        "洋",
+        "人"
+      ],
+      "breakdown": [
+        {
+          "chunk": "동양인",
+          "type": "word",
+          "meaning": "동양인",
+          "color": "text-gray-300"
+        }
+      ],
+      "example_sentence": "동양인입니다. (Oriental person, Asian.)",
+      "cloze_prompt": "___ 입니다. (Oriental person, Asian)",
+      "cloze_answer": "동양인"
+    },
+    {
+      "id": "w15800",
+      "korean": "안과",
+      "english": "Ophthalmology",
+      "pos": "명",
+      "rank": 15800,
+      "complexity": "C",
+      "hanja": [
+        "眼",
+        "科"
+      ],
+      "breakdown": [
+        {
+          "chunk": "안과",
+          "type": "word",
+          "meaning": "안과",
+          "color": "text-gray-300"
+        }
+      ],
+      "example_sentence": "안과입니다. (Ophthalmology.)",
+      "cloze_prompt": "___ 입니다. (Ophthalmology)",
+      "cloze_answer": "안과"
+    },
+    {
+      "id": "w15879",
+      "korean": "예식장",
+      "english": "A ceremony hall",
+      "pos": "명",
+      "rank": 15879,
+      "complexity": "C",
+      "hanja": [
+        "式",
+        "場"
+      ],
+      "breakdown": [
+        {
+          "chunk": "예식장",
+          "type": "word",
+          "meaning": "예식장",
+          "color": "text-gray-300"
+        }
+      ],
+      "example_sentence": "예식장입니다. (A ceremony hall.)",
+      "cloze_prompt": "___ 입니다. (A ceremony hall)",
+      "cloze_answer": "예식장"
+    },
+    {
+      "id": "w15942",
+      "korean": "월세",
+      "english": "Monthly rent",
+      "pos": "명",
+      "rank": 15942,
+      "complexity": "C",
+      "hanja": [
+        "月",
+        "貰"
+      ],
+      "breakdown": [
+        {
+          "chunk": "월세",
+          "type": "word",
+          "meaning": "월세",
+          "color": "text-gray-300"
+        }
+      ],
+      "example_sentence": "월세입니다. (Monthly rent.)",
+      "cloze_prompt": "___ 입니다. (Monthly rent)",
+      "cloze_answer": "월세"
+    },
+    {
+      "id": "w16173",
+      "korean": "진찰",
+      "english": "A medical diagnosis, investigation",
+      "pos": "명",
+      "rank": 16173,
+      "complexity": "C",
+      "hanja": [
+        "診",
+        "察"
+      ],
+      "breakdown": [
+        {
+          "chunk": "진찰",
+          "type": "word",
+          "meaning": "진찰",
+          "color": "text-gray-300"
+        }
+      ],
+      "example_sentence": "진찰입니다. (A medical diagnosis, investigation.)",
+      "cloze_prompt": "___ 입니다. (A medical diagnosis, investigation)",
+      "cloze_answer": "진찰"
+    },
+    {
+      "id": "w16252",
+      "korean": "큰딸",
+      "english": "Oldest daughter",
+      "pos": "명",
+      "rank": 16252,
+      "complexity": "C",
+      "hanja": [],
+      "breakdown": [
+        {
+          "chunk": "큰딸",
+          "type": "word",
+          "meaning": "큰딸",
+          "color": "text-gray-300"
+        }
+      ],
+      "example_sentence": "큰딸입니다. (Oldest daughter.)",
+      "cloze_prompt": "___ 입니다. (Oldest daughter)",
+      "cloze_answer": "큰딸"
+    },
+    {
+      "id": "w16464",
+      "korean": "결석",
+      "english": "Absent",
+      "pos": "명",
+      "rank": 16464,
+      "complexity": "C",
+      "hanja": [
+        "缺",
+        "席"
+      ],
+      "breakdown": [
+        {
+          "chunk": "결석",
+          "type": "word",
+          "meaning": "결석",
+          "color": "text-gray-300"
+        }
+      ],
+      "example_sentence": "결석입니다. (Absent.)",
+      "cloze_prompt": "___ 입니다. (Absent)",
+      "cloze_answer": "결석"
+    },
+    {
+      "id": "w16709",
+      "korean": "독감",
+      "english": "Influenza",
+      "pos": "명",
+      "rank": 16709,
+      "complexity": "C",
+      "hanja": [
+        "毒",
+        "感"
+      ],
+      "breakdown": [
+        {
+          "chunk": "독감",
+          "type": "word",
+          "meaning": "독감",
+          "color": "text-gray-300"
+        }
+      ],
+      "example_sentence": "독감입니다. (Influenza.)",
+      "cloze_prompt": "___ 입니다. (Influenza)",
+      "cloze_answer": "독감"
+    },
+    {
+      "id": "w16935",
+      "korean": "보라색",
+      "english": "Purple",
+      "pos": "명",
+      "rank": 16935,
+      "complexity": "C",
+      "hanja": [
+        "色"
+      ],
+      "breakdown": [
+        {
+          "chunk": "보라색",
+          "type": "word",
+          "meaning": "보라색",
+          "color": "text-gray-300"
+        }
+      ],
+      "example_sentence": "보라색입니다. (Purple.)",
+      "cloze_prompt": "___ 입니다. (Purple)",
+      "cloze_answer": "보라색"
+    },
+    {
+      "id": "w17294",
+      "korean": "연두색",
+      "english": "Light green",
+      "pos": "명",
+      "rank": 17294,
+      "complexity": "C",
+      "hanja": [
+        "軟",
+        "豆",
+        "色"
+      ],
+      "breakdown": [
+        {
+          "chunk": "연두색",
+          "type": "word",
+          "meaning": "연두색",
+          "color": "text-gray-300"
+        }
+      ],
+      "example_sentence": "연두색입니다. (Light green.)",
+      "cloze_prompt": "___ 입니다. (Light green)",
+      "cloze_answer": "연두색"
+    },
+    {
+      "id": "w17329",
+      "korean": "온돌",
+      "english": "The korean under-floor heating system",
+      "pos": "명",
+      "rank": 17329,
+      "complexity": "C",
+      "hanja": [
+        "溫",
+        "突"
+      ],
+      "breakdown": [
+        {
+          "chunk": "온돌",
+          "type": "word",
+          "meaning": "온돌",
+          "color": "text-gray-300"
+        }
+      ],
+      "example_sentence": "온돌입니다. (The korean under-floor heating system.)",
+      "cloze_prompt": "___ 입니다. (The korean under-floor heating system)",
+      "cloze_answer": "온돌"
+    }
+  ],
+  "blueprint": [
+    "Tier 4 vocabulary (Complexity C)",
+    "Advanced and specialized vocabulary",
+    "Build comprehensive lexical coverage",
+    "Use for context-rich reading practice"
+  ],
+  "mode": "pattern_recognition"
+}

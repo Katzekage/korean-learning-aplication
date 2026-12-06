@@ -1,0 +1,689 @@
+{
+  "id": "ch90",
+  "chapter": 90,
+  "title": "Tier B Batch 66",
+  "tier": 3,
+  "word_count": 30,
+  "cards": [
+    {
+      "id": "w9999_032",
+      "korean": "남조선",
+      "english": "South Korea",
+      "pos": "고",
+      "rank": 9999,
+      "complexity": "B",
+      "hanja": [
+        "南",
+        "朝",
+        "鮮"
+      ],
+      "breakdown": [
+        {
+          "chunk": "남조선",
+          "type": "word",
+          "meaning": "남조선",
+          "color": "text-gray-300"
+        }
+      ],
+      "example_sentence": "남조선입니다. (South Korea.)",
+      "cloze_prompt": "___ 입니다. (South Korea)",
+      "cloze_answer": "남조선"
+    },
+    {
+      "id": "w9999_033",
+      "korean": "덕수궁",
+      "english": "Deoksugung Palace",
+      "pos": "고",
+      "rank": 9999,
+      "complexity": "B",
+      "hanja": [
+        "德",
+        "壽",
+        "宮"
+      ],
+      "breakdown": [
+        {
+          "chunk": "덕수궁",
+          "type": "word",
+          "meaning": "덕수궁",
+          "color": "text-gray-300"
+        }
+      ],
+      "example_sentence": "덕수궁입니다. (Deoksugung Palace.)",
+      "cloze_prompt": "___ 입니다. (Deoksugung Palace)",
+      "cloze_answer": "덕수궁"
+    },
+    {
+      "id": "w9999_034",
+      "korean": "도쿄(동경)",
+      "english": "Tokyo",
+      "pos": "고",
+      "rank": 9999,
+      "complexity": "B",
+      "hanja": [
+        "東",
+        "京"
+      ],
+      "breakdown": [
+        {
+          "chunk": "도쿄(동경)",
+          "type": "word",
+          "meaning": "도쿄(동경)",
+          "color": "text-gray-300"
+        }
+      ],
+      "example_sentence": "도쿄(동경)입니다. (Tokyo.)",
+      "cloze_prompt": "___ 입니다. (Tokyo)",
+      "cloze_answer": "도쿄(동경)"
+    },
+    {
+      "id": "w9999_035",
+      "korean": "동대문",
+      "english": "Sungnyemun, one of the Eight Gates in the Fortress Wall of Seoul",
+      "pos": "고",
+      "rank": 9999,
+      "complexity": "B",
+      "hanja": [
+        "東",
+        "大",
+        "門"
+      ],
+      "breakdown": [
+        {
+          "chunk": "동대문",
+          "type": "word",
+          "meaning": "동대문",
+          "color": "text-gray-300"
+        }
+      ],
+      "example_sentence": "동대문입니다. (Sungnyemun, one of the Eight Gates in the Fortress Wall of Seoul.)",
+      "cloze_prompt": "___ 입니다. (Sungnyemun, one of the Eight Gates in the Fortress Wall of Seoul)",
+      "cloze_answer": "동대문"
+    },
+    {
+      "id": "w9999_036",
+      "korean": "동대문시장",
+      "english": "Dongdaemun Market, large commercial district in Jongno-gu, Seoul",
+      "pos": "고",
+      "rank": 9999,
+      "complexity": "B",
+      "hanja": [
+        "東",
+        "大",
+        "門",
+        "市",
+        "場"
+      ],
+      "breakdown": [
+        {
+          "chunk": "동대문시장",
+          "type": "word",
+          "meaning": "동대문시장",
+          "color": "text-gray-300"
+        }
+      ],
+      "example_sentence": "동대문시장입니다. (Dongdaemun Market, large commercial district in Jongno-gu, Seoul.)",
+      "cloze_prompt": "___ 입니다. (Dongdaemun Market, large commercial district in Jongno-gu, Seoul)",
+      "cloze_answer": "동대문시장"
+    },
+    {
+      "id": "w9999_037",
+      "korean": "런던",
+      "english": "London",
+      "pos": "고",
+      "rank": 9999,
+      "complexity": "B",
+      "hanja": [],
+      "breakdown": [
+        {
+          "chunk": "런던",
+          "type": "word",
+          "meaning": "런던",
+          "color": "text-gray-300"
+        }
+      ],
+      "example_sentence": "런던입니다. (London.)",
+      "cloze_prompt": "___ 입니다. (London)",
+      "cloze_answer": "런던"
+    },
+    {
+      "id": "w9999_038",
+      "korean": "베이징(북경)",
+      "english": "Beijing",
+      "pos": "고",
+      "rank": 9999,
+      "complexity": "B",
+      "hanja": [
+        "北",
+        "京"
+      ],
+      "breakdown": [
+        {
+          "chunk": "베이징(북경)",
+          "type": "word",
+          "meaning": "베이징(북경)",
+          "color": "text-gray-300"
+        }
+      ],
+      "example_sentence": "베이징(북경)입니다. (Beijing.)",
+      "cloze_prompt": "___ 입니다. (Beijing)",
+      "cloze_answer": "베이징(북경)"
+    },
+    {
+      "id": "w9999_039",
+      "korean": "조선",
+      "english": "North Korea",
+      "pos": "고",
+      "rank": 9999,
+      "complexity": "B",
+      "hanja": [
+        "朝",
+        "鮮"
+      ],
+      "breakdown": [
+        {
+          "chunk": "조선",
+          "type": "word",
+          "meaning": "조선",
+          "color": "text-gray-300"
+        }
+      ],
+      "example_sentence": "조선입니다. (North Korea.)",
+      "cloze_prompt": "___ 입니다. (North Korea)",
+      "cloze_answer": "조선"
+    },
+    {
+      "id": "w9999_040",
+      "korean": "아시아",
+      "english": "Asia",
+      "pos": "고",
+      "rank": 9999,
+      "complexity": "B",
+      "hanja": [],
+      "breakdown": [
+        {
+          "chunk": "아시아",
+          "type": "word",
+          "meaning": "아시아",
+          "color": "text-gray-300"
+        }
+      ],
+      "example_sentence": "아시아입니다. (Asia.)",
+      "cloze_prompt": "___ 입니다. (Asia)",
+      "cloze_answer": "아시아"
+    },
+    {
+      "id": "w9999_041",
+      "korean": "아프리카",
+      "english": "Africa",
+      "pos": "고",
+      "rank": 9999,
+      "complexity": "B",
+      "hanja": [],
+      "breakdown": [
+        {
+          "chunk": "아프리카",
+          "type": "word",
+          "meaning": "아프리카",
+          "color": "text-gray-300"
+        }
+      ],
+      "example_sentence": "아프리카입니다. (Africa.)",
+      "cloze_prompt": "___ 입니다. (Africa)",
+      "cloze_answer": "아프리카"
+    },
+    {
+      "id": "w9999_042",
+      "korean": "울산",
+      "english": "Ulsan, home of hyundai car company and hyundai shipbuilding in kyungsamnamdo",
+      "pos": "고",
+      "rank": 9999,
+      "complexity": "B",
+      "hanja": [
+        "蔚",
+        "山"
+      ],
+      "breakdown": [
+        {
+          "chunk": "울산",
+          "type": "word",
+          "meaning": "울산",
+          "color": "text-gray-300"
+        }
+      ],
+      "example_sentence": "울산입니다. (Ulsan, home of hyundai car company and hyundai shipbuilding in kyungsamnamdo.)",
+      "cloze_prompt": "___ 입니다. (Ulsan, home of hyundai car company and hyundai shipbuilding in kyungsamnamdo)",
+      "cloze_answer": "울산"
+    },
+    {
+      "id": "w9999_043",
+      "korean": "유럽",
+      "english": "Europe",
+      "pos": "고",
+      "rank": 9999,
+      "complexity": "B",
+      "hanja": [],
+      "breakdown": [
+        {
+          "chunk": "유럽",
+          "type": "word",
+          "meaning": "유럽",
+          "color": "text-gray-300"
+        }
+      ],
+      "example_sentence": "유럽입니다. (Europe.)",
+      "cloze_prompt": "___ 입니다. (Europe)",
+      "cloze_answer": "유럽"
+    },
+    {
+      "id": "w9999_044",
+      "korean": "이렇게",
+      "english": "In this way",
+      "pos": "불",
+      "rank": 9999,
+      "complexity": "B",
+      "hanja": [],
+      "breakdown": [
+        {
+          "chunk": "이렇게",
+          "type": "word",
+          "meaning": "이렇게",
+          "color": "text-gray-300"
+        }
+      ],
+      "example_sentence": "이렇게입니다. (In this way.)",
+      "cloze_prompt": "___ 입니다. (In this way)",
+      "cloze_answer": "이렇게"
+    },
+    {
+      "id": "w9999_045",
+      "korean": "인천공항",
+      "english": "Incheon international airport",
+      "pos": "고",
+      "rank": 9999,
+      "complexity": "B",
+      "hanja": [
+        "仁",
+        "川",
+        "空",
+        "港"
+      ],
+      "breakdown": [
+        {
+          "chunk": "인천공항",
+          "type": "word",
+          "meaning": "인천공항",
+          "color": "text-gray-300"
+        }
+      ],
+      "example_sentence": "인천공항입니다. (Incheon international airport.)",
+      "cloze_prompt": "___ 입니다. (Incheon international airport)",
+      "cloze_answer": "인천공항"
+    },
+    {
+      "id": "w9999_046",
+      "korean": "저렇게",
+      "english": "Like that",
+      "pos": "불",
+      "rank": 9999,
+      "complexity": "B",
+      "hanja": [],
+      "breakdown": [
+        {
+          "chunk": "저렇게",
+          "type": "word",
+          "meaning": "저렇게",
+          "color": "text-gray-300"
+        }
+      ],
+      "example_sentence": "저렇게입니다. (Like that.)",
+      "cloze_prompt": "___ 입니다. (Like that)",
+      "cloze_answer": "저렇게"
+    },
+    {
+      "id": "w9999_047",
+      "korean": "전라도",
+      "english": "South-western region of south korea",
+      "pos": "고",
+      "rank": 9999,
+      "complexity": "B",
+      "hanja": [
+        "全",
+        "羅",
+        "道"
+      ],
+      "breakdown": [
+        {
+          "chunk": "전라도",
+          "type": "word",
+          "meaning": "전라도",
+          "color": "text-gray-300"
+        }
+      ],
+      "example_sentence": "전라도입니다. (South-western region of south korea.)",
+      "cloze_prompt": "___ 입니다. (South-western region of south korea)",
+      "cloze_answer": "전라도"
+    },
+    {
+      "id": "w9999_048",
+      "korean": "종로",
+      "english": "Famous street in Seoul",
+      "pos": "고",
+      "rank": 9999,
+      "complexity": "B",
+      "hanja": [
+        "鍾",
+        "路"
+      ],
+      "breakdown": [
+        {
+          "chunk": "종로",
+          "type": "word",
+          "meaning": "종로",
+          "color": "text-gray-300"
+        }
+      ],
+      "example_sentence": "종로입니다. (Famous street in Seoul.)",
+      "cloze_prompt": "___ 입니다. (Famous street in Seoul)",
+      "cloze_answer": "종로"
+    },
+    {
+      "id": "w9999_049",
+      "korean": "충청도",
+      "english": "Area around daejon city",
+      "pos": "고",
+      "rank": 9999,
+      "complexity": "B",
+      "hanja": [
+        "忠",
+        "淸",
+        "道"
+      ],
+      "breakdown": [
+        {
+          "chunk": "충청도",
+          "type": "word",
+          "meaning": "충청도",
+          "color": "text-gray-300"
+        }
+      ],
+      "example_sentence": "충청도입니다. (Area around daejon city.)",
+      "cloze_prompt": "___ 입니다. (Area around daejon city)",
+      "cloze_answer": "충청도"
+    },
+    {
+      "id": "w9999_050",
+      "korean": "파리",
+      "english": "Paris",
+      "pos": "고",
+      "rank": 9999,
+      "complexity": "B",
+      "hanja": [],
+      "breakdown": [
+        {
+          "chunk": "파리",
+          "type": "word",
+          "meaning": "파리",
+          "color": "text-gray-300"
+        }
+      ],
+      "example_sentence": "파리입니다. (Paris.)",
+      "cloze_prompt": "___ 입니다. (Paris)",
+      "cloze_answer": "파리"
+    },
+    {
+      "id": "w9999_051",
+      "korean": "한나산",
+      "english": "Halla-san mountain",
+      "pos": "고",
+      "rank": 9999,
+      "complexity": "B",
+      "hanja": [
+        "漢",
+        "山"
+      ],
+      "breakdown": [
+        {
+          "chunk": "한나산",
+          "type": "word",
+          "meaning": "한나산",
+          "color": "text-gray-300"
+        }
+      ],
+      "example_sentence": "한나산입니다. (Halla-san mountain.)",
+      "cloze_prompt": "___ 입니다. (Halla-san mountain)",
+      "cloze_answer": "한나산"
+    },
+    {
+      "id": "w10041",
+      "korean": "밤낮",
+      "english": "Night and day, always",
+      "pos": "명",
+      "rank": 10041,
+      "complexity": "B",
+      "hanja": [],
+      "breakdown": [
+        {
+          "chunk": "밤낮",
+          "type": "word",
+          "meaning": "밤낮",
+          "color": "text-gray-300"
+        }
+      ],
+      "example_sentence": "밤낮입니다. (Night and day, always.)",
+      "cloze_prompt": "___ 입니다. (Night and day, always)",
+      "cloze_answer": "밤낮"
+    },
+    {
+      "id": "w10043",
+      "korean": "배구",
+      "english": "Volleyball",
+      "pos": "명",
+      "rank": 10043,
+      "complexity": "B",
+      "hanja": [
+        "排",
+        "球"
+      ],
+      "breakdown": [
+        {
+          "chunk": "배구",
+          "type": "word",
+          "meaning": "배구",
+          "color": "text-gray-300"
+        }
+      ],
+      "example_sentence": "배구입니다. (Volleyball.)",
+      "cloze_prompt": "___ 입니다. (Volleyball)",
+      "cloze_answer": "배구"
+    },
+    {
+      "id": "w10068",
+      "korean": "부지런하다",
+      "english": "Be diligent",
+      "pos": "형",
+      "rank": 10068,
+      "complexity": "B",
+      "hanja": [],
+      "breakdown": [
+        {
+          "chunk": "부지런하",
+          "type": "stem",
+          "meaning": "word stem",
+          "color": "emerald"
+        },
+        {
+          "chunk": "다",
+          "type": "verb_ending",
+          "meaning": "verb ending",
+          "color": "emerald"
+        }
+      ],
+      "example_sentence": "부지런하다입니다. (Be diligent.)",
+      "cloze_prompt": "___ 입니다. (Be diligent)",
+      "cloze_answer": "부지런하다"
+    },
+    {
+      "id": "w10100",
+      "korean": "선풍기",
+      "english": "A fan",
+      "pos": "명",
+      "rank": 10100,
+      "complexity": "B",
+      "hanja": [
+        "扇",
+        "風",
+        "機"
+      ],
+      "breakdown": [
+        {
+          "chunk": "선풍기",
+          "type": "word",
+          "meaning": "선풍기",
+          "color": "text-gray-300"
+        }
+      ],
+      "example_sentence": "선풍기입니다. (A fan.)",
+      "cloze_prompt": "___ 입니다. (A fan)",
+      "cloze_answer": "선풍기"
+    },
+    {
+      "id": "w10105",
+      "korean": "세로",
+      "english": "Length",
+      "pos": "명",
+      "rank": 10105,
+      "complexity": "B",
+      "hanja": [],
+      "breakdown": [
+        {
+          "chunk": "세로",
+          "type": "word",
+          "meaning": "세로",
+          "color": "text-gray-300"
+        }
+      ],
+      "example_sentence": "세로입니다. (Length.)",
+      "cloze_prompt": "___ 입니다. (Length)",
+      "cloze_answer": "세로"
+    },
+    {
+      "id": "w10136",
+      "korean": "싫어지다",
+      "english": "To become distasteful",
+      "pos": "동",
+      "rank": 10136,
+      "complexity": "B",
+      "hanja": [],
+      "breakdown": [
+        {
+          "chunk": "싫어지",
+          "type": "stem",
+          "meaning": "word stem",
+          "color": "emerald"
+        },
+        {
+          "chunk": "다",
+          "type": "verb_ending",
+          "meaning": "verb ending",
+          "color": "emerald"
+        }
+      ],
+      "example_sentence": "싫어지다입니다. (To become distasteful.)",
+      "cloze_prompt": "___ 입니다. (To become distasteful)",
+      "cloze_answer": "싫어지다"
+    },
+    {
+      "id": "w10153",
+      "korean": "여직원",
+      "english": "Female employee",
+      "pos": "명",
+      "rank": 10153,
+      "complexity": "B",
+      "hanja": [
+        "職",
+        "員"
+      ],
+      "breakdown": [
+        {
+          "chunk": "여직원",
+          "type": "word",
+          "meaning": "여직원",
+          "color": "text-gray-300"
+        }
+      ],
+      "example_sentence": "여직원입니다. (Female employee.)",
+      "cloze_prompt": "___ 입니다. (Female employee)",
+      "cloze_answer": "여직원"
+    },
+    {
+      "id": "w10162",
+      "korean": "옆방",
+      "english": "The room next door",
+      "pos": "명",
+      "rank": 10162,
+      "complexity": "B",
+      "hanja": [
+        "房"
+      ],
+      "breakdown": [
+        {
+          "chunk": "옆방",
+          "type": "word",
+          "meaning": "옆방",
+          "color": "text-gray-300"
+        }
+      ],
+      "example_sentence": "옆방입니다. (The room next door.)",
+      "cloze_prompt": "___ 입니다. (The room next door)",
+      "cloze_answer": "옆방"
+    },
+    {
+      "id": "w10167",
+      "korean": "오피스텔",
+      "english": "Office hotel (studio apt)",
+      "pos": "명",
+      "rank": 10167,
+      "complexity": "B",
+      "hanja": [],
+      "breakdown": [
+        {
+          "chunk": "오피스텔",
+          "type": "word",
+          "meaning": "오피스텔",
+          "color": "text-gray-300"
+        }
+      ],
+      "example_sentence": "오피스텔입니다. (Office hotel (studio apt).)",
+      "cloze_prompt": "___ 입니다. (Office hotel (studio apt))",
+      "cloze_answer": "오피스텔"
+    },
+    {
+      "id": "w10182",
+      "korean": "원피스",
+      "english": "(one-piece) a dress",
+      "pos": "명",
+      "rank": 10182,
+      "complexity": "B",
+      "hanja": [],
+      "breakdown": [
+        {
+          "chunk": "원피스",
+          "type": "word",
+          "meaning": "원피스",
+          "color": "text-gray-300"
+        }
+      ],
+      "example_sentence": "원피스입니다. ((one-piece) a dress.)",
+      "cloze_prompt": "___ 입니다. ((one-piece) a dress)",
+      "cloze_answer": "원피스"
+    }
+  ],
+  "blueprint": [
+    "Tier 3 vocabulary (Complexity B)",
+    "Intermediate patterns and less frequent words",
+    "Review frequently to maintain retention",
+    "Combine with Tiers 1-2 for comprehensive drills"
+  ],
+  "mode": "pattern_recognition"
+}

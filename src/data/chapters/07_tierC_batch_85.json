@@ -1,0 +1,712 @@
+{
+  "id": "ch178",
+  "chapter": 178,
+  "title": "Tier C Batch 85",
+  "tier": 4,
+  "word_count": 30,
+  "cards": [
+    {
+      "id": "w9690",
+      "korean": "얼마간",
+      "english": "Some, somewhat",
+      "pos": "명",
+      "rank": 9690,
+      "complexity": "C",
+      "hanja": [
+        "間"
+      ],
+      "breakdown": [
+        {
+          "chunk": "얼마간",
+          "type": "word",
+          "meaning": "얼마간",
+          "color": "text-gray-300"
+        }
+      ],
+      "example_sentence": "얼마간입니다. (Some, somewhat.)",
+      "cloze_prompt": "___ 입니다. (Some, somewhat)",
+      "cloze_answer": "얼마간"
+    },
+    {
+      "id": "w9709",
+      "korean": "올여름",
+      "english": "This summer",
+      "pos": "명",
+      "rank": 9709,
+      "complexity": "C",
+      "hanja": [],
+      "breakdown": [
+        {
+          "chunk": "올여름",
+          "type": "word",
+          "meaning": "올여름",
+          "color": "text-gray-300"
+        }
+      ],
+      "example_sentence": "올여름입니다. (This summer.)",
+      "cloze_prompt": "___ 입니다. (This summer)",
+      "cloze_answer": "올여름"
+    },
+    {
+      "id": "w9713",
+      "korean": "외제",
+      "english": "Of foreign manufacture",
+      "pos": "명",
+      "rank": 9713,
+      "complexity": "C",
+      "hanja": [
+        "外",
+        "製"
+      ],
+      "breakdown": [
+        {
+          "chunk": "외제",
+          "type": "word",
+          "meaning": "외제",
+          "color": "text-gray-300"
+        }
+      ],
+      "example_sentence": "외제입니다. (Of foreign manufacture.)",
+      "cloze_prompt": "___ 입니다. (Of foreign manufacture)",
+      "cloze_answer": "외제"
+    },
+    {
+      "id": "w9719",
+      "korean": "욕하다",
+      "english": "To insult, to say bad words",
+      "pos": "동",
+      "rank": 9719,
+      "complexity": "C",
+      "hanja": [
+        "辱"
+      ],
+      "breakdown": [
+        {
+          "chunk": "욕하",
+          "type": "stem",
+          "meaning": "word stem",
+          "color": "emerald"
+        },
+        {
+          "chunk": "다",
+          "type": "verb_ending",
+          "meaning": "verb ending",
+          "color": "emerald"
+        }
+      ],
+      "example_sentence": "욕하다입니다. (To insult, to say bad words.)",
+      "cloze_prompt": "___ 입니다. (To insult, to say bad words)",
+      "cloze_answer": "욕하다"
+    },
+    {
+      "id": "w9730",
+      "korean": "음반",
+      "english": "A phonograph record",
+      "pos": "명",
+      "rank": 9730,
+      "complexity": "C",
+      "hanja": [
+        "音",
+        "盤"
+      ],
+      "breakdown": [
+        {
+          "chunk": "음반",
+          "type": "word",
+          "meaning": "음반",
+          "color": "text-gray-300"
+        }
+      ],
+      "example_sentence": "음반입니다. (A phonograph record.)",
+      "cloze_prompt": "___ 입니다. (A phonograph record)",
+      "cloze_answer": "음반"
+    },
+    {
+      "id": "w9732",
+      "korean": "의논",
+      "english": "consultation,conference",
+      "pos": "명",
+      "rank": 9732,
+      "complexity": "C",
+      "hanja": [
+        "議"
+      ],
+      "breakdown": [
+        {
+          "chunk": "의논",
+          "type": "word",
+          "meaning": "의논",
+          "color": "text-gray-300"
+        }
+      ],
+      "example_sentence": "의논입니다. (consultation,conference.)",
+      "cloze_prompt": "___ 입니다. (consultation,conference)",
+      "cloze_answer": "의논"
+    },
+    {
+      "id": "w9734",
+      "korean": "이래서",
+      "english": "This way, this direction, here",
+      "pos": "불",
+      "rank": 9734,
+      "complexity": "C",
+      "hanja": [],
+      "breakdown": [
+        {
+          "chunk": "이래서",
+          "type": "word",
+          "meaning": "이래서",
+          "color": "text-gray-300"
+        }
+      ],
+      "example_sentence": "이래서입니다. (This way, this direction, here.)",
+      "cloze_prompt": "___ 입니다. (This way, this direction, here)",
+      "cloze_answer": "이래서"
+    },
+    {
+      "id": "w9748",
+      "korean": "자살하다",
+      "english": "Commit suicide",
+      "pos": "동",
+      "rank": 9748,
+      "complexity": "C",
+      "hanja": [
+        "自",
+        "殺"
+      ],
+      "breakdown": [
+        {
+          "chunk": "자살하",
+          "type": "stem",
+          "meaning": "word stem",
+          "color": "emerald"
+        },
+        {
+          "chunk": "다",
+          "type": "verb_ending",
+          "meaning": "verb ending",
+          "color": "emerald"
+        }
+      ],
+      "example_sentence": "자살하다입니다. (Commit suicide.)",
+      "cloze_prompt": "___ 입니다. (Commit suicide)",
+      "cloze_answer": "자살하다"
+    },
+    {
+      "id": "w9749",
+      "korean": "자연적",
+      "english": "Natural",
+      "pos": "명",
+      "rank": 9749,
+      "complexity": "C",
+      "hanja": [
+        "自",
+        "然",
+        "的"
+      ],
+      "breakdown": [
+        {
+          "chunk": "자연적",
+          "type": "word",
+          "meaning": "자연적",
+          "color": "text-gray-300"
+        }
+      ],
+      "example_sentence": "자연적입니다. (Natural.)",
+      "cloze_prompt": "___ 입니다. (Natural)",
+      "cloze_answer": "자연적"
+    },
+    {
+      "id": "w9751",
+      "korean": "장례식",
+      "english": "A funeral",
+      "pos": "명",
+      "rank": 9751,
+      "complexity": "C",
+      "hanja": [
+        "葬",
+        "禮",
+        "式"
+      ],
+      "breakdown": [
+        {
+          "chunk": "장례식",
+          "type": "word",
+          "meaning": "장례식",
+          "color": "text-gray-300"
+        }
+      ],
+      "example_sentence": "장례식입니다. (A funeral.)",
+      "cloze_prompt": "___ 입니다. (A funeral)",
+      "cloze_answer": "장례식"
+    },
+    {
+      "id": "w9755",
+      "korean": "재수",
+      "english": "luck,fortune",
+      "pos": "명",
+      "rank": 9755,
+      "complexity": "C",
+      "hanja": [
+        "財",
+        "數"
+      ],
+      "breakdown": [
+        {
+          "chunk": "재수",
+          "type": "word",
+          "meaning": "재수",
+          "color": "text-gray-300"
+        }
+      ],
+      "example_sentence": "재수입니다. (luck,fortune.)",
+      "cloze_prompt": "___ 입니다. (luck,fortune)",
+      "cloze_answer": "재수"
+    },
+    {
+      "id": "w9762",
+      "korean": "전구",
+      "english": "An electric bulb",
+      "pos": "명",
+      "rank": 9762,
+      "complexity": "C",
+      "hanja": [
+        "電",
+        "球"
+      ],
+      "breakdown": [
+        {
+          "chunk": "전구",
+          "type": "word",
+          "meaning": "전구",
+          "color": "text-gray-300"
+        }
+      ],
+      "example_sentence": "전구입니다. (An electric bulb.)",
+      "cloze_prompt": "___ 입니다. (An electric bulb)",
+      "cloze_answer": "전구"
+    },
+    {
+      "id": "w9765",
+      "korean": "전문점",
+      "english": "Exclusive store",
+      "pos": "명",
+      "rank": 9765,
+      "complexity": "C",
+      "hanja": [
+        "專",
+        "門",
+        "店"
+      ],
+      "breakdown": [
+        {
+          "chunk": "전문점",
+          "type": "word",
+          "meaning": "전문점",
+          "color": "text-gray-300"
+        }
+      ],
+      "example_sentence": "전문점입니다. (Exclusive store.)",
+      "cloze_prompt": "___ 입니다. (Exclusive store)",
+      "cloze_answer": "전문점"
+    },
+    {
+      "id": "w9767",
+      "korean": "전통문화",
+      "english": "Traditional culture",
+      "pos": "명",
+      "rank": 9767,
+      "complexity": "C",
+      "hanja": [
+        "傳",
+        "統",
+        "文",
+        "化"
+      ],
+      "breakdown": [
+        {
+          "chunk": "전통문화",
+          "type": "word",
+          "meaning": "전통문화",
+          "color": "text-gray-300"
+        }
+      ],
+      "example_sentence": "전통문화입니다. (Traditional culture.)",
+      "cloze_prompt": "___ 입니다. (Traditional culture)",
+      "cloze_answer": "전통문화"
+    },
+    {
+      "id": "w9783",
+      "korean": "주전자",
+      "english": "A kettle, teakettle",
+      "pos": "명",
+      "rank": 9783,
+      "complexity": "C",
+      "hanja": [
+        "酒",
+        "煎",
+        "子"
+      ],
+      "breakdown": [
+        {
+          "chunk": "주전자",
+          "type": "word",
+          "meaning": "주전자",
+          "color": "text-gray-300"
+        }
+      ],
+      "example_sentence": "주전자입니다. (A kettle, teakettle.)",
+      "cloze_prompt": "___ 입니다. (A kettle, teakettle)",
+      "cloze_answer": "주전자"
+    },
+    {
+      "id": "w9800",
+      "korean": "찬성",
+      "english": "approval,assent",
+      "pos": "명",
+      "rank": 9800,
+      "complexity": "C",
+      "hanja": [
+        "贊",
+        "成"
+      ],
+      "breakdown": [
+        {
+          "chunk": "찬성",
+          "type": "word",
+          "meaning": "찬성",
+          "color": "text-gray-300"
+        }
+      ],
+      "example_sentence": "찬성입니다. (approval,assent.)",
+      "cloze_prompt": "___ 입니다. (approval,assent)",
+      "cloze_answer": "찬성"
+    },
+    {
+      "id": "w9813",
+      "korean": "촌스럽다",
+      "english": "Unfashionable",
+      "pos": "형",
+      "rank": 9813,
+      "complexity": "C",
+      "hanja": [
+        "村"
+      ],
+      "breakdown": [
+        {
+          "chunk": "촌스럽",
+          "type": "stem",
+          "meaning": "word stem",
+          "color": "emerald"
+        },
+        {
+          "chunk": "다",
+          "type": "verb_ending",
+          "meaning": "verb ending",
+          "color": "emerald"
+        }
+      ],
+      "example_sentence": "촌스럽다입니다. (Unfashionable.)",
+      "cloze_prompt": "___ 입니다. (Unfashionable)",
+      "cloze_answer": "촌스럽다"
+    },
+    {
+      "id": "w9817",
+      "korean": "컨디션",
+      "english": "Condition",
+      "pos": "명",
+      "rank": 9817,
+      "complexity": "C",
+      "hanja": [],
+      "breakdown": [
+        {
+          "chunk": "컨디션",
+          "type": "word",
+          "meaning": "컨디션",
+          "color": "text-gray-300"
+        }
+      ],
+      "example_sentence": "컨디션입니다. (Condition.)",
+      "cloze_prompt": "___ 입니다. (Condition)",
+      "cloze_answer": "컨디션"
+    },
+    {
+      "id": "w9819",
+      "korean": "코스모스",
+      "english": "Cosmos",
+      "pos": "명",
+      "rank": 9819,
+      "complexity": "C",
+      "hanja": [],
+      "breakdown": [
+        {
+          "chunk": "코스모스",
+          "type": "word",
+          "meaning": "코스모스",
+          "color": "text-gray-300"
+        }
+      ],
+      "example_sentence": "코스모스입니다. (Cosmos.)",
+      "cloze_prompt": "___ 입니다. (Cosmos)",
+      "cloze_answer": "코스모스"
+    },
+    {
+      "id": "w9825",
+      "korean": "토론자",
+      "english": "A debator, a disputant",
+      "pos": "명",
+      "rank": 9825,
+      "complexity": "C",
+      "hanja": [
+        "討",
+        "論",
+        "者"
+      ],
+      "breakdown": [
+        {
+          "chunk": "토론자",
+          "type": "word",
+          "meaning": "토론자",
+          "color": "text-gray-300"
+        }
+      ],
+      "example_sentence": "토론자입니다. (A debator, a disputant.)",
+      "cloze_prompt": "___ 입니다. (A debator, a disputant)",
+      "cloze_answer": "토론자"
+    },
+    {
+      "id": "w9829",
+      "korean": "튼튼히",
+      "english": "Strongly, firmly",
+      "pos": "부",
+      "rank": 9829,
+      "complexity": "C",
+      "hanja": [],
+      "breakdown": [
+        {
+          "chunk": "튼튼히",
+          "type": "word",
+          "meaning": "튼튼히",
+          "color": "text-gray-300"
+        }
+      ],
+      "example_sentence": "튼튼히입니다. (Strongly, firmly.)",
+      "cloze_prompt": "___ 입니다. (Strongly, firmly)",
+      "cloze_answer": "튼튼히"
+    },
+    {
+      "id": "w9838",
+      "korean": "페인트",
+      "english": "Paint",
+      "pos": "명",
+      "rank": 9838,
+      "complexity": "C",
+      "hanja": [],
+      "breakdown": [
+        {
+          "chunk": "페인트",
+          "type": "word",
+          "meaning": "페인트",
+          "color": "text-gray-300"
+        }
+      ],
+      "example_sentence": "페인트입니다. (Paint.)",
+      "cloze_prompt": "___ 입니다. (Paint)",
+      "cloze_answer": "페인트"
+    },
+    {
+      "id": "w9842",
+      "korean": "평상시",
+      "english": "Normally",
+      "pos": "명",
+      "rank": 9842,
+      "complexity": "C",
+      "hanja": [
+        "平",
+        "常",
+        "時"
+      ],
+      "breakdown": [
+        {
+          "chunk": "평상시",
+          "type": "word",
+          "meaning": "평상시",
+          "color": "text-gray-300"
+        }
+      ],
+      "example_sentence": "평상시입니다. (Normally.)",
+      "cloze_prompt": "___ 입니다. (Normally)",
+      "cloze_answer": "평상시"
+    },
+    {
+      "id": "w9853",
+      "korean": "학교생활",
+      "english": "school life, student life",
+      "pos": "명",
+      "rank": 9853,
+      "complexity": "C",
+      "hanja": [
+        "學",
+        "校",
+        "生",
+        "活"
+      ],
+      "breakdown": [
+        {
+          "chunk": "학교생활",
+          "type": "word",
+          "meaning": "학교생활",
+          "color": "text-gray-300"
+        }
+      ],
+      "example_sentence": "학교생활입니다. (school life, student life.)",
+      "cloze_prompt": "___ 입니다. (school life, student life)",
+      "cloze_answer": "학교생활"
+    },
+    {
+      "id": "w9859",
+      "korean": "해물",
+      "english": "Marine products",
+      "pos": "명",
+      "rank": 9859,
+      "complexity": "C",
+      "hanja": [
+        "海",
+        "物"
+      ],
+      "breakdown": [
+        {
+          "chunk": "해물",
+          "type": "word",
+          "meaning": "해물",
+          "color": "text-gray-300"
+        }
+      ],
+      "example_sentence": "해물입니다. (Marine products.)",
+      "cloze_prompt": "___ 입니다. (Marine products)",
+      "cloze_answer": "해물"
+    },
+    {
+      "id": "w9876",
+      "korean": "혼나다",
+      "english": "Get frightened, scared",
+      "pos": "동",
+      "rank": 9876,
+      "complexity": "C",
+      "hanja": [
+        "魂"
+      ],
+      "breakdown": [
+        {
+          "chunk": "혼나",
+          "type": "stem",
+          "meaning": "word stem",
+          "color": "emerald"
+        },
+        {
+          "chunk": "다",
+          "type": "verb_ending",
+          "meaning": "verb ending",
+          "color": "emerald"
+        }
+      ],
+      "example_sentence": "혼나다입니다. (Get frightened, scared.)",
+      "cloze_prompt": "___ 입니다. (Get frightened, scared)",
+      "cloze_answer": "혼나다"
+    },
+    {
+      "id": "w9888",
+      "korean": "가만",
+      "english": "Quietly or softly",
+      "pos": "부",
+      "rank": 9888,
+      "complexity": "C",
+      "hanja": [],
+      "breakdown": [
+        {
+          "chunk": "가만",
+          "type": "word",
+          "meaning": "가만",
+          "color": "text-gray-300"
+        }
+      ],
+      "example_sentence": "가만입니다. (Quietly or softly.)",
+      "cloze_prompt": "___ 입니다. (Quietly or softly)",
+      "cloze_answer": "가만"
+    },
+    {
+      "id": "w9892",
+      "korean": "감정적",
+      "english": "Emotional",
+      "pos": "명",
+      "rank": 9892,
+      "complexity": "C",
+      "hanja": [
+        "感",
+        "情",
+        "的"
+      ],
+      "breakdown": [
+        {
+          "chunk": "감정적",
+          "type": "word",
+          "meaning": "감정적",
+          "color": "text-gray-300"
+        }
+      ],
+      "example_sentence": "감정적입니다. (Emotional.)",
+      "cloze_prompt": "___ 입니다. (Emotional)",
+      "cloze_answer": "감정적"
+    },
+    {
+      "id": "w9894",
+      "korean": "강북",
+      "english": "North of the river",
+      "pos": "명",
+      "rank": 9894,
+      "complexity": "C",
+      "hanja": [
+        "江",
+        "北"
+      ],
+      "breakdown": [
+        {
+          "chunk": "강북",
+          "type": "word",
+          "meaning": "강북",
+          "color": "text-gray-300"
+        }
+      ],
+      "example_sentence": "강북입니다. (North of the river.)",
+      "cloze_prompt": "___ 입니다. (North of the river)",
+      "cloze_answer": "강북"
+    },
+    {
+      "id": "w9911",
+      "korean": "고무신",
+      "english": "Rubber shoes",
+      "pos": "명",
+      "rank": 9911,
+      "complexity": "C",
+      "hanja": [],
+      "breakdown": [
+        {
+          "chunk": "고무신",
+          "type": "word",
+          "meaning": "고무신",
+          "color": "text-gray-300"
+        }
+      ],
+      "example_sentence": "고무신입니다. (Rubber shoes.)",
+      "cloze_prompt": "___ 입니다. (Rubber shoes)",
+      "cloze_answer": "고무신"
+    }
+  ],
+  "blueprint": [
+    "Tier 4 vocabulary (Complexity C)",
+    "Advanced and specialized vocabulary",
+    "Build comprehensive lexical coverage",
+    "Use for context-rich reading practice"
+  ],
+  "mode": "pattern_recognition"
+}

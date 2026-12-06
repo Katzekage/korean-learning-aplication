@@ -1,0 +1,697 @@
+{
+  "id": "ch89",
+  "chapter": 89,
+  "title": "Tier B Batch 65",
+  "tier": 3,
+  "word_count": 30,
+  "cards": [
+    {
+      "id": "w9670",
+      "korean": "실수하다",
+      "english": "To make a mistake",
+      "pos": "동",
+      "rank": 9670,
+      "complexity": "B",
+      "hanja": [
+        "失",
+        "手"
+      ],
+      "breakdown": [
+        {
+          "chunk": "실수하",
+          "type": "stem",
+          "meaning": "word stem",
+          "color": "emerald"
+        },
+        {
+          "chunk": "다",
+          "type": "verb_ending",
+          "meaning": "verb ending",
+          "color": "emerald"
+        }
+      ],
+      "example_sentence": "실수하다입니다. (To make a mistake.)",
+      "cloze_prompt": "___ 입니다. (To make a mistake)",
+      "cloze_answer": "실수하다"
+    },
+    {
+      "id": "w9714",
+      "korean": "외출하다",
+      "english": "To go out (of doors)",
+      "pos": "동",
+      "rank": 9714,
+      "complexity": "B",
+      "hanja": [
+        "外",
+        "出"
+      ],
+      "breakdown": [
+        {
+          "chunk": "외출하",
+          "type": "stem",
+          "meaning": "word stem",
+          "color": "emerald"
+        },
+        {
+          "chunk": "다",
+          "type": "verb_ending",
+          "meaning": "verb ending",
+          "color": "emerald"
+        }
+      ],
+      "example_sentence": "외출하다입니다. (To go out (of doors).)",
+      "cloze_prompt": "___ 입니다. (To go out (of doors))",
+      "cloze_answer": "외출하다"
+    },
+    {
+      "id": "w9724",
+      "korean": "위아래",
+      "english": "Up and down",
+      "pos": "명",
+      "rank": 9724,
+      "complexity": "B",
+      "hanja": [],
+      "breakdown": [
+        {
+          "chunk": "위아래",
+          "type": "word",
+          "meaning": "위아래",
+          "color": "text-gray-300"
+        }
+      ],
+      "example_sentence": "위아래입니다. (Up and down.)",
+      "cloze_prompt": "___ 입니다. (Up and down)",
+      "cloze_answer": "위아래"
+    },
+    {
+      "id": "w9738",
+      "korean": "이발소",
+      "english": "barber’s shop",
+      "pos": "명",
+      "rank": 9738,
+      "complexity": "B",
+      "hanja": [
+        "理",
+        "髮",
+        "所"
+      ],
+      "breakdown": [
+        {
+          "chunk": "이발소",
+          "type": "word",
+          "meaning": "이발소",
+          "color": "text-gray-300"
+        }
+      ],
+      "example_sentence": "이발소입니다. (barber’s shop.)",
+      "cloze_prompt": "___ 입니다. (barber’s shop)",
+      "cloze_answer": "이발소"
+    },
+    {
+      "id": "w9757",
+      "korean": "재작년",
+      "english": "The year before last",
+      "pos": "명",
+      "rank": 9757,
+      "complexity": "B",
+      "hanja": [
+        "再",
+        "昨",
+        "年"
+      ],
+      "breakdown": [
+        {
+          "chunk": "재작년",
+          "type": "word",
+          "meaning": "재작년",
+          "color": "text-gray-300"
+        }
+      ],
+      "example_sentence": "재작년입니다. (The year before last.)",
+      "cloze_prompt": "___ 입니다. (The year before last)",
+      "cloze_answer": "재작년"
+    },
+    {
+      "id": "w9758",
+      "korean": "재채기",
+      "english": "sneeze,sneezing",
+      "pos": "명",
+      "rank": 9758,
+      "complexity": "B",
+      "hanja": [],
+      "breakdown": [
+        {
+          "chunk": "재채기",
+          "type": "word",
+          "meaning": "재채기",
+          "color": "text-gray-300"
+        }
+      ],
+      "example_sentence": "재채기입니다. (sneeze,sneezing.)",
+      "cloze_prompt": "___ 입니다. (sneeze,sneezing)",
+      "cloze_answer": "재채기"
+    },
+    {
+      "id": "w9769",
+      "korean": "정거장",
+      "english": "A railroad station",
+      "pos": "명",
+      "rank": 9769,
+      "complexity": "B",
+      "hanja": [
+        "停",
+        "車",
+        "場"
+      ],
+      "breakdown": [
+        {
+          "chunk": "정거장",
+          "type": "word",
+          "meaning": "정거장",
+          "color": "text-gray-300"
+        }
+      ],
+      "example_sentence": "정거장입니다. (A railroad station.)",
+      "cloze_prompt": "___ 입니다. (A railroad station)",
+      "cloze_answer": "정거장"
+    },
+    {
+      "id": "w9778",
+      "korean": "존댓말",
+      "english": "Respectful speech",
+      "pos": "명",
+      "rank": 9778,
+      "complexity": "B",
+      "hanja": [
+        "尊",
+        "待"
+      ],
+      "breakdown": [
+        {
+          "chunk": "존댓말",
+          "type": "word",
+          "meaning": "존댓말",
+          "color": "text-gray-300"
+        }
+      ],
+      "example_sentence": "존댓말입니다. (Respectful speech.)",
+      "cloze_prompt": "___ 입니다. (Respectful speech)",
+      "cloze_answer": "존댓말"
+    },
+    {
+      "id": "w9811",
+      "korean": "초보자",
+      "english": "A beginner, neophyte",
+      "pos": "명",
+      "rank": 9811,
+      "complexity": "B",
+      "hanja": [
+        "初",
+        "步",
+        "者"
+      ],
+      "breakdown": [
+        {
+          "chunk": "초보자",
+          "type": "word",
+          "meaning": "초보자",
+          "color": "text-gray-300"
+        }
+      ],
+      "example_sentence": "초보자입니다. (A beginner, neophyte.)",
+      "cloze_prompt": "___ 입니다. (A beginner, neophyte)",
+      "cloze_answer": "초보자"
+    },
+    {
+      "id": "w9812",
+      "korean": "초청장",
+      "english": "An invitation (card)",
+      "pos": "명",
+      "rank": 9812,
+      "complexity": "B",
+      "hanja": [
+        "招",
+        "請"
+      ],
+      "breakdown": [
+        {
+          "chunk": "초청장",
+          "type": "word",
+          "meaning": "초청장",
+          "color": "text-gray-300"
+        }
+      ],
+      "example_sentence": "초청장입니다. (An invitation (card).)",
+      "cloze_prompt": "___ 입니다. (An invitation (card))",
+      "cloze_answer": "초청장"
+    },
+    {
+      "id": "w9816",
+      "korean": "카레",
+      "english": "Curry",
+      "pos": "명",
+      "rank": 9816,
+      "complexity": "B",
+      "hanja": [],
+      "breakdown": [
+        {
+          "chunk": "카레",
+          "type": "word",
+          "meaning": "카레",
+          "color": "text-gray-300"
+        }
+      ],
+      "example_sentence": "카레입니다. (Curry.)",
+      "cloze_prompt": "___ 입니다. (Curry)",
+      "cloze_answer": "카레"
+    },
+    {
+      "id": "w9823",
+      "korean": "킬로",
+      "english": "Kilo",
+      "pos": "의",
+      "rank": 9823,
+      "complexity": "B",
+      "hanja": [],
+      "breakdown": [
+        {
+          "chunk": "킬로",
+          "type": "word",
+          "meaning": "킬로",
+          "color": "text-gray-300"
+        }
+      ],
+      "example_sentence": "킬로입니다. (Kilo.)",
+      "cloze_prompt": "___ 입니다. (Kilo)",
+      "cloze_answer": "킬로"
+    },
+    {
+      "id": "w9830",
+      "korean": "티셔츠",
+      "english": "T-shirts",
+      "pos": "명",
+      "rank": 9830,
+      "complexity": "B",
+      "hanja": [],
+      "breakdown": [
+        {
+          "chunk": "티셔츠",
+          "type": "word",
+          "meaning": "티셔츠",
+          "color": "text-gray-300"
+        }
+      ],
+      "example_sentence": "티셔츠입니다. (T-shirts.)",
+      "cloze_prompt": "___ 입니다. (T-shirts)",
+      "cloze_answer": "티셔츠"
+    },
+    {
+      "id": "w9855",
+      "korean": "한둘",
+      "english": "One or two",
+      "pos": "수",
+      "rank": 9855,
+      "complexity": "B",
+      "hanja": [],
+      "breakdown": [
+        {
+          "chunk": "한둘",
+          "type": "word",
+          "meaning": "한둘",
+          "color": "text-gray-300"
+        }
+      ],
+      "example_sentence": "한둘입니다. (One or two.)",
+      "cloze_prompt": "___ 입니다. (One or two)",
+      "cloze_answer": "한둘"
+    },
+    {
+      "id": "w9901",
+      "korean": "거리",
+      "english": "side (as in a side dish); road, street",
+      "pos": "의",
+      "rank": 9901,
+      "complexity": "B",
+      "hanja": [],
+      "breakdown": [
+        {
+          "chunk": "거리",
+          "type": "word",
+          "meaning": "거리",
+          "color": "text-gray-300"
+        }
+      ],
+      "example_sentence": "거리입니다. (side (as in a side dish); road, street.)",
+      "cloze_prompt": "___ 입니다. (side (as in a side dish); road, street)",
+      "cloze_answer": "거리"
+    },
+    {
+      "id": "w9916",
+      "korean": "고춧가루",
+      "english": "Red pepper powder",
+      "pos": "명",
+      "rank": 9916,
+      "complexity": "B",
+      "hanja": [],
+      "breakdown": [
+        {
+          "chunk": "고춧가루",
+          "type": "word",
+          "meaning": "고춧가루",
+          "color": "text-gray-300"
+        }
+      ],
+      "example_sentence": "고춧가루입니다. (Red pepper powder.)",
+      "cloze_prompt": "___ 입니다. (Red pepper powder)",
+      "cloze_answer": "고춧가루"
+    },
+    {
+      "id": "w9934",
+      "korean": "국립",
+      "english": "Government established",
+      "pos": "명",
+      "rank": 9934,
+      "complexity": "B",
+      "hanja": [
+        "國",
+        "立"
+      ],
+      "breakdown": [
+        {
+          "chunk": "국립",
+          "type": "word",
+          "meaning": "국립",
+          "color": "text-gray-300"
+        }
+      ],
+      "example_sentence": "국립입니다. (Government established.)",
+      "cloze_prompt": "___ 입니다. (Government established)",
+      "cloze_answer": "국립"
+    },
+    {
+      "id": "w9968",
+      "korean": "농구",
+      "english": "Basketball",
+      "pos": "명",
+      "rank": 9968,
+      "complexity": "B",
+      "hanja": [
+        "籠",
+        "球"
+      ],
+      "breakdown": [
+        {
+          "chunk": "농구",
+          "type": "word",
+          "meaning": "농구",
+          "color": "text-gray-300"
+        }
+      ],
+      "example_sentence": "농구입니다. (Basketball.)",
+      "cloze_prompt": "___ 입니다. (Basketball)",
+      "cloze_answer": "농구"
+    },
+    {
+      "id": "w9995",
+      "korean": "디자이너",
+      "english": "designer",
+      "pos": "명",
+      "rank": 9995,
+      "complexity": "B",
+      "hanja": [],
+      "breakdown": [
+        {
+          "chunk": "디자이너",
+          "type": "word",
+          "meaning": "디자이너",
+          "color": "text-gray-300"
+        }
+      ],
+      "example_sentence": "디자이너입니다. (designer.)",
+      "cloze_prompt": "___ 입니다. (designer)",
+      "cloze_answer": "디자이너"
+    },
+    {
+      "id": "w9998",
+      "korean": "뛰어나가다",
+      "english": "fly out, run out",
+      "pos": "동",
+      "rank": 9998,
+      "complexity": "B",
+      "hanja": [],
+      "breakdown": [
+        {
+          "chunk": "뛰어나가",
+          "type": "stem",
+          "meaning": "word stem",
+          "color": "emerald"
+        },
+        {
+          "chunk": "다",
+          "type": "verb_ending",
+          "meaning": "verb ending",
+          "color": "emerald"
+        }
+      ],
+      "example_sentence": "뛰어나가다입니다. (fly out, run out.)",
+      "cloze_prompt": "___ 입니다. (fly out, run out)",
+      "cloze_answer": "뛰어나가다"
+    },
+    {
+      "id": "w9999_022",
+      "korean": "강원도",
+      "english": "Region surrounding seoul",
+      "pos": "고",
+      "rank": 9999,
+      "complexity": "B",
+      "hanja": [
+        "江",
+        "原",
+        "道"
+      ],
+      "breakdown": [
+        {
+          "chunk": "강원도",
+          "type": "word",
+          "meaning": "강원도",
+          "color": "text-gray-300"
+        }
+      ],
+      "example_sentence": "강원도입니다. (Region surrounding seoul.)",
+      "cloze_prompt": "___ 입니다. (Region surrounding seoul)",
+      "cloze_answer": "강원도"
+    },
+    {
+      "id": "w9999_023",
+      "korean": "경기도",
+      "english": "Region surrounding seoul",
+      "pos": "고",
+      "rank": 9999,
+      "complexity": "B",
+      "hanja": [
+        "京",
+        "畿",
+        "道"
+      ],
+      "breakdown": [
+        {
+          "chunk": "경기도",
+          "type": "word",
+          "meaning": "경기도",
+          "color": "text-gray-300"
+        }
+      ],
+      "example_sentence": "경기도입니다. (Region surrounding seoul.)",
+      "cloze_prompt": "___ 입니다. (Region surrounding seoul)",
+      "cloze_answer": "경기도"
+    },
+    {
+      "id": "w9999_024",
+      "korean": "경상도",
+      "english": "Kyung-San-Do province (ulsan or kyungju)",
+      "pos": "고",
+      "rank": 9999,
+      "complexity": "B",
+      "hanja": [
+        "慶",
+        "尙",
+        "道"
+      ],
+      "breakdown": [
+        {
+          "chunk": "경상도",
+          "type": "word",
+          "meaning": "경상도",
+          "color": "text-gray-300"
+        }
+      ],
+      "example_sentence": "경상도입니다. (Kyung-San-Do province (ulsan or kyungju).)",
+      "cloze_prompt": "___ 입니다. (Kyung-San-Do province (ulsan or kyungju))",
+      "cloze_answer": "경상도"
+    },
+    {
+      "id": "w9999_025",
+      "korean": "광주",
+      "english": "Region surrounding seoul",
+      "pos": "고",
+      "rank": 9999,
+      "complexity": "B",
+      "hanja": [
+        "光",
+        "州"
+      ],
+      "breakdown": [
+        {
+          "chunk": "광주",
+          "type": "word",
+          "meaning": "광주",
+          "color": "text-gray-300"
+        }
+      ],
+      "example_sentence": "광주입니다. (Region surrounding seoul.)",
+      "cloze_prompt": "___ 입니다. (Region surrounding seoul)",
+      "cloze_answer": "광주"
+    },
+    {
+      "id": "w9999_026",
+      "korean": "그렇게",
+      "english": "And so. like that",
+      "pos": "불",
+      "rank": 9999,
+      "complexity": "B",
+      "hanja": [],
+      "breakdown": [
+        {
+          "chunk": "그렇게",
+          "type": "word",
+          "meaning": "그렇게",
+          "color": "text-gray-300"
+        }
+      ],
+      "example_sentence": "그렇게입니다. (And so. like that.)",
+      "cloze_prompt": "___ 입니다. (And so. like that)",
+      "cloze_answer": "그렇게"
+    },
+    {
+      "id": "w9999_027",
+      "korean": "김포공항",
+      "english": "KimPo Domestic (sometimes international) airport",
+      "pos": "고",
+      "rank": 9999,
+      "complexity": "B",
+      "hanja": [
+        "金",
+        "浦",
+        "空",
+        "港"
+      ],
+      "breakdown": [
+        {
+          "chunk": "김포공항",
+          "type": "word",
+          "meaning": "김포공항",
+          "color": "text-gray-300"
+        }
+      ],
+      "example_sentence": "김포공항입니다. (KimPo Domestic (sometimes international) airport.)",
+      "cloze_prompt": "___ 입니다. (KimPo Domestic (sometimes international) airport)",
+      "cloze_answer": "김포공항"
+    },
+    {
+      "id": "w9999_028",
+      "korean": "남산",
+      "english": "Mountain in south central seoul",
+      "pos": "고",
+      "rank": 9999,
+      "complexity": "B",
+      "hanja": [
+        "南",
+        "山"
+      ],
+      "breakdown": [
+        {
+          "chunk": "남산",
+          "type": "word",
+          "meaning": "남산",
+          "color": "text-gray-300"
+        }
+      ],
+      "example_sentence": "남산입니다. (Mountain in south central seoul.)",
+      "cloze_prompt": "___ 입니다. (Mountain in south central seoul)",
+      "cloze_answer": "남산"
+    },
+    {
+      "id": "w9999_029",
+      "korean": "뉴욕",
+      "english": "New york",
+      "pos": "고",
+      "rank": 9999,
+      "complexity": "B",
+      "hanja": [],
+      "breakdown": [
+        {
+          "chunk": "뉴욕",
+          "type": "word",
+          "meaning": "뉴욕",
+          "color": "text-gray-300"
+        }
+      ],
+      "example_sentence": "뉴욕입니다. (New york.)",
+      "cloze_prompt": "___ 입니다. (New york)",
+      "cloze_answer": "뉴욕"
+    },
+    {
+      "id": "w9999_030",
+      "korean": "대구",
+      "english": "Daegu city",
+      "pos": "고",
+      "rank": 9999,
+      "complexity": "B",
+      "hanja": [
+        "大",
+        "邱"
+      ],
+      "breakdown": [
+        {
+          "chunk": "대구",
+          "type": "word",
+          "meaning": "대구",
+          "color": "text-gray-300"
+        }
+      ],
+      "example_sentence": "대구입니다. (Daegu city.)",
+      "cloze_prompt": "___ 입니다. (Daegu city)",
+      "cloze_answer": "대구"
+    },
+    {
+      "id": "w9999_031",
+      "korean": "대전",
+      "english": "Daejon city",
+      "pos": "고",
+      "rank": 9999,
+      "complexity": "B",
+      "hanja": [
+        "大",
+        "田"
+      ],
+      "breakdown": [
+        {
+          "chunk": "대전",
+          "type": "word",
+          "meaning": "대전",
+          "color": "text-gray-300"
+        }
+      ],
+      "example_sentence": "대전입니다. (Daejon city.)",
+      "cloze_prompt": "___ 입니다. (Daejon city)",
+      "cloze_answer": "대전"
+    }
+  ],
+  "blueprint": [
+    "Tier 3 vocabulary (Complexity B)",
+    "Intermediate patterns and less frequent words",
+    "Review frequently to maintain retention",
+    "Combine with Tiers 1-2 for comprehensive drills"
+  ],
+  "mode": "pattern_recognition"
+}

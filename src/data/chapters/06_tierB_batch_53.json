@@ -1,0 +1,711 @@
+{
+  "id": "ch77",
+  "chapter": 77,
+  "title": "Tier B Batch 53",
+  "tier": 3,
+  "word_count": 30,
+  "cards": [
+    {
+      "id": "w4956",
+      "korean": "헌",
+      "english": "Old, shabby, worn-out",
+      "pos": "관",
+      "rank": 4956,
+      "complexity": "B",
+      "hanja": [],
+      "breakdown": [
+        {
+          "chunk": "헌",
+          "type": "word",
+          "meaning": "헌",
+          "color": "text-gray-300"
+        }
+      ],
+      "example_sentence": "헌입니다. (Old, shabby, worn-out.)",
+      "cloze_prompt": "___ 입니다. (Old, shabby, worn-out)",
+      "cloze_answer": "헌"
+    },
+    {
+      "id": "w4964",
+      "korean": "가까워지다",
+      "english": "Get closer",
+      "pos": "동",
+      "rank": 4964,
+      "complexity": "B",
+      "hanja": [],
+      "breakdown": [
+        {
+          "chunk": "가까워지",
+          "type": "stem",
+          "meaning": "word stem",
+          "color": "emerald"
+        },
+        {
+          "chunk": "다",
+          "type": "verb_ending",
+          "meaning": "verb ending",
+          "color": "emerald"
+        }
+      ],
+      "example_sentence": "가까워지다입니다. (Get closer.)",
+      "cloze_prompt": "___ 입니다. (Get closer)",
+      "cloze_answer": "가까워지다"
+    },
+    {
+      "id": "w4982",
+      "korean": "꿀",
+      "english": "Honey or nectar",
+      "pos": "명",
+      "rank": 4982,
+      "complexity": "B",
+      "hanja": [],
+      "breakdown": [
+        {
+          "chunk": "꿀",
+          "type": "word",
+          "meaning": "꿀",
+          "color": "text-gray-300"
+        }
+      ],
+      "example_sentence": "꿀입니다. (Honey or nectar.)",
+      "cloze_prompt": "___ 입니다. (Honey or nectar)",
+      "cloze_answer": "꿀"
+    },
+    {
+      "id": "w4994",
+      "korean": "된장",
+      "english": "1. fermented soybean paste",
+      "pos": "명",
+      "rank": 4994,
+      "complexity": "B",
+      "hanja": [
+        "醬"
+      ],
+      "breakdown": [
+        {
+          "chunk": "된장",
+          "type": "word",
+          "meaning": "된장",
+          "color": "text-gray-300"
+        }
+      ],
+      "example_sentence": "된장입니다. (1. fermented soybean paste.)",
+      "cloze_prompt": "___ 입니다. (1. fermented soybean paste)",
+      "cloze_answer": "된장"
+    },
+    {
+      "id": "w5025",
+      "korean": "손발",
+      "english": "Hand and foot; the limbs",
+      "pos": "명",
+      "rank": 5025,
+      "complexity": "B",
+      "hanja": [],
+      "breakdown": [
+        {
+          "chunk": "손발",
+          "type": "word",
+          "meaning": "손발",
+          "color": "text-gray-300"
+        }
+      ],
+      "example_sentence": "손발입니다. (Hand and foot; the limbs.)",
+      "cloze_prompt": "___ 입니다. (Hand and foot; the limbs)",
+      "cloze_answer": "손발"
+    },
+    {
+      "id": "w5032",
+      "korean": "안내하다",
+      "english": "To lead the way",
+      "pos": "동",
+      "rank": 5032,
+      "complexity": "B",
+      "hanja": [
+        "案",
+        "內"
+      ],
+      "breakdown": [
+        {
+          "chunk": "안내하",
+          "type": "stem",
+          "meaning": "word stem",
+          "color": "emerald"
+        },
+        {
+          "chunk": "다",
+          "type": "verb_ending",
+          "meaning": "verb ending",
+          "color": "emerald"
+        }
+      ],
+      "example_sentence": "안내하다입니다. (To lead the way.)",
+      "cloze_prompt": "___ 입니다. (To lead the way)",
+      "cloze_answer": "안내하다"
+    },
+    {
+      "id": "w5037",
+      "korean": "영하",
+      "english": "Below zero",
+      "pos": "명",
+      "rank": 5037,
+      "complexity": "B",
+      "hanja": [
+        "下"
+      ],
+      "breakdown": [
+        {
+          "chunk": "영하",
+          "type": "word",
+          "meaning": "영하",
+          "color": "text-gray-300"
+        }
+      ],
+      "example_sentence": "영하입니다. (Below zero.)",
+      "cloze_prompt": "___ 입니다. (Below zero)",
+      "cloze_answer": "영하"
+    },
+    {
+      "id": "w5039",
+      "korean": "외교관",
+      "english": "A diplomat",
+      "pos": "명",
+      "rank": 5039,
+      "complexity": "B",
+      "hanja": [
+        "外",
+        "交",
+        "官"
+      ],
+      "breakdown": [
+        {
+          "chunk": "외교관",
+          "type": "word",
+          "meaning": "외교관",
+          "color": "text-gray-300"
+        }
+      ],
+      "example_sentence": "외교관입니다. (A diplomat.)",
+      "cloze_prompt": "___ 입니다. (A diplomat)",
+      "cloze_answer": "외교관"
+    },
+    {
+      "id": "w5043",
+      "korean": "유행하다",
+      "english": "To be in fashion, to be popular",
+      "pos": "동",
+      "rank": 5043,
+      "complexity": "B",
+      "hanja": [
+        "行"
+      ],
+      "breakdown": [
+        {
+          "chunk": "유행하",
+          "type": "stem",
+          "meaning": "word stem",
+          "color": "emerald"
+        },
+        {
+          "chunk": "다",
+          "type": "verb_ending",
+          "meaning": "verb ending",
+          "color": "emerald"
+        }
+      ],
+      "example_sentence": "유행하다입니다. (To be in fashion, to be popular.)",
+      "cloze_prompt": "___ 입니다. (To be in fashion, to be popular)",
+      "cloze_answer": "유행하다"
+    },
+    {
+      "id": "w5045",
+      "korean": "으응",
+      "english": "Ugh!",
+      "pos": "감",
+      "rank": 5045,
+      "complexity": "B",
+      "hanja": [],
+      "breakdown": [
+        {
+          "chunk": "으응",
+          "type": "word",
+          "meaning": "으응",
+          "color": "text-gray-300"
+        }
+      ],
+      "example_sentence": "으응입니다. (Ugh!.)",
+      "cloze_prompt": "___ 입니다. (Ugh!)",
+      "cloze_answer": "으응"
+    },
+    {
+      "id": "w5067",
+      "korean": "한잔",
+      "english": "A drink of liquor",
+      "pos": "명",
+      "rank": 5067,
+      "complexity": "B",
+      "hanja": [
+        "盞"
+      ],
+      "breakdown": [
+        {
+          "chunk": "한잔",
+          "type": "word",
+          "meaning": "한잔",
+          "color": "text-gray-300"
+        }
+      ],
+      "example_sentence": "한잔입니다. (A drink of liquor.)",
+      "cloze_prompt": "___ 입니다. (A drink of liquor)",
+      "cloze_answer": "한잔"
+    },
+    {
+      "id": "w5072",
+      "korean": "가죽",
+      "english": "The skin or hide or leather",
+      "pos": "명",
+      "rank": 5072,
+      "complexity": "B",
+      "hanja": [],
+      "breakdown": [
+        {
+          "chunk": "가죽",
+          "type": "word",
+          "meaning": "가죽",
+          "color": "text-gray-300"
+        }
+      ],
+      "example_sentence": "가죽입니다. (The skin or hide or leather.)",
+      "cloze_prompt": "___ 입니다. (The skin or hide or leather)",
+      "cloze_answer": "가죽"
+    },
+    {
+      "id": "w5094",
+      "korean": "데려가다",
+      "english": "Take with",
+      "pos": "동",
+      "rank": 5094,
+      "complexity": "B",
+      "hanja": [],
+      "breakdown": [
+        {
+          "chunk": "데려가",
+          "type": "stem",
+          "meaning": "word stem",
+          "color": "emerald"
+        },
+        {
+          "chunk": "다",
+          "type": "verb_ending",
+          "meaning": "verb ending",
+          "color": "emerald"
+        }
+      ],
+      "example_sentence": "데려가다입니다. (Take with.)",
+      "cloze_prompt": "___ 입니다. (Take with)",
+      "cloze_answer": "데려가다"
+    },
+    {
+      "id": "w5095",
+      "korean": "도자기",
+      "english": "Porcelain",
+      "pos": "명",
+      "rank": 5095,
+      "complexity": "B",
+      "hanja": [
+        "陶",
+        "瓷",
+        "器"
+      ],
+      "breakdown": [
+        {
+          "chunk": "도자기",
+          "type": "word",
+          "meaning": "도자기",
+          "color": "text-gray-300"
+        }
+      ],
+      "example_sentence": "도자기입니다. (Porcelain.)",
+      "cloze_prompt": "___ 입니다. (Porcelain)",
+      "cloze_answer": "도자기"
+    },
+    {
+      "id": "w5100",
+      "korean": "뒤쪽",
+      "english": "back, rear",
+      "pos": "명",
+      "rank": 5100,
+      "complexity": "B",
+      "hanja": [],
+      "breakdown": [
+        {
+          "chunk": "뒤쪽",
+          "type": "word",
+          "meaning": "뒤쪽",
+          "color": "text-gray-300"
+        }
+      ],
+      "example_sentence": "뒤쪽입니다. (back, rear.)",
+      "cloze_prompt": "___ 입니다. (back, rear)",
+      "cloze_answer": "뒤쪽"
+    },
+    {
+      "id": "w5117",
+      "korean": "삼촌",
+      "english": "An uncle (usually on the father\\’s side)(외삼촌 a brother of the wife, an uncle on the mother\\’s side)",
+      "pos": "명",
+      "rank": 5117,
+      "complexity": "B",
+      "hanja": [
+        "三",
+        "寸"
+      ],
+      "breakdown": [
+        {
+          "chunk": "삼촌",
+          "type": "word",
+          "meaning": "삼촌",
+          "color": "text-gray-300"
+        }
+      ],
+      "example_sentence": "삼촌입니다. (An uncle (usually on the father\\’s side)(외삼촌 a brother of the wife, an uncle on the mother\\’s side).)",
+      "cloze_prompt": "___ 입니다. (An uncle (usually on the father\\’s side)(외삼촌 a brother of the wife, an uncle on the mother\\’s side))",
+      "cloze_answer": "삼촌"
+    },
+    {
+      "id": "w5122",
+      "korean": "속옷",
+      "english": "Underwear",
+      "pos": "명",
+      "rank": 5122,
+      "complexity": "B",
+      "hanja": [],
+      "breakdown": [
+        {
+          "chunk": "속옷",
+          "type": "word",
+          "meaning": "속옷",
+          "color": "text-gray-300"
+        }
+      ],
+      "example_sentence": "속옷입니다. (Underwear.)",
+      "cloze_prompt": "___ 입니다. (Underwear)",
+      "cloze_answer": "속옷"
+    },
+    {
+      "id": "w5123",
+      "korean": "손목",
+      "english": "The wrist",
+      "pos": "명",
+      "rank": 5123,
+      "complexity": "B",
+      "hanja": [],
+      "breakdown": [
+        {
+          "chunk": "손목",
+          "type": "word",
+          "meaning": "손목",
+          "color": "text-gray-300"
+        }
+      ],
+      "example_sentence": "손목입니다. (The wrist.)",
+      "cloze_prompt": "___ 입니다. (The wrist)",
+      "cloze_answer": "손목"
+    },
+    {
+      "id": "w5127",
+      "korean": "신문지",
+      "english": "Newspaper paper",
+      "pos": "명",
+      "rank": 5127,
+      "complexity": "B",
+      "hanja": [
+        "新",
+        "聞",
+        "紙"
+      ],
+      "breakdown": [
+        {
+          "chunk": "신문지",
+          "type": "word",
+          "meaning": "신문지",
+          "color": "text-gray-300"
+        }
+      ],
+      "example_sentence": "신문지입니다. (Newspaper paper.)",
+      "cloze_prompt": "___ 입니다. (Newspaper paper)",
+      "cloze_answer": "신문지"
+    },
+    {
+      "id": "w5129",
+      "korean": "양보하다",
+      "english": "To make a concession, recede",
+      "pos": "동",
+      "rank": 5129,
+      "complexity": "B",
+      "hanja": [
+        "讓",
+        "步"
+      ],
+      "breakdown": [
+        {
+          "chunk": "양보하",
+          "type": "stem",
+          "meaning": "word stem",
+          "color": "emerald"
+        },
+        {
+          "chunk": "다",
+          "type": "verb_ending",
+          "meaning": "verb ending",
+          "color": "emerald"
+        }
+      ],
+      "example_sentence": "양보하다입니다. (To make a concession, recede.)",
+      "cloze_prompt": "___ 입니다. (To make a concession, recede)",
+      "cloze_answer": "양보하다"
+    },
+    {
+      "id": "w5139",
+      "korean": "자라나다",
+      "english": "To grow up",
+      "pos": "동",
+      "rank": 5139,
+      "complexity": "B",
+      "hanja": [],
+      "breakdown": [
+        {
+          "chunk": "자라나",
+          "type": "stem",
+          "meaning": "word stem",
+          "color": "emerald"
+        },
+        {
+          "chunk": "다",
+          "type": "verb_ending",
+          "meaning": "verb ending",
+          "color": "emerald"
+        }
+      ],
+      "example_sentence": "자라나다입니다. (To grow up.)",
+      "cloze_prompt": "___ 입니다. (To grow up)",
+      "cloze_answer": "자라나다"
+    },
+    {
+      "id": "w5143",
+      "korean": "주차장",
+      "english": "Parking lot",
+      "pos": "명",
+      "rank": 5143,
+      "complexity": "B",
+      "hanja": [
+        "駐",
+        "車",
+        "場"
+      ],
+      "breakdown": [
+        {
+          "chunk": "주차장",
+          "type": "word",
+          "meaning": "주차장",
+          "color": "text-gray-300"
+        }
+      ],
+      "example_sentence": "주차장입니다. (Parking lot.)",
+      "cloze_prompt": "___ 입니다. (Parking lot)",
+      "cloze_answer": "주차장"
+    },
+    {
+      "id": "w5158",
+      "korean": "파리",
+      "english": "A fly",
+      "pos": "명",
+      "rank": 5158,
+      "complexity": "B",
+      "hanja": [],
+      "breakdown": [
+        {
+          "chunk": "파리",
+          "type": "word",
+          "meaning": "파리",
+          "color": "text-gray-300"
+        }
+      ],
+      "example_sentence": "파리입니다. (A fly.)",
+      "cloze_prompt": "___ 입니다. (A fly)",
+      "cloze_answer": "파리"
+    },
+    {
+      "id": "w5159",
+      "korean": "포스터",
+      "english": "Poster",
+      "pos": "명",
+      "rank": 5159,
+      "complexity": "B",
+      "hanja": [],
+      "breakdown": [
+        {
+          "chunk": "포스터",
+          "type": "word",
+          "meaning": "포스터",
+          "color": "text-gray-300"
+        }
+      ],
+      "example_sentence": "포스터입니다. (Poster.)",
+      "cloze_prompt": "___ 입니다. (Poster)",
+      "cloze_answer": "포스터"
+    },
+    {
+      "id": "w5166",
+      "korean": "후회하다",
+      "english": "To regret",
+      "pos": "동",
+      "rank": 5166,
+      "complexity": "B",
+      "hanja": [
+        "後",
+        "悔"
+      ],
+      "breakdown": [
+        {
+          "chunk": "후회하",
+          "type": "stem",
+          "meaning": "word stem",
+          "color": "emerald"
+        },
+        {
+          "chunk": "다",
+          "type": "verb_ending",
+          "meaning": "verb ending",
+          "color": "emerald"
+        }
+      ],
+      "example_sentence": "후회하다입니다. (To regret.)",
+      "cloze_prompt": "___ 입니다. (To regret)",
+      "cloze_answer": "후회하다"
+    },
+    {
+      "id": "w5167",
+      "korean": "가이드",
+      "english": "Guide",
+      "pos": "명",
+      "rank": 5167,
+      "complexity": "B",
+      "hanja": [],
+      "breakdown": [
+        {
+          "chunk": "가이드",
+          "type": "word",
+          "meaning": "가이드",
+          "color": "text-gray-300"
+        }
+      ],
+      "example_sentence": "가이드입니다. (Guide.)",
+      "cloze_prompt": "___ 입니다. (Guide)",
+      "cloze_answer": "가이드"
+    },
+    {
+      "id": "w5175",
+      "korean": "고르다",
+      "english": "to be even, equal; to be straight (of teeth)",
+      "pos": "형",
+      "rank": 5175,
+      "complexity": "B",
+      "hanja": [],
+      "breakdown": [
+        {
+          "chunk": "고르",
+          "type": "stem",
+          "meaning": "word stem",
+          "color": "emerald"
+        },
+        {
+          "chunk": "다",
+          "type": "verb_ending",
+          "meaning": "verb ending",
+          "color": "emerald"
+        }
+      ],
+      "example_sentence": "고르다입니다. (to be even, equal; to be straight (of teeth).)",
+      "cloze_prompt": "___ 입니다. (to be even, equal; to be straight (of teeth))",
+      "cloze_answer": "고르다"
+    },
+    {
+      "id": "w5176",
+      "korean": "고속도로",
+      "english": "Freeway or highway with no street lights",
+      "pos": "명",
+      "rank": 5176,
+      "complexity": "B",
+      "hanja": [
+        "高",
+        "速",
+        "道",
+        "路"
+      ],
+      "breakdown": [
+        {
+          "chunk": "고속도로",
+          "type": "word",
+          "meaning": "고속도로",
+          "color": "text-gray-300"
+        }
+      ],
+      "example_sentence": "고속도로입니다. (Freeway or highway with no street lights.)",
+      "cloze_prompt": "___ 입니다. (Freeway or highway with no street lights)",
+      "cloze_answer": "고속도로"
+    },
+    {
+      "id": "w5203",
+      "korean": "렌즈",
+      "english": "lens",
+      "pos": "명",
+      "rank": 5203,
+      "complexity": "B",
+      "hanja": [],
+      "breakdown": [
+        {
+          "chunk": "렌즈",
+          "type": "word",
+          "meaning": "렌즈",
+          "color": "text-gray-300"
+        }
+      ],
+      "example_sentence": "렌즈입니다. (lens.)",
+      "cloze_prompt": "___ 입니다. (lens)",
+      "cloze_answer": "렌즈"
+    },
+    {
+      "id": "w5206",
+      "korean": "멋있다",
+      "english": "stylish,tasteful",
+      "pos": "형",
+      "rank": 5206,
+      "complexity": "B",
+      "hanja": [],
+      "breakdown": [
+        {
+          "chunk": "멋있",
+          "type": "stem",
+          "meaning": "word stem",
+          "color": "emerald"
+        },
+        {
+          "chunk": "다",
+          "type": "verb_ending",
+          "meaning": "verb ending",
+          "color": "emerald"
+        }
+      ],
+      "example_sentence": "멋있다입니다. (stylish,tasteful.)",
+      "cloze_prompt": "___ 입니다. (stylish,tasteful)",
+      "cloze_answer": "멋있다"
+    }
+  ],
+  "blueprint": [
+    "Tier 3 vocabulary (Complexity B)",
+    "Intermediate patterns and less frequent words",
+    "Review frequently to maintain retention",
+    "Combine with Tiers 1-2 for comprehensive drills"
+  ],
+  "mode": "pattern_recognition"
+}

@@ -1,0 +1,372 @@
+rules_version = '2';
+service cloud.firestore {
+  match /databases/{database}/documents {
+    // Global safety net: default deny
+    match /{document=**} {
+      allow read, write: if false;
+    }
+
+    function incoming() {
+      return request.resource.data;
+    }
+
+    function existing() {
+      return resource.data;
+    }
+
+    function isSignedIn() {
+      return request.auth != null;
+    }
+
+    function isVerifiedUser() {
+      return isSignedIn() && request.auth.token.email_verified == true;
+    }
+
+    function isValidId(id) {
+      return id is string && id.size() >= 1 && id.size() <= 128 && id.matches('^[a-zA-Z0-9_\\-]+$');
+    }
+
+    function isValidUsername(name) {
+      return name is string && name.size() >= 3 && name.size() <= 20 && name.matches('^[a-z0-9_]{3,20}$');
+    }
+
+    function isOwner(userId) {
+      return isSignedIn() && request.auth.uid == userId;
+    }
+
+    function isValidCefrLevel(level) {
+      return level is string && level in ['A0', 'A1', 'A2', 'B1', 'B2', 'C1', 'C2'];
+    }
+
+    function isValidPhotoUrl(url) {
+      return url is string
+        && url.size() <= 500
+        && (url == '' || url.matches('^https://.*') || url.matches('^preset:[a-z0-9_\\-]+$'));
+    }
+
+    function isValidDateKey(val) {
+      return val is string
+        && val.size() <= 10
+        && val.matches('^$|^[0-9]{4}-[0-9]{2}-[0-9]{2}$');
+    }
+
+    function isValidWeekKey(val) {
+      return val is string
+        && val.size() == 10
+        && val.matches('^[0-9]{4}-[0-9]{2}-[0-9]{2}$');
+    }
+
+    function isValidUserAccount(data, userId) {
+      return data.keys().hasAll(['uid', 'email', 'displayName', 'username', 'displayNameUpdatedAt', 'usernameUpdatedAt', 'photoUrl', 'totalXP', 'cefrLevel', 'masteredWords', 'learnedWords', 'totalSprints', 'dailyStreak', 'lastActiveDate', 'weeklyXP', 'weekKey', 'createdAt', 'updatedAt'])
+        && data.keys().hasOnly(['uid', 'email', 'displayName', 'username', 'displayNameUpdatedAt', 'usernameUpdatedAt', 'photoUrl', 'totalXP', 'cefrLevel', 'masteredWords', 'learnedWords', 'purpleWords', 'legendaryWords', 'ascendantWords', 'completedChapters', 'ascendantChapters', 'currentChapter', 'totalSprints', 'dailyStreak', 'lastActiveDate', 'weeklyXP', 'weekKey', 'createdAt', 'updatedAt'])
+        && isValidId(data.uid)
+        && data.uid == request.auth.uid
+        && data.uid == userId
+        && data.email is string
+        && data.email.size() >= 3
+        && data.email.size() <= 200
+        && data.displayName is string
+        && data.displayName.size() >= 1
+        && data.displayName.size() <= 40
+        && isValidUsername(data.username)
+        && data.displayNameUpdatedAt is timestamp
+        && data.usernameUpdatedAt is timestamp
+        && isValidPhotoUrl(data.photoUrl)
+        && data.totalXP is int
+        && data.totalXP >= 0
+        && data.totalXP <= 2876000
+        && isValidCefrLevel(data.cefrLevel)
+        && data.masteredWords is int
+        && data.masteredWords >= 0
+        && data.masteredWords <= 5752
+        && data.learnedWords is int
+        && data.learnedWords >= 0
+        && data.learnedWords <= 5752
+        && (!('purpleWords' in data) || (data.purpleWords is int && data.purpleWords >= 0 && data.purpleWords <= 5752))
+        && (!('legendaryWords' in data) || (data.legendaryWords is int && data.legendaryWords >= 0 && data.legendaryWords <= 5752))
+        && (!('ascendantWords' in data) || (data.ascendantWords is int && data.ascendantWords >= 0 && data.ascendantWords <= 5752))
+        && (!('completedChapters' in data) || (data.completedChapters is int && data.completedChapters >= 0 && data.completedChapters <= 200))
+        && (!('ascendantChapters' in data) || (data.ascendantChapters is int && data.ascendantChapters >= 0 && data.ascendantChapters <= 200))
+        && (!('currentChapter' in data) || (data.currentChapter is string && data.currentChapter.size() <= 40))
+        && data.totalSprints is int
+        && data.totalSprints >= 0
+        && data.totalSprints <= 100000
+        && data.dailyStreak is int
+        && data.dailyStreak >= 0
+        && data.dailyStreak <= 36500
+        && isValidDateKey(data.lastActiveDate)
+        && data.weeklyXP is int
+        && data.weeklyXP >= 0
+        && data.weeklyXP <= 2876000
+        && isValidWeekKey(data.weekKey)
+        && data.createdAt is timestamp
+        && data.updatedAt is timestamp;
+    }
+
+    function isValidUserVocabProgress(data, userId) {
+      return data.keys().hasAll(['uid', 'vocabXP', 'instantCount', 'updatedAt'])
+        && data.keys().hasOnly(['uid', 'vocabXP', 'instantCount', 'wordStates', 'updatedAt'])
+        && isValidId(data.uid)
+        && data.uid == request.auth.uid
+        && data.uid == userId
+        && data.vocabXP is map
+        && data.vocabXP.keys().size() <= 6000
+        && data.instantCount is map
+        && data.instantCount.keys().size() <= 6000
+        && (!('wordStates' in data) || (data.wordStates is map && data.wordStates.keys().size() <= 6000))
+        && data.updatedAt is timestamp;
+    }
+
+    function isValidUserChapterProgress(data, userId) {
+      return data.keys().hasAll(['uid', 'progress', 'updatedAt'])
+        && data.keys().hasOnly(['uid', 'progress', 'updatedAt'])
+        && isValidId(data.uid)
+        && data.uid == request.auth.uid
+        && data.uid == userId
+        && data.progress is map
+        && data.progress.keys().size() <= 250
+        && data.updatedAt is timestamp;
+    }
+
+    function isValidUserSprintHistory(data, userId) {
+      return data.keys().hasAll(['uid', 'sprintHistory', 'updatedAt'])
+        && data.keys().hasOnly(['uid', 'sprintHistory', 'updatedAt'])
+        && isValidId(data.uid)
+        && data.uid == request.auth.uid
+        && data.uid == userId
+        && data.sprintHistory is list
+        && data.sprintHistory.size() <= 200
+        && (data.sprintHistory.size() == 0 || data.sprintHistory[0] is map)
+        && data.updatedAt is timestamp;
+    }
+
+    function isValidFriendLink(data, userId, friendId) {
+      return data.keys().hasAll(['uid', 'friendUid', 'username', 'addedAt'])
+        && data.keys().hasOnly(['uid', 'friendUid', 'username', 'addedAt'])
+        && isValidId(data.uid)
+        && data.uid == request.auth.uid
+        && data.uid == userId
+        && isValidId(data.friendUid)
+        && data.friendUid == friendId
+        && data.friendUid != userId
+        && isValidUsername(data.username)
+        && data.addedAt is timestamp;
+    }
+
+    function isValidUsernameClaim(data) {
+      return data.keys().hasAll(['uid', 'createdAt'])
+        && data.keys().hasOnly(['uid', 'createdAt'])
+        && isValidId(data.uid)
+        && data.uid == request.auth.uid
+        && data.createdAt is timestamp;
+    }
+
+    function isValidLeaderboardEntry(data, userId) {
+      return data.keys().hasAll(['uid', 'displayName', 'username', 'photoUrl', 'totalXP', 'cefrLevel', 'masteredWords', 'learnedWords', 'dailyStreak', 'lastActiveDate', 'weeklyXP', 'weekKey', 'createdAt', 'updatedAt'])
+        && data.keys().hasOnly(['uid', 'displayName', 'username', 'photoUrl', 'totalXP', 'cefrLevel', 'masteredWords', 'learnedWords', 'purpleWords', 'legendaryWords', 'ascendantWords', 'completedChapters', 'ascendantChapters', 'currentChapter', 'dailyStreak', 'lastActiveDate', 'weeklyXP', 'weekKey', 'isOnline', 'lastSeenAt', 'createdAt', 'updatedAt'])
+        && isValidId(data.uid)
+        && data.uid == request.auth.uid
+        && data.uid == userId
+        && data.displayName is string
+        && data.displayName.size() >= 1
+        && data.displayName.size() <= 40
+        && isValidUsername(data.username)
+        && isValidPhotoUrl(data.photoUrl)
+        && data.totalXP is int
+        && data.totalXP >= 0
+        && data.totalXP <= 2876000
+        && isValidCefrLevel(data.cefrLevel)
+        && data.masteredWords is int
+        && data.masteredWords >= 0
+        && data.masteredWords <= 5752
+        && data.learnedWords is int
+        && data.learnedWords >= 0
+        && data.learnedWords <= 5752
+        && (!('purpleWords' in data) || (data.purpleWords is int && data.purpleWords >= 0 && data.purpleWords <= 5752))
+        && (!('legendaryWords' in data) || (data.legendaryWords is int && data.legendaryWords >= 0 && data.legendaryWords <= 5752))
+        && (!('ascendantWords' in data) || (data.ascendantWords is int && data.ascendantWords >= 0 && data.ascendantWords <= 5752))
+        && (!('completedChapters' in data) || (data.completedChapters is int && data.completedChapters >= 0 && data.completedChapters <= 200))
+        && (!('ascendantChapters' in data) || (data.ascendantChapters is int && data.ascendantChapters >= 0 && data.ascendantChapters <= 200))
+        && (!('currentChapter' in data) || (data.currentChapter is string && data.currentChapter.size() <= 40))
+        && data.dailyStreak is int
+        && data.dailyStreak >= 0
+        && data.dailyStreak <= 36500
+        && isValidDateKey(data.lastActiveDate)
+        && data.weeklyXP is int
+        && data.weeklyXP >= 0
+        && data.weeklyXP <= 2876000
+        && isValidWeekKey(data.weekKey)
+        && (!('isOnline' in data) || data.isOnline is bool)
+        && (!('lastSeenAt' in data) || data.lastSeenAt is timestamp)
+        && data.createdAt is timestamp
+        && data.updatedAt is timestamp;
+    }
+
+    function hasValidDisplayNameTransition() {
+      return (
+        incoming().displayName == existing().displayName && (
+          (!('displayNameUpdatedAt' in existing()) && (incoming().displayNameUpdatedAt == timestamp.date(2020, 1, 1) || incoming().displayNameUpdatedAt == request.time)) ||
+          (('displayNameUpdatedAt' in existing()) && incoming().displayNameUpdatedAt == existing().displayNameUpdatedAt)
+        )
+      ) || (
+        incoming().displayName != existing().displayName &&
+        (!('displayNameUpdatedAt' in existing()) || request.time >= existing().displayNameUpdatedAt + duration.value(30, 'd')) &&
+        incoming().displayNameUpdatedAt == request.time
+      );
+    }
+
+    function hasValidUsernameTransition(userId) {
+      return (
+        ('username' in existing()) &&
+        incoming().username == existing().username && (
+          (!('usernameUpdatedAt' in existing()) && (incoming().usernameUpdatedAt == timestamp.date(2020, 1, 1) || incoming().usernameUpdatedAt == request.time)) ||
+          (('usernameUpdatedAt' in existing()) && incoming().usernameUpdatedAt == existing().usernameUpdatedAt)
+        )
+      ) || (
+        (!('username' in existing()) || incoming().username != existing().username) &&
+        (!('usernameUpdatedAt' in existing()) || request.time >= existing().usernameUpdatedAt + duration.value(30, 'd')) &&
+        (incoming().usernameUpdatedAt == request.time || (!('username' in existing()) && incoming().usernameUpdatedAt == timestamp.date(2020, 1, 1))) &&
+        getAfter(/databases/$(database)/documents/usernames/$(incoming().username)).data.uid == userId
+      );
+    }
+
+    // Private User Account (PII isolated)
+    match /users/{userId} {
+      allow get: if isValidId(userId) && isOwner(userId);
+      allow list: if false;
+      allow create: if isVerifiedUser()
+        && isValidId(userId)
+        && isOwner(userId)
+        && isValidUserAccount(incoming(), userId)
+        && (incoming().displayNameUpdatedAt == request.time || incoming().displayNameUpdatedAt == timestamp.date(2020, 1, 1))
+        && (incoming().usernameUpdatedAt == request.time || incoming().usernameUpdatedAt == timestamp.date(2020, 1, 1))
+        && incoming().createdAt == request.time
+        && incoming().updatedAt == request.time
+        && getAfter(/databases/$(database)/documents/usernames/$(incoming().username)).data.uid == userId;
+      allow update: if isVerifiedUser()
+        && isValidId(userId)
+        && isOwner(userId)
+        && isValidUserAccount(incoming(), userId)
+        && incoming().uid == existing().uid
+        && incoming().email == existing().email
+        && incoming().createdAt == existing().createdAt
+        && incoming().updatedAt == request.time
+        && hasValidDisplayNameTransition()
+        && hasValidUsernameTransition(userId)
+        && incoming().diff(existing()).affectedKeys().hasOnly(['displayName', 'username', 'displayNameUpdatedAt', 'usernameUpdatedAt', 'photoUrl', 'totalXP', 'cefrLevel', 'masteredWords', 'learnedWords', 'purpleWords', 'legendaryWords', 'ascendantWords', 'completedChapters', 'ascendantChapters', 'currentChapter', 'totalSprints', 'dailyStreak', 'lastActiveDate', 'weeklyXP', 'weekKey', 'updatedAt']);
+      allow delete: if isVerifiedUser() && isValidId(userId) && isOwner(userId);
+
+      // Owner-only synced learning progress docs (Master Gate checks parent /users/{userId})
+      match /progress/{docId} {
+        allow get: if isValidId(userId)
+          && isValidId(docId)
+          && isOwner(userId)
+          && exists(/databases/$(database)/documents/users/$(userId));
+        allow list: if false;
+        allow create: if isVerifiedUser()
+          && isValidId(userId)
+          && isValidId(docId)
+          && isOwner(userId)
+          && incoming().updatedAt == request.time
+          && (
+            (docId == 'vocab' && isValidUserVocabProgress(incoming(), userId)) ||
+            (docId == 'chapters' && isValidUserChapterProgress(incoming(), userId)) ||
+            (docId == 'sprints' && isValidUserSprintHistory(incoming(), userId))
+          )
+          && exists(/databases/$(database)/documents/users/$(userId));
+        allow update: if isVerifiedUser()
+          && isValidId(userId)
+          && isValidId(docId)
+          && isOwner(userId)
+          && incoming().uid == existing().uid
+          && incoming().updatedAt == request.time
+          && (
+            (docId == 'vocab'
+              && isValidUserVocabProgress(incoming(), userId)
+              && incoming().diff(existing()).affectedKeys().hasOnly(['vocabXP', 'instantCount', 'wordStates', 'updatedAt'])) ||
+            (docId == 'chapters'
+              && isValidUserChapterProgress(incoming(), userId)
+              && incoming().diff(existing()).affectedKeys().hasOnly(['progress', 'updatedAt'])) ||
+            (docId == 'sprints'
+              && isValidUserSprintHistory(incoming(), userId)
+              && incoming().diff(existing()).affectedKeys().hasOnly(['sprintHistory', 'updatedAt']))
+          )
+          && exists(/databases/$(database)/documents/users/$(userId));
+        allow delete: if isVerifiedUser()
+          && isValidId(userId)
+          && isValidId(docId)
+          && isOwner(userId);
+      }
+
+      // Owner-only Friend List references (Master Gate checks parent /users/{userId})
+      match /friends/{friendId} {
+        allow get: if isValidId(userId)
+          && isValidId(friendId)
+          && isOwner(userId)
+          && exists(/databases/$(database)/documents/users/$(userId));
+        allow list: if isValidId(userId)
+          && isOwner(userId)
+          && resource.data.uid == request.auth.uid
+          && request.query.limit <= 200
+          && exists(/databases/$(database)/documents/users/$(userId));
+        allow create: if isVerifiedUser()
+          && isValidId(userId)
+          && isValidId(friendId)
+          && isOwner(userId)
+          && isValidFriendLink(incoming(), userId, friendId)
+          && incoming().addedAt == request.time
+          && exists(/databases/$(database)/documents/users/$(userId))
+          && exists(/databases/$(database)/documents/leaderboard/$(friendId));
+        allow update: if false;
+        allow delete: if isVerifiedUser()
+          && isValidId(userId)
+          && isValidId(friendId)
+          && isOwner(userId)
+          && exists(/databases/$(database)/documents/users/$(userId));
+      }
+    }
+
+    // Unique Username Reservations (Zero PII, lookup by exact handle only)
+    match /usernames/{username} {
+      allow get: if isSignedIn() && isValidUsername(username);
+      allow list: if false;
+      allow create: if isVerifiedUser()
+        && isValidUsername(username)
+        && isValidUsernameClaim(incoming())
+        && incoming().createdAt == request.time
+        && getAfter(/databases/$(database)/documents/users/$(request.auth.uid)).data.username == username
+        && getAfter(/databases/$(database)/documents/leaderboard/$(request.auth.uid)).data.username == username;
+      allow update: if false;
+      allow delete: if isVerifiedUser()
+        && isValidUsername(username)
+        && existing().uid == request.auth.uid;
+    }
+
+    // Public Leaderboard, Public Profiles & Live Presence (Zero PII)
+    match /leaderboard/{userId} {
+      allow get: if isSignedIn() && isValidId(userId);
+      allow list: if isSignedIn()
+        && resource.data.totalXP >= 0
+        && request.query.limit <= 50;
+      allow create: if isVerifiedUser()
+        && isValidId(userId)
+        && isOwner(userId)
+        && isValidLeaderboardEntry(incoming(), userId)
+        && (!('lastSeenAt' in incoming()) || incoming().lastSeenAt == request.time)
+        && incoming().createdAt == request.time
+        && incoming().updatedAt == request.time
+        && getAfter(/databases/$(database)/documents/usernames/$(incoming().username)).data.uid == userId;
+      allow update: if isVerifiedUser()
+        && isValidId(userId)
+        && isOwner(userId)
+        && isValidLeaderboardEntry(incoming(), userId)
+        && incoming().uid == existing().uid
+        && incoming().createdAt == existing().createdAt
+        && (!('lastSeenAt' in incoming()) || incoming().lastSeenAt == request.time || (('lastSeenAt' in existing()) && incoming().lastSeenAt == existing().lastSeenAt))
+        && incoming().updatedAt == request.time
+        && ((('username' in existing()) && incoming().username == existing().username) || getAfter(/databases/$(database)/documents/usernames/$(incoming().username)).data.uid == userId)
+        && incoming().diff(existing()).affectedKeys().hasOnly(['displayName', 'username', 'photoUrl', 'totalXP', 'cefrLevel', 'masteredWords', 'learnedWords', 'purpleWords', 'legendaryWords', 'ascendantWords', 'completedChapters', 'ascendantChapters', 'currentChapter', 'dailyStreak', 'lastActiveDate', 'weeklyXP', 'weekKey', 'isOnline', 'lastSeenAt', 'updatedAt']);
+      allow delete: if isVerifiedUser() && isValidId(userId) && isOwner(userId);
+    }
+  }
+}

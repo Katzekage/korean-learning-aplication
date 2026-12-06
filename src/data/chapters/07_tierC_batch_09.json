@@ -1,0 +1,717 @@
+{
+  "id": "ch102",
+  "chapter": 102,
+  "title": "Tier C Batch 9",
+  "tier": 4,
+  "word_count": 30,
+  "cards": [
+    {
+      "id": "w1446",
+      "korean": "외치다",
+      "english": "To shout, scream",
+      "pos": "동",
+      "rank": 1446,
+      "complexity": "C",
+      "hanja": [],
+      "breakdown": [
+        {
+          "chunk": "외치",
+          "type": "stem",
+          "meaning": "word stem",
+          "color": "emerald"
+        },
+        {
+          "chunk": "다",
+          "type": "verb_ending",
+          "meaning": "verb ending",
+          "color": "emerald"
+        }
+      ],
+      "example_sentence": "외치다입니다. (To shout, scream.)",
+      "cloze_prompt": "___ 입니다. (To shout, scream)",
+      "cloze_answer": "외치다"
+    },
+    {
+      "id": "w1450",
+      "korean": "평",
+      "english": "a Pyeong, a square area about 2 square meters",
+      "pos": "의",
+      "rank": 1450,
+      "complexity": "C",
+      "hanja": [
+        "坪"
+      ],
+      "breakdown": [
+        {
+          "chunk": "평",
+          "type": "word",
+          "meaning": "평",
+          "color": "text-gray-300"
+        }
+      ],
+      "example_sentence": "평입니다. (a Pyeong, a square area about 2 square meters.)",
+      "cloze_prompt": "___ 입니다. (a Pyeong, a square area about 2 square meters)",
+      "cloze_answer": "평"
+    },
+    {
+      "id": "w1451",
+      "korean": "권리",
+      "english": "A right or a claim to",
+      "pos": "명",
+      "rank": 1451,
+      "complexity": "C",
+      "hanja": [
+        "權",
+        "利"
+      ],
+      "breakdown": [
+        {
+          "chunk": "권리",
+          "type": "word",
+          "meaning": "권리",
+          "color": "text-gray-300"
+        }
+      ],
+      "example_sentence": "권리입니다. (A right or a claim to.)",
+      "cloze_prompt": "___ 입니다. (A right or a claim to)",
+      "cloze_answer": "권리"
+    },
+    {
+      "id": "w1457",
+      "korean": "자원",
+      "english": "Resources",
+      "pos": "명",
+      "rank": 1457,
+      "complexity": "C",
+      "hanja": [
+        "資",
+        "源"
+      ],
+      "breakdown": [
+        {
+          "chunk": "자원",
+          "type": "word",
+          "meaning": "자원",
+          "color": "text-gray-300"
+        }
+      ],
+      "example_sentence": "자원입니다. (Resources.)",
+      "cloze_prompt": "___ 입니다. (Resources)",
+      "cloze_answer": "자원"
+    },
+    {
+      "id": "w1459",
+      "korean": "넘기다",
+      "english": "Pass over, send across",
+      "pos": "동",
+      "rank": 1459,
+      "complexity": "C",
+      "hanja": [],
+      "breakdown": [
+        {
+          "chunk": "넘기",
+          "type": "stem",
+          "meaning": "word stem",
+          "color": "emerald"
+        },
+        {
+          "chunk": "다",
+          "type": "verb_ending",
+          "meaning": "verb ending",
+          "color": "emerald"
+        }
+      ],
+      "example_sentence": "넘기다입니다. (Pass over, send across.)",
+      "cloze_prompt": "___ 입니다. (Pass over, send across)",
+      "cloze_answer": "넘기다"
+    },
+    {
+      "id": "w1461",
+      "korean": "물체",
+      "english": "A material body",
+      "pos": "명",
+      "rank": 1461,
+      "complexity": "C",
+      "hanja": [
+        "物",
+        "體"
+      ],
+      "breakdown": [
+        {
+          "chunk": "물체",
+          "type": "word",
+          "meaning": "물체",
+          "color": "text-gray-300"
+        }
+      ],
+      "example_sentence": "물체입니다. (A material body.)",
+      "cloze_prompt": "___ 입니다. (A material body)",
+      "cloze_answer": "물체"
+    },
+    {
+      "id": "w1463",
+      "korean": "시위",
+      "english": "A demonstration",
+      "pos": "명",
+      "rank": 1463,
+      "complexity": "C",
+      "hanja": [
+        "示",
+        "威"
+      ],
+      "breakdown": [
+        {
+          "chunk": "시위",
+          "type": "word",
+          "meaning": "시위",
+          "color": "text-gray-300"
+        }
+      ],
+      "example_sentence": "시위입니다. (A demonstration.)",
+      "cloze_prompt": "___ 입니다. (A demonstration)",
+      "cloze_answer": "시위"
+    },
+    {
+      "id": "w1467",
+      "korean": "제외하다",
+      "english": "To exclude",
+      "pos": "동",
+      "rank": 1467,
+      "complexity": "C",
+      "hanja": [
+        "除",
+        "外"
+      ],
+      "breakdown": [
+        {
+          "chunk": "제외하",
+          "type": "stem",
+          "meaning": "word stem",
+          "color": "emerald"
+        },
+        {
+          "chunk": "다",
+          "type": "verb_ending",
+          "meaning": "verb ending",
+          "color": "emerald"
+        }
+      ],
+      "example_sentence": "제외하다입니다. (To exclude.)",
+      "cloze_prompt": "___ 입니다. (To exclude)",
+      "cloze_answer": "제외하다"
+    },
+    {
+      "id": "w1470",
+      "korean": "견해",
+      "english": "An opinion or view. Same as 의견",
+      "pos": "명",
+      "rank": 1470,
+      "complexity": "C",
+      "hanja": [
+        "見",
+        "解"
+      ],
+      "breakdown": [
+        {
+          "chunk": "견해",
+          "type": "word",
+          "meaning": "견해",
+          "color": "text-gray-300"
+        }
+      ],
+      "example_sentence": "견해입니다. (An opinion or view. Same as 의견.)",
+      "cloze_prompt": "___ 입니다. (An opinion or view. Same as 의견)",
+      "cloze_answer": "견해"
+    },
+    {
+      "id": "w1474",
+      "korean": "안정",
+      "english": "Stability",
+      "pos": "명",
+      "rank": 1474,
+      "complexity": "C",
+      "hanja": [
+        "安",
+        "定"
+      ],
+      "breakdown": [
+        {
+          "chunk": "안정",
+          "type": "word",
+          "meaning": "안정",
+          "color": "text-gray-300"
+        }
+      ],
+      "example_sentence": "안정입니다. (Stability.)",
+      "cloze_prompt": "___ 입니다. (Stability)",
+      "cloze_answer": "안정"
+    },
+    {
+      "id": "w1477",
+      "korean": "어쨌든",
+      "english": "In any case, anyhow",
+      "pos": "부",
+      "rank": 1477,
+      "complexity": "C",
+      "hanja": [],
+      "breakdown": [
+        {
+          "chunk": "어쨌든",
+          "type": "word",
+          "meaning": "어쨌든",
+          "color": "text-gray-300"
+        }
+      ],
+      "example_sentence": "어쨌든입니다. (In any case, anyhow.)",
+      "cloze_prompt": "___ 입니다. (In any case, anyhow)",
+      "cloze_answer": "어쨌든"
+    },
+    {
+      "id": "w1482",
+      "korean": "눈길",
+      "english": "Line of vision",
+      "pos": "명",
+      "rank": 1482,
+      "complexity": "C",
+      "hanja": [],
+      "breakdown": [
+        {
+          "chunk": "눈길",
+          "type": "word",
+          "meaning": "눈길",
+          "color": "text-gray-300"
+        }
+      ],
+      "example_sentence": "눈길입니다. (Line of vision.)",
+      "cloze_prompt": "___ 입니다. (Line of vision)",
+      "cloze_answer": "눈길"
+    },
+    {
+      "id": "w1489",
+      "korean": "주어지다",
+      "english": "To offer, proffer (conditions)",
+      "pos": "동",
+      "rank": 1489,
+      "complexity": "C",
+      "hanja": [],
+      "breakdown": [
+        {
+          "chunk": "주어지",
+          "type": "stem",
+          "meaning": "word stem",
+          "color": "emerald"
+        },
+        {
+          "chunk": "다",
+          "type": "verb_ending",
+          "meaning": "verb ending",
+          "color": "emerald"
+        }
+      ],
+      "example_sentence": "주어지다입니다. (To offer, proffer (conditions).)",
+      "cloze_prompt": "___ 입니다. (To offer, proffer (conditions))",
+      "cloze_answer": "주어지다"
+    },
+    {
+      "id": "w1492",
+      "korean": "널리",
+      "english": "Widely",
+      "pos": "부",
+      "rank": 1492,
+      "complexity": "C",
+      "hanja": [],
+      "breakdown": [
+        {
+          "chunk": "널리",
+          "type": "word",
+          "meaning": "널리",
+          "color": "text-gray-300"
+        }
+      ],
+      "example_sentence": "널리입니다. (Widely.)",
+      "cloze_prompt": "___ 입니다. (Widely)",
+      "cloze_answer": "널리"
+    },
+    {
+      "id": "w1499",
+      "korean": "소재",
+      "english": "material, subject matter",
+      "pos": "명",
+      "rank": 1499,
+      "complexity": "C",
+      "hanja": [
+        "素",
+        "材"
+      ],
+      "breakdown": [
+        {
+          "chunk": "소재",
+          "type": "word",
+          "meaning": "소재",
+          "color": "text-gray-300"
+        }
+      ],
+      "example_sentence": "소재입니다. (material, subject matter.)",
+      "cloze_prompt": "___ 입니다. (material, subject matter)",
+      "cloze_answer": "소재"
+    },
+    {
+      "id": "w1500",
+      "korean": "전망",
+      "english": "A view, prospect",
+      "pos": "명",
+      "rank": 1500,
+      "complexity": "C",
+      "hanja": [
+        "展",
+        "望"
+      ],
+      "breakdown": [
+        {
+          "chunk": "전망",
+          "type": "word",
+          "meaning": "전망",
+          "color": "text-gray-300"
+        }
+      ],
+      "example_sentence": "전망입니다. (A view, prospect.)",
+      "cloze_prompt": "___ 입니다. (A view, prospect)",
+      "cloze_answer": "전망"
+    },
+    {
+      "id": "w1502",
+      "korean": "형성되다",
+      "english": "To be formed, made up",
+      "pos": "동",
+      "rank": 1502,
+      "complexity": "C",
+      "hanja": [
+        "形",
+        "成"
+      ],
+      "breakdown": [
+        {
+          "chunk": "형성되",
+          "type": "stem",
+          "meaning": "word stem",
+          "color": "emerald"
+        },
+        {
+          "chunk": "다",
+          "type": "verb_ending",
+          "meaning": "verb ending",
+          "color": "emerald"
+        }
+      ],
+      "example_sentence": "형성되다입니다. (To be formed, made up.)",
+      "cloze_prompt": "___ 입니다. (To be formed, made up)",
+      "cloze_answer": "형성되다"
+    },
+    {
+      "id": "w1513",
+      "korean": "결론",
+      "english": "A conclusion",
+      "pos": "명",
+      "rank": 1513,
+      "complexity": "C",
+      "hanja": [
+        "結",
+        "論"
+      ],
+      "breakdown": [
+        {
+          "chunk": "결론",
+          "type": "word",
+          "meaning": "결론",
+          "color": "text-gray-300"
+        }
+      ],
+      "example_sentence": "결론입니다. (A conclusion.)",
+      "cloze_prompt": "___ 입니다. (A conclusion)",
+      "cloze_answer": "결론"
+    },
+    {
+      "id": "w1515",
+      "korean": "들이다",
+      "english": "1. To let in someone or something.",
+      "pos": "동",
+      "rank": 1515,
+      "complexity": "C",
+      "hanja": [],
+      "breakdown": [
+        {
+          "chunk": "들이",
+          "type": "stem",
+          "meaning": "word stem",
+          "color": "emerald"
+        },
+        {
+          "chunk": "다",
+          "type": "verb_ending",
+          "meaning": "verb ending",
+          "color": "emerald"
+        }
+      ],
+      "example_sentence": "들이다입니다. (1. To let in someone or something..)",
+      "cloze_prompt": "___ 입니다. (1. To let in someone or something.)",
+      "cloze_answer": "들이다"
+    },
+    {
+      "id": "w1523",
+      "korean": "자녀",
+      "english": "one’s children",
+      "pos": "명",
+      "rank": 1523,
+      "complexity": "C",
+      "hanja": [
+        "子",
+        "女"
+      ],
+      "breakdown": [
+        {
+          "chunk": "자녀",
+          "type": "word",
+          "meaning": "자녀",
+          "color": "text-gray-300"
+        }
+      ],
+      "example_sentence": "자녀입니다. (one’s children.)",
+      "cloze_prompt": "___ 입니다. (one’s children)",
+      "cloze_answer": "자녀"
+    },
+    {
+      "id": "w1526",
+      "korean": "판결",
+      "english": "A judgment (from a judge)",
+      "pos": "명",
+      "rank": 1526,
+      "complexity": "C",
+      "hanja": [
+        "判",
+        "決"
+      ],
+      "breakdown": [
+        {
+          "chunk": "판결",
+          "type": "word",
+          "meaning": "판결",
+          "color": "text-gray-300"
+        }
+      ],
+      "example_sentence": "판결입니다. (A judgment (from a judge).)",
+      "cloze_prompt": "___ 입니다. (A judgment (from a judge))",
+      "cloze_answer": "판결"
+    },
+    {
+      "id": "w1534",
+      "korean": "비로소",
+      "english": "For the first time",
+      "pos": "부",
+      "rank": 1534,
+      "complexity": "C",
+      "hanja": [],
+      "breakdown": [
+        {
+          "chunk": "비로소",
+          "type": "word",
+          "meaning": "비로소",
+          "color": "text-gray-300"
+        }
+      ],
+      "example_sentence": "비로소입니다. (For the first time.)",
+      "cloze_prompt": "___ 입니다. (For the first time)",
+      "cloze_answer": "비로소"
+    },
+    {
+      "id": "w1537",
+      "korean": "서구",
+      "english": "Western Europe",
+      "pos": "명",
+      "rank": 1537,
+      "complexity": "C",
+      "hanja": [
+        "西",
+        "歐"
+      ],
+      "breakdown": [
+        {
+          "chunk": "서구",
+          "type": "word",
+          "meaning": "서구",
+          "color": "text-gray-300"
+        }
+      ],
+      "example_sentence": "서구입니다. (Western Europe.)",
+      "cloze_prompt": "___ 입니다. (Western Europe)",
+      "cloze_answer": "서구"
+    },
+    {
+      "id": "w1538",
+      "korean": "소유",
+      "english": "Possession",
+      "pos": "명",
+      "rank": 1538,
+      "complexity": "C",
+      "hanja": [
+        "所",
+        "有"
+      ],
+      "breakdown": [
+        {
+          "chunk": "소유",
+          "type": "word",
+          "meaning": "소유",
+          "color": "text-gray-300"
+        }
+      ],
+      "example_sentence": "소유입니다. (Possession.)",
+      "cloze_prompt": "___ 입니다. (Possession)",
+      "cloze_answer": "소유"
+    },
+    {
+      "id": "w1547",
+      "korean": "부문",
+      "english": "A section, department",
+      "pos": "명",
+      "rank": 1547,
+      "complexity": "C",
+      "hanja": [
+        "部",
+        "門"
+      ],
+      "breakdown": [
+        {
+          "chunk": "부문",
+          "type": "word",
+          "meaning": "부문",
+          "color": "text-gray-300"
+        }
+      ],
+      "example_sentence": "부문입니다. (A section, department.)",
+      "cloze_prompt": "___ 입니다. (A section, department)",
+      "cloze_answer": "부문"
+    },
+    {
+      "id": "w1552",
+      "korean": "규정",
+      "english": "Provision or stipulation",
+      "pos": "명",
+      "rank": 1552,
+      "complexity": "C",
+      "hanja": [
+        "規",
+        "定"
+      ],
+      "breakdown": [
+        {
+          "chunk": "규정",
+          "type": "word",
+          "meaning": "규정",
+          "color": "text-gray-300"
+        }
+      ],
+      "example_sentence": "규정입니다. (Provision or stipulation.)",
+      "cloze_prompt": "___ 입니다. (Provision or stipulation)",
+      "cloze_answer": "규정"
+    },
+    {
+      "id": "w1557",
+      "korean": "아예",
+      "english": "From the very first, from the very beginning",
+      "pos": "부",
+      "rank": 1557,
+      "complexity": "C",
+      "hanja": [],
+      "breakdown": [
+        {
+          "chunk": "아예",
+          "type": "word",
+          "meaning": "아예",
+          "color": "text-gray-300"
+        }
+      ],
+      "example_sentence": "아예입니다. (From the very first, from the very beginning.)",
+      "cloze_prompt": "___ 입니다. (From the very first, from the very beginning)",
+      "cloze_answer": "아예"
+    },
+    {
+      "id": "w1558",
+      "korean": "어찌",
+      "english": "How, in what way, by what means",
+      "pos": "부",
+      "rank": 1558,
+      "complexity": "C",
+      "hanja": [],
+      "breakdown": [
+        {
+          "chunk": "어찌",
+          "type": "word",
+          "meaning": "어찌",
+          "color": "text-gray-300"
+        }
+      ],
+      "example_sentence": "어찌입니다. (How, in what way, by what means.)",
+      "cloze_prompt": "___ 입니다. (How, in what way, by what means)",
+      "cloze_answer": "어찌"
+    },
+    {
+      "id": "w1560",
+      "korean": "작용하다",
+      "english": "To apply , use",
+      "pos": "동",
+      "rank": 1560,
+      "complexity": "C",
+      "hanja": [
+        "作",
+        "用"
+      ],
+      "breakdown": [
+        {
+          "chunk": "작용하",
+          "type": "stem",
+          "meaning": "word stem",
+          "color": "emerald"
+        },
+        {
+          "chunk": "다",
+          "type": "verb_ending",
+          "meaning": "verb ending",
+          "color": "emerald"
+        }
+      ],
+      "example_sentence": "작용하다입니다. (To apply , use.)",
+      "cloze_prompt": "___ 입니다. (To apply , use)",
+      "cloze_answer": "작용하다"
+    },
+    {
+      "id": "w1562",
+      "korean": "개선",
+      "english": "Renovation or improvement or betterment",
+      "pos": "명",
+      "rank": 1562,
+      "complexity": "C",
+      "hanja": [
+        "改",
+        "善"
+      ],
+      "breakdown": [
+        {
+          "chunk": "개선",
+          "type": "word",
+          "meaning": "개선",
+          "color": "text-gray-300"
+        }
+      ],
+      "example_sentence": "개선입니다. (Renovation or improvement or betterment.)",
+      "cloze_prompt": "___ 입니다. (Renovation or improvement or betterment)",
+      "cloze_answer": "개선"
+    }
+  ],
+  "blueprint": [
+    "Tier 4 vocabulary (Complexity C)",
+    "Advanced and specialized vocabulary",
+    "Build comprehensive lexical coverage",
+    "Use for context-rich reading practice"
+  ],
+  "mode": "pattern_recognition"
+}

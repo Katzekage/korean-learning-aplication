@@ -1,0 +1,155 @@
+{
+  "id": "ch93",
+  "chapter": 93,
+  "title": "Tier B Batch 69",
+  "tier": 3,
+  "word_count": 6,
+  "cards": [
+    {
+      "id": "w27910",
+      "korean": "시아버지",
+      "english": "one’s husband’s father",
+      "pos": "명",
+      "rank": 27910,
+      "complexity": "B",
+      "hanja": [
+        "媤"
+      ],
+      "breakdown": [
+        {
+          "chunk": "시아버지",
+          "type": "word",
+          "meaning": "시아버지",
+          "color": "text-gray-300"
+        }
+      ],
+      "example_sentence": "시아버지입니다. (one’s husband’s father.)",
+      "cloze_prompt": "___ 입니다. (one’s husband’s father)",
+      "cloze_answer": "시아버지"
+    },
+    {
+      "id": "w28328",
+      "korean": "예매하다",
+      "english": "Advance purchase",
+      "pos": "동",
+      "rank": 28328,
+      "complexity": "B",
+      "hanja": [
+        "豫",
+        "買"
+      ],
+      "breakdown": [
+        {
+          "chunk": "예매하",
+          "type": "stem",
+          "meaning": "word stem",
+          "color": "emerald"
+        },
+        {
+          "chunk": "다",
+          "type": "verb_ending",
+          "meaning": "verb ending",
+          "color": "emerald"
+        }
+      ],
+      "example_sentence": "예매하다입니다. (Advance purchase.)",
+      "cloze_prompt": "___ 입니다. (Advance purchase)",
+      "cloze_answer": "예매하다"
+    },
+    {
+      "id": "w34770",
+      "korean": "억",
+      "english": "One hundred million",
+      "pos": "수",
+      "rank": 34770,
+      "complexity": "B",
+      "hanja": [
+        "億"
+      ],
+      "breakdown": [
+        {
+          "chunk": "억",
+          "type": "word",
+          "meaning": "억",
+          "color": "text-gray-300"
+        }
+      ],
+      "example_sentence": "억입니다. (One hundred million.)",
+      "cloze_prompt": "___ 입니다. (One hundred million)",
+      "cloze_answer": "억"
+    },
+    {
+      "id": "w38470",
+      "korean": "갈비탕",
+      "english": "Beef-rib soup",
+      "pos": "명",
+      "rank": 38470,
+      "complexity": "B",
+      "hanja": [
+        "湯"
+      ],
+      "breakdown": [
+        {
+          "chunk": "갈비탕",
+          "type": "word",
+          "meaning": "갈비탕",
+          "color": "text-gray-300"
+        }
+      ],
+      "example_sentence": "갈비탕입니다. (Beef-rib soup.)",
+      "cloze_prompt": "___ 입니다. (Beef-rib soup)",
+      "cloze_answer": "갈비탕"
+    },
+    {
+      "id": "w38923",
+      "korean": "검정색",
+      "english": "A large sum of money",
+      "pos": "명",
+      "rank": 38923,
+      "complexity": "B",
+      "hanja": [
+        "色"
+      ],
+      "breakdown": [
+        {
+          "chunk": "검정색",
+          "type": "word",
+          "meaning": "검정색",
+          "color": "text-gray-300"
+        }
+      ],
+      "example_sentence": "검정색입니다. (A large sum of money.)",
+      "cloze_prompt": "___ 입니다. (A large sum of money)",
+      "cloze_answer": "검정색"
+    },
+    {
+      "id": "w57151",
+      "korean": "하얀색",
+      "english": "White",
+      "pos": "명",
+      "rank": 57151,
+      "complexity": "B",
+      "hanja": [
+        "色"
+      ],
+      "breakdown": [
+        {
+          "chunk": "하얀색",
+          "type": "word",
+          "meaning": "하얀색",
+          "color": "text-gray-300"
+        }
+      ],
+      "example_sentence": "하얀색입니다. (White.)",
+      "cloze_prompt": "___ 입니다. (White)",
+      "cloze_answer": "하얀색"
+    }
+  ],
+  "blueprint": [
+    "Tier 3 vocabulary (Complexity B)",
+    "Intermediate patterns and less frequent words",
+    "Review frequently to maintain retention",
+    "Combine with Tiers 1-2 for comprehensive drills"
+  ],
+  "mode": "pattern_recognition"
+}

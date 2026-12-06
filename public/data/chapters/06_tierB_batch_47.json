@@ -1,0 +1,685 @@
+{
+  "id": "ch71",
+  "chapter": 71,
+  "title": "Tier B Batch 47",
+  "tier": 3,
+  "word_count": 30,
+  "cards": [
+    {
+      "id": "w3526",
+      "korean": "메시지",
+      "english": "Message",
+      "pos": "명",
+      "rank": 3526,
+      "complexity": "B",
+      "hanja": [],
+      "breakdown": [
+        {
+          "chunk": "메시지",
+          "type": "word",
+          "meaning": "메시지",
+          "color": "text-gray-300"
+        }
+      ],
+      "example_sentence": "메시지입니다. (Message.)",
+      "cloze_prompt": "___ 입니다. (Message)",
+      "cloze_answer": "메시지"
+    },
+    {
+      "id": "w3532",
+      "korean": "뺨",
+      "english": "Cheek",
+      "pos": "명",
+      "rank": 3532,
+      "complexity": "B",
+      "hanja": [],
+      "breakdown": [
+        {
+          "chunk": "뺨",
+          "type": "word",
+          "meaning": "뺨",
+          "color": "text-gray-300"
+        }
+      ],
+      "example_sentence": "뺨입니다. (Cheek.)",
+      "cloze_prompt": "___ 입니다. (Cheek)",
+      "cloze_answer": "뺨"
+    },
+    {
+      "id": "w3540",
+      "korean": "영원히",
+      "english": "Forever",
+      "pos": "부",
+      "rank": 3540,
+      "complexity": "B",
+      "hanja": [
+        "永",
+        "遠"
+      ],
+      "breakdown": [
+        {
+          "chunk": "영원히",
+          "type": "word",
+          "meaning": "영원히",
+          "color": "text-gray-300"
+        }
+      ],
+      "example_sentence": "영원히입니다. (Forever.)",
+      "cloze_prompt": "___ 입니다. (Forever)",
+      "cloze_answer": "영원히"
+    },
+    {
+      "id": "w3541",
+      "korean": "월급",
+      "english": "Monthly salary",
+      "pos": "명",
+      "rank": 3541,
+      "complexity": "B",
+      "hanja": [
+        "月",
+        "給"
+      ],
+      "breakdown": [
+        {
+          "chunk": "월급",
+          "type": "word",
+          "meaning": "월급",
+          "color": "text-gray-300"
+        }
+      ],
+      "example_sentence": "월급입니다. (Monthly salary.)",
+      "cloze_prompt": "___ 입니다. (Monthly salary)",
+      "cloze_answer": "월급"
+    },
+    {
+      "id": "w3542",
+      "korean": "유행",
+      "english": "Fashion, vogue",
+      "pos": "명",
+      "rank": 3542,
+      "complexity": "B",
+      "hanja": [
+        "行"
+      ],
+      "breakdown": [
+        {
+          "chunk": "유행",
+          "type": "word",
+          "meaning": "유행",
+          "color": "text-gray-300"
+        }
+      ],
+      "example_sentence": "유행입니다. (Fashion, vogue.)",
+      "cloze_prompt": "___ 입니다. (Fashion, vogue)",
+      "cloze_answer": "유행"
+    },
+    {
+      "id": "w3545",
+      "korean": "이리",
+      "english": "This way, this direction",
+      "pos": "부",
+      "rank": 3545,
+      "complexity": "B",
+      "hanja": [],
+      "breakdown": [
+        {
+          "chunk": "이리",
+          "type": "word",
+          "meaning": "이리",
+          "color": "text-gray-300"
+        }
+      ],
+      "example_sentence": "이리입니다. (This way, this direction.)",
+      "cloze_prompt": "___ 입니다. (This way, this direction)",
+      "cloze_answer": "이리"
+    },
+    {
+      "id": "w3547",
+      "korean": "제발",
+      "english": "kindly,please",
+      "pos": "부",
+      "rank": 3547,
+      "complexity": "B",
+      "hanja": [],
+      "breakdown": [
+        {
+          "chunk": "제발",
+          "type": "word",
+          "meaning": "제발",
+          "color": "text-gray-300"
+        }
+      ],
+      "example_sentence": "제발입니다. (kindly,please.)",
+      "cloze_prompt": "___ 입니다. (kindly,please)",
+      "cloze_answer": "제발"
+    },
+    {
+      "id": "w3560",
+      "korean": "가까이",
+      "english": "Close",
+      "pos": "명",
+      "rank": 3560,
+      "complexity": "B",
+      "hanja": [],
+      "breakdown": [
+        {
+          "chunk": "가까",
+          "type": "stem",
+          "meaning": "word stem",
+          "color": "text-gray-300"
+        },
+        {
+          "chunk": "이",
+          "type": "subject_particle",
+          "meaning": "subject particle",
+          "color": "cyan"
+        }
+      ],
+      "example_sentence": "가까이입니다. (Close.)",
+      "cloze_prompt": "___ 입니다. (Close)",
+      "cloze_answer": "가까이"
+    },
+    {
+      "id": "w3561",
+      "korean": "가득하다",
+      "english": "To fill",
+      "pos": "형",
+      "rank": 3561,
+      "complexity": "B",
+      "hanja": [],
+      "breakdown": [
+        {
+          "chunk": "가득하",
+          "type": "stem",
+          "meaning": "word stem",
+          "color": "emerald"
+        },
+        {
+          "chunk": "다",
+          "type": "verb_ending",
+          "meaning": "verb ending",
+          "color": "emerald"
+        }
+      ],
+      "example_sentence": "가득하다입니다. (To fill.)",
+      "cloze_prompt": "___ 입니다. (To fill)",
+      "cloze_answer": "가득하다"
+    },
+    {
+      "id": "w3562",
+      "korean": "각자",
+      "english": "Each one or every one",
+      "pos": "부",
+      "rank": 3562,
+      "complexity": "B",
+      "hanja": [
+        "各",
+        "自"
+      ],
+      "breakdown": [
+        {
+          "chunk": "각자",
+          "type": "word",
+          "meaning": "각자",
+          "color": "text-gray-300"
+        }
+      ],
+      "example_sentence": "각자입니다. (Each one or every one.)",
+      "cloze_prompt": "___ 입니다. (Each one or every one)",
+      "cloze_answer": "각자"
+    },
+    {
+      "id": "w3579",
+      "korean": "물고기",
+      "english": "Fish",
+      "pos": "명",
+      "rank": 3579,
+      "complexity": "B",
+      "hanja": [],
+      "breakdown": [
+        {
+          "chunk": "물고기",
+          "type": "word",
+          "meaning": "물고기",
+          "color": "text-gray-300"
+        }
+      ],
+      "example_sentence": "물고기입니다. (Fish.)",
+      "cloze_prompt": "___ 입니다. (Fish)",
+      "cloze_answer": "물고기"
+    },
+    {
+      "id": "w3582",
+      "korean": "부탁",
+      "english": "request,favor",
+      "pos": "명",
+      "rank": 3582,
+      "complexity": "B",
+      "hanja": [
+        "付",
+        "託"
+      ],
+      "breakdown": [
+        {
+          "chunk": "부탁",
+          "type": "word",
+          "meaning": "부탁",
+          "color": "text-gray-300"
+        }
+      ],
+      "example_sentence": "부탁입니다. (request,favor.)",
+      "cloze_prompt": "___ 입니다. (request,favor)",
+      "cloze_answer": "부탁"
+    },
+    {
+      "id": "w3587",
+      "korean": "상자",
+      "english": "A box,case",
+      "pos": "명",
+      "rank": 3587,
+      "complexity": "B",
+      "hanja": [
+        "箱",
+        "子"
+      ],
+      "breakdown": [
+        {
+          "chunk": "상자",
+          "type": "word",
+          "meaning": "상자",
+          "color": "text-gray-300"
+        }
+      ],
+      "example_sentence": "상자입니다. (A box,case.)",
+      "cloze_prompt": "___ 입니다. (A box,case)",
+      "cloze_answer": "상자"
+    },
+    {
+      "id": "w3588",
+      "korean": "새해",
+      "english": "A new year",
+      "pos": "명",
+      "rank": 3588,
+      "complexity": "B",
+      "hanja": [],
+      "breakdown": [
+        {
+          "chunk": "새해",
+          "type": "word",
+          "meaning": "새해",
+          "color": "text-gray-300"
+        }
+      ],
+      "example_sentence": "새해입니다. (A new year.)",
+      "cloze_prompt": "___ 입니다. (A new year)",
+      "cloze_answer": "새해"
+    },
+    {
+      "id": "w3593",
+      "korean": "얼음",
+      "english": "Ice",
+      "pos": "명",
+      "rank": 3593,
+      "complexity": "B",
+      "hanja": [],
+      "breakdown": [
+        {
+          "chunk": "얼음",
+          "type": "word",
+          "meaning": "얼음",
+          "color": "text-gray-300"
+        }
+      ],
+      "example_sentence": "얼음입니다. (Ice.)",
+      "cloze_prompt": "___ 입니다. (Ice)",
+      "cloze_answer": "얼음"
+    },
+    {
+      "id": "w3602",
+      "korean": "점수",
+      "english": "marks,the number of marks",
+      "pos": "명",
+      "rank": 3602,
+      "complexity": "B",
+      "hanja": [
+        "點",
+        "數"
+      ],
+      "breakdown": [
+        {
+          "chunk": "점수",
+          "type": "word",
+          "meaning": "점수",
+          "color": "text-gray-300"
+        }
+      ],
+      "example_sentence": "점수입니다. (marks,the number of marks.)",
+      "cloze_prompt": "___ 입니다. (marks,the number of marks)",
+      "cloze_answer": "점수"
+    },
+    {
+      "id": "w3611",
+      "korean": "통장",
+      "english": "A bankbook (check register)",
+      "pos": "명",
+      "rank": 3611,
+      "complexity": "B",
+      "hanja": [
+        "通",
+        "帳"
+      ],
+      "breakdown": [
+        {
+          "chunk": "통장",
+          "type": "word",
+          "meaning": "통장",
+          "color": "text-gray-300"
+        }
+      ],
+      "example_sentence": "통장입니다. (A bankbook (check register).)",
+      "cloze_prompt": "___ 입니다. (A bankbook (check register))",
+      "cloze_answer": "통장"
+    },
+    {
+      "id": "w3623",
+      "korean": "결심하다",
+      "english": "To resolve or be determined",
+      "pos": "동",
+      "rank": 3623,
+      "complexity": "B",
+      "hanja": [
+        "決",
+        "心"
+      ],
+      "breakdown": [
+        {
+          "chunk": "결심하",
+          "type": "stem",
+          "meaning": "word stem",
+          "color": "emerald"
+        },
+        {
+          "chunk": "다",
+          "type": "verb_ending",
+          "meaning": "verb ending",
+          "color": "emerald"
+        }
+      ],
+      "example_sentence": "결심하다입니다. (To resolve or be determined.)",
+      "cloze_prompt": "___ 입니다. (To resolve or be determined)",
+      "cloze_answer": "결심하다"
+    },
+    {
+      "id": "w3624",
+      "korean": "경기장",
+      "english": "Sports stadium or a sports field",
+      "pos": "명",
+      "rank": 3624,
+      "complexity": "B",
+      "hanja": [
+        "競",
+        "技",
+        "場"
+      ],
+      "breakdown": [
+        {
+          "chunk": "경기장",
+          "type": "word",
+          "meaning": "경기장",
+          "color": "text-gray-300"
+        }
+      ],
+      "example_sentence": "경기장입니다. (Sports stadium or a sports field.)",
+      "cloze_prompt": "___ 입니다. (Sports stadium or a sports field)",
+      "cloze_answer": "경기장"
+    },
+    {
+      "id": "w3633",
+      "korean": "도시락",
+      "english": "Lunchbox lunch",
+      "pos": "명",
+      "rank": 3633,
+      "complexity": "B",
+      "hanja": [],
+      "breakdown": [
+        {
+          "chunk": "도시락",
+          "type": "word",
+          "meaning": "도시락",
+          "color": "text-gray-300"
+        }
+      ],
+      "example_sentence": "도시락입니다. (Lunchbox lunch.)",
+      "cloze_prompt": "___ 입니다. (Lunchbox lunch)",
+      "cloze_answer": "도시락"
+    },
+    {
+      "id": "w3649",
+      "korean": "요새",
+      "english": "recently,lately",
+      "pos": "명",
+      "rank": 3649,
+      "complexity": "B",
+      "hanja": [],
+      "breakdown": [
+        {
+          "chunk": "요새",
+          "type": "word",
+          "meaning": "요새",
+          "color": "text-gray-300"
+        }
+      ],
+      "example_sentence": "요새입니다. (recently,lately.)",
+      "cloze_prompt": "___ 입니다. (recently,lately)",
+      "cloze_answer": "요새"
+    },
+    {
+      "id": "w3654",
+      "korean": "자꾸만",
+      "english": "Repeatedly (emphasized)",
+      "pos": "부",
+      "rank": 3654,
+      "complexity": "B",
+      "hanja": [],
+      "breakdown": [
+        {
+          "chunk": "자꾸만",
+          "type": "word",
+          "meaning": "자꾸만",
+          "color": "text-gray-300"
+        }
+      ],
+      "example_sentence": "자꾸만입니다. (Repeatedly (emphasized).)",
+      "cloze_prompt": "___ 입니다. (Repeatedly (emphasized))",
+      "cloze_answer": "자꾸만"
+    },
+    {
+      "id": "w3663",
+      "korean": "짜증",
+      "english": "Annoyance",
+      "pos": "명",
+      "rank": 3663,
+      "complexity": "B",
+      "hanja": [],
+      "breakdown": [
+        {
+          "chunk": "짜증",
+          "type": "word",
+          "meaning": "짜증",
+          "color": "text-gray-300"
+        }
+      ],
+      "example_sentence": "짜증입니다. (Annoyance.)",
+      "cloze_prompt": "___ 입니다. (Annoyance)",
+      "cloze_answer": "짜증"
+    },
+    {
+      "id": "w3664",
+      "korean": "첫날",
+      "english": "The first day",
+      "pos": "명",
+      "rank": 3664,
+      "complexity": "B",
+      "hanja": [],
+      "breakdown": [
+        {
+          "chunk": "첫날",
+          "type": "word",
+          "meaning": "첫날",
+          "color": "text-gray-300"
+        }
+      ],
+      "example_sentence": "첫날입니다. (The first day.)",
+      "cloze_prompt": "___ 입니다. (The first day)",
+      "cloze_answer": "첫날"
+    },
+    {
+      "id": "w3687",
+      "korean": "무",
+      "english": "Radish, daikon",
+      "pos": "명",
+      "rank": 3687,
+      "complexity": "B",
+      "hanja": [],
+      "breakdown": [
+        {
+          "chunk": "무",
+          "type": "word",
+          "meaning": "무",
+          "color": "text-gray-300"
+        }
+      ],
+      "example_sentence": "무입니다. (Radish, daikon.)",
+      "cloze_prompt": "___ 입니다. (Radish, daikon)",
+      "cloze_answer": "무"
+    },
+    {
+      "id": "w3689",
+      "korean": "밉다",
+      "english": "Be detestable",
+      "pos": "형",
+      "rank": 3689,
+      "complexity": "B",
+      "hanja": [],
+      "breakdown": [
+        {
+          "chunk": "밉",
+          "type": "stem",
+          "meaning": "word stem",
+          "color": "emerald"
+        },
+        {
+          "chunk": "다",
+          "type": "verb_ending",
+          "meaning": "verb ending",
+          "color": "emerald"
+        }
+      ],
+      "example_sentence": "밉다입니다. (Be detestable.)",
+      "cloze_prompt": "___ 입니다. (Be detestable)",
+      "cloze_answer": "밉다"
+    },
+    {
+      "id": "w3708",
+      "korean": "익숙하다",
+      "english": "To become accustomed to",
+      "pos": "형",
+      "rank": 3708,
+      "complexity": "B",
+      "hanja": [],
+      "breakdown": [
+        {
+          "chunk": "익숙하",
+          "type": "stem",
+          "meaning": "word stem",
+          "color": "emerald"
+        },
+        {
+          "chunk": "다",
+          "type": "verb_ending",
+          "meaning": "verb ending",
+          "color": "emerald"
+        }
+      ],
+      "example_sentence": "익숙하다입니다. (To become accustomed to.)",
+      "cloze_prompt": "___ 입니다. (To become accustomed to)",
+      "cloze_answer": "익숙하다"
+    },
+    {
+      "id": "w3710",
+      "korean": "잔치",
+      "english": "banquet,feast",
+      "pos": "명",
+      "rank": 3710,
+      "complexity": "B",
+      "hanja": [],
+      "breakdown": [
+        {
+          "chunk": "잔치",
+          "type": "word",
+          "meaning": "잔치",
+          "color": "text-gray-300"
+        }
+      ],
+      "example_sentence": "잔치입니다. (banquet,feast.)",
+      "cloze_prompt": "___ 입니다. (banquet,feast)",
+      "cloze_answer": "잔치"
+    },
+    {
+      "id": "w3713",
+      "korean": "전부",
+      "english": "All, everything",
+      "pos": "부",
+      "rank": 3713,
+      "complexity": "B",
+      "hanja": [
+        "全",
+        "部"
+      ],
+      "breakdown": [
+        {
+          "chunk": "전부",
+          "type": "word",
+          "meaning": "전부",
+          "color": "text-gray-300"
+        }
+      ],
+      "example_sentence": "전부입니다. (All, everything.)",
+      "cloze_prompt": "___ 입니다. (All, everything)",
+      "cloze_answer": "전부"
+    },
+    {
+      "id": "w3716",
+      "korean": "차다",
+      "english": "to be cold to the touch",
+      "pos": "형",
+      "rank": 3716,
+      "complexity": "B",
+      "hanja": [],
+      "breakdown": [
+        {
+          "chunk": "차",
+          "type": "stem",
+          "meaning": "word stem",
+          "color": "emerald"
+        },
+        {
+          "chunk": "다",
+          "type": "verb_ending",
+          "meaning": "verb ending",
+          "color": "emerald"
+        }
+      ],
+      "example_sentence": "차다입니다. (to be cold to the touch.)",
+      "cloze_prompt": "___ 입니다. (to be cold to the touch)",
+      "cloze_answer": "차다"
+    }
+  ],
+  "blueprint": [
+    "Tier 3 vocabulary (Complexity B)",
+    "Intermediate patterns and less frequent words",
+    "Review frequently to maintain retention",
+    "Combine with Tiers 1-2 for comprehensive drills"
+  ],
+  "mode": "pattern_recognition"
+}

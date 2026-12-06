@@ -1,0 +1,712 @@
+{
+  "id": "ch182",
+  "chapter": 182,
+  "title": "Tier C Batch 89",
+  "tier": 4,
+  "word_count": 30,
+  "cards": [
+    {
+      "id": "w10549",
+      "korean": "볶음",
+      "english": "Roasted sth",
+      "pos": "명",
+      "rank": 10549,
+      "complexity": "C",
+      "hanja": [],
+      "breakdown": [
+        {
+          "chunk": "볶음",
+          "type": "word",
+          "meaning": "볶음",
+          "color": "text-gray-300"
+        }
+      ],
+      "example_sentence": "볶음입니다. (Roasted sth.)",
+      "cloze_prompt": "___ 입니다. (Roasted sth)",
+      "cloze_answer": "볶음"
+    },
+    {
+      "id": "w10551",
+      "korean": "볼링",
+      "english": "Bowling",
+      "pos": "명",
+      "rank": 10551,
+      "complexity": "C",
+      "hanja": [],
+      "breakdown": [
+        {
+          "chunk": "볼링",
+          "type": "word",
+          "meaning": "볼링",
+          "color": "text-gray-300"
+        }
+      ],
+      "example_sentence": "볼링입니다. (Bowling.)",
+      "cloze_prompt": "___ 입니다. (Bowling)",
+      "cloze_answer": "볼링"
+    },
+    {
+      "id": "w10565",
+      "korean": "비둘기",
+      "english": "Pigeon",
+      "pos": "명",
+      "rank": 10565,
+      "complexity": "C",
+      "hanja": [],
+      "breakdown": [
+        {
+          "chunk": "비둘기",
+          "type": "word",
+          "meaning": "비둘기",
+          "color": "text-gray-300"
+        }
+      ],
+      "example_sentence": "비둘기입니다. (Pigeon.)",
+      "cloze_prompt": "___ 입니다. (Pigeon)",
+      "cloze_answer": "비둘기"
+    },
+    {
+      "id": "w10592",
+      "korean": "생활비",
+      "english": "Cost of living",
+      "pos": "명",
+      "rank": 10592,
+      "complexity": "C",
+      "hanja": [
+        "生",
+        "活",
+        "費"
+      ],
+      "breakdown": [
+        {
+          "chunk": "생활비",
+          "type": "word",
+          "meaning": "생활비",
+          "color": "text-gray-300"
+        }
+      ],
+      "example_sentence": "생활비입니다. (Cost of living.)",
+      "cloze_prompt": "___ 입니다. (Cost of living)",
+      "cloze_answer": "생활비"
+    },
+    {
+      "id": "w10637",
+      "korean": "시대적",
+      "english": "Of the times",
+      "pos": "명",
+      "rank": 10637,
+      "complexity": "C",
+      "hanja": [
+        "時",
+        "代",
+        "的"
+      ],
+      "breakdown": [
+        {
+          "chunk": "시대적",
+          "type": "word",
+          "meaning": "시대적",
+          "color": "text-gray-300"
+        }
+      ],
+      "example_sentence": "시대적입니다. (Of the times.)",
+      "cloze_prompt": "___ 입니다. (Of the times)",
+      "cloze_answer": "시대적"
+    },
+    {
+      "id": "w10669",
+      "korean": "앞문",
+      "english": "The front gate",
+      "pos": "명",
+      "rank": 10669,
+      "complexity": "C",
+      "hanja": [
+        "門"
+      ],
+      "breakdown": [
+        {
+          "chunk": "앞문",
+          "type": "word",
+          "meaning": "앞문",
+          "color": "text-gray-300"
+        }
+      ],
+      "example_sentence": "앞문입니다. (The front gate.)",
+      "cloze_prompt": "___ 입니다. (The front gate)",
+      "cloze_answer": "앞문"
+    },
+    {
+      "id": "w10731",
+      "korean": "인도",
+      "english": "pavement,sidewalk",
+      "pos": "명",
+      "rank": 10731,
+      "complexity": "C",
+      "hanja": [],
+      "breakdown": [
+        {
+          "chunk": "인도",
+          "type": "word",
+          "meaning": "인도",
+          "color": "text-gray-300"
+        }
+      ],
+      "example_sentence": "인도입니다. (pavement,sidewalk.)",
+      "cloze_prompt": "___ 입니다. (pavement,sidewalk)",
+      "cloze_answer": "인도"
+    },
+    {
+      "id": "w10822",
+      "korean": "추가하다",
+      "english": "To add sth, to supplement",
+      "pos": "동",
+      "rank": 10822,
+      "complexity": "C",
+      "hanja": [
+        "追",
+        "加"
+      ],
+      "breakdown": [
+        {
+          "chunk": "추가하",
+          "type": "stem",
+          "meaning": "word stem",
+          "color": "emerald"
+        },
+        {
+          "chunk": "다",
+          "type": "verb_ending",
+          "meaning": "verb ending",
+          "color": "emerald"
+        }
+      ],
+      "example_sentence": "추가하다입니다. (To add sth, to supplement.)",
+      "cloze_prompt": "___ 입니다. (To add sth, to supplement)",
+      "cloze_answer": "추가하다"
+    },
+    {
+      "id": "w10840",
+      "korean": "탁구",
+      "english": "ping-pong,table tennis",
+      "pos": "명",
+      "rank": 10840,
+      "complexity": "C",
+      "hanja": [
+        "卓",
+        "球"
+      ],
+      "breakdown": [
+        {
+          "chunk": "탁구",
+          "type": "word",
+          "meaning": "탁구",
+          "color": "text-gray-300"
+        }
+      ],
+      "example_sentence": "탁구입니다. (ping-pong,table tennis.)",
+      "cloze_prompt": "___ 입니다. (ping-pong,table tennis)",
+      "cloze_answer": "탁구"
+    },
+    {
+      "id": "w10903",
+      "korean": "현대적",
+      "english": "Modern (adj)",
+      "pos": "명",
+      "rank": 10903,
+      "complexity": "C",
+      "hanja": [
+        "現",
+        "代",
+        "的"
+      ],
+      "breakdown": [
+        {
+          "chunk": "현대적",
+          "type": "word",
+          "meaning": "현대적",
+          "color": "text-gray-300"
+        }
+      ],
+      "example_sentence": "현대적입니다. (Modern (adj).)",
+      "cloze_prompt": "___ 입니다. (Modern (adj))",
+      "cloze_answer": "현대적"
+    },
+    {
+      "id": "w11040",
+      "korean": "늦가을",
+      "english": "Late autumn",
+      "pos": "명",
+      "rank": 11040,
+      "complexity": "C",
+      "hanja": [],
+      "breakdown": [
+        {
+          "chunk": "늦가",
+          "type": "stem",
+          "meaning": "word stem",
+          "color": "text-gray-300"
+        },
+        {
+          "chunk": "을",
+          "type": "object_particle",
+          "meaning": "object particle",
+          "color": "cyan"
+        }
+      ],
+      "example_sentence": "늦가을입니다. (Late autumn.)",
+      "cloze_prompt": "___ 입니다. (Late autumn)",
+      "cloze_answer": "늦가을"
+    },
+    {
+      "id": "w11104",
+      "korean": "못생기다",
+      "english": "Ugly",
+      "pos": "형",
+      "rank": 11104,
+      "complexity": "C",
+      "hanja": [],
+      "breakdown": [
+        {
+          "chunk": "못생기",
+          "type": "stem",
+          "meaning": "word stem",
+          "color": "emerald"
+        },
+        {
+          "chunk": "다",
+          "type": "verb_ending",
+          "meaning": "verb ending",
+          "color": "emerald"
+        }
+      ],
+      "example_sentence": "못생기다입니다. (Ugly.)",
+      "cloze_prompt": "___ 입니다. (Ugly)",
+      "cloze_answer": "못생기다"
+    },
+    {
+      "id": "w11308",
+      "korean": "영화관",
+      "english": "Movie theater",
+      "pos": "명",
+      "rank": 11308,
+      "complexity": "C",
+      "hanja": [
+        "映",
+        "畵",
+        "館"
+      ],
+      "breakdown": [
+        {
+          "chunk": "영화관",
+          "type": "word",
+          "meaning": "영화관",
+          "color": "text-gray-300"
+        }
+      ],
+      "example_sentence": "영화관입니다. (Movie theater.)",
+      "cloze_prompt": "___ 입니다. (Movie theater)",
+      "cloze_answer": "영화관"
+    },
+    {
+      "id": "w11311",
+      "korean": "예술적",
+      "english": "Artistic",
+      "pos": "명",
+      "rank": 11311,
+      "complexity": "C",
+      "hanja": [
+        "藝",
+        "術",
+        "的"
+      ],
+      "breakdown": [
+        {
+          "chunk": "예술적",
+          "type": "word",
+          "meaning": "예술적",
+          "color": "text-gray-300"
+        }
+      ],
+      "example_sentence": "예술적입니다. (Artistic.)",
+      "cloze_prompt": "___ 입니다. (Artistic)",
+      "cloze_answer": "예술적"
+    },
+    {
+      "id": "w11360",
+      "korean": "장모",
+      "english": "A man’s mother in law",
+      "pos": "명",
+      "rank": 11360,
+      "complexity": "C",
+      "hanja": [
+        "丈",
+        "母"
+      ],
+      "breakdown": [
+        {
+          "chunk": "장모",
+          "type": "word",
+          "meaning": "장모",
+          "color": "text-gray-300"
+        }
+      ],
+      "example_sentence": "장모입니다. (A man’s mother in law.)",
+      "cloze_prompt": "___ 입니다. (A man’s mother in law)",
+      "cloze_answer": "장모"
+    },
+    {
+      "id": "w11478",
+      "korean": "튀김",
+      "english": "Batter-fried food",
+      "pos": "명",
+      "rank": 11478,
+      "complexity": "C",
+      "hanja": [],
+      "breakdown": [
+        {
+          "chunk": "튀김",
+          "type": "word",
+          "meaning": "튀김",
+          "color": "text-gray-300"
+        }
+      ],
+      "example_sentence": "튀김입니다. (Batter-fried food.)",
+      "cloze_prompt": "___ 입니다. (Batter-fried food)",
+      "cloze_answer": "튀김"
+    },
+    {
+      "id": "w11578",
+      "korean": "고궁",
+      "english": "An ancient palace",
+      "pos": "명",
+      "rank": 11578,
+      "complexity": "C",
+      "hanja": [
+        "古",
+        "宮"
+      ],
+      "breakdown": [
+        {
+          "chunk": "고궁",
+          "type": "word",
+          "meaning": "고궁",
+          "color": "text-gray-300"
+        }
+      ],
+      "example_sentence": "고궁입니다. (An ancient palace.)",
+      "cloze_prompt": "___ 입니다. (An ancient palace)",
+      "cloze_answer": "고궁"
+    },
+    {
+      "id": "w11684",
+      "korean": "단추",
+      "english": "A button",
+      "pos": "명",
+      "rank": 11684,
+      "complexity": "C",
+      "hanja": [],
+      "breakdown": [
+        {
+          "chunk": "단추",
+          "type": "word",
+          "meaning": "단추",
+          "color": "text-gray-300"
+        }
+      ],
+      "example_sentence": "단추입니다. (A button.)",
+      "cloze_prompt": "___ 입니다. (A button)",
+      "cloze_answer": "단추"
+    },
+    {
+      "id": "w11691",
+      "korean": "대중적",
+      "english": "Of the masses",
+      "pos": "명",
+      "rank": 11691,
+      "complexity": "C",
+      "hanja": [
+        "大",
+        "衆",
+        "的"
+      ],
+      "breakdown": [
+        {
+          "chunk": "대중적",
+          "type": "word",
+          "meaning": "대중적",
+          "color": "text-gray-300"
+        }
+      ],
+      "example_sentence": "대중적입니다. (Of the masses.)",
+      "cloze_prompt": "___ 입니다. (Of the masses)",
+      "cloze_answer": "대중적"
+    },
+    {
+      "id": "w11768",
+      "korean": "미역",
+      "english": "Brown seaweed",
+      "pos": "명",
+      "rank": 11768,
+      "complexity": "C",
+      "hanja": [],
+      "breakdown": [
+        {
+          "chunk": "미역",
+          "type": "word",
+          "meaning": "미역",
+          "color": "text-gray-300"
+        }
+      ],
+      "example_sentence": "미역입니다. (Brown seaweed.)",
+      "cloze_prompt": "___ 입니다. (Brown seaweed)",
+      "cloze_answer": "미역"
+    },
+    {
+      "id": "w11775",
+      "korean": "반말",
+      "english": "Crude language",
+      "pos": "명",
+      "rank": 11775,
+      "complexity": "C",
+      "hanja": [
+        "半"
+      ],
+      "breakdown": [
+        {
+          "chunk": "반말",
+          "type": "word",
+          "meaning": "반말",
+          "color": "text-gray-300"
+        }
+      ],
+      "example_sentence": "반말입니다. (Crude language.)",
+      "cloze_prompt": "___ 입니다. (Crude language)",
+      "cloze_answer": "반말"
+    },
+    {
+      "id": "w11819",
+      "korean": "분홍색",
+      "english": "Pink color",
+      "pos": "명",
+      "rank": 11819,
+      "complexity": "C",
+      "hanja": [
+        "粉",
+        "紅",
+        "色"
+      ],
+      "breakdown": [
+        {
+          "chunk": "분홍색",
+          "type": "word",
+          "meaning": "분홍색",
+          "color": "text-gray-300"
+        }
+      ],
+      "example_sentence": "분홍색입니다. (Pink color.)",
+      "cloze_prompt": "___ 입니다. (Pink color)",
+      "cloze_answer": "분홍색"
+    },
+    {
+      "id": "w12048",
+      "korean": "작은아버지",
+      "english": "An uncle younger than your father",
+      "pos": "명",
+      "rank": 12048,
+      "complexity": "C",
+      "hanja": [],
+      "breakdown": [
+        {
+          "chunk": "작은아버지",
+          "type": "word",
+          "meaning": "작은아버지",
+          "color": "text-gray-300"
+        }
+      ],
+      "example_sentence": "작은아버지입니다. (An uncle younger than your father.)",
+      "cloze_prompt": "___ 입니다. (An uncle younger than your father)",
+      "cloze_answer": "작은아버지"
+    },
+    {
+      "id": "w12141",
+      "korean": "초순",
+      "english": "The first third of a month",
+      "pos": "명",
+      "rank": 12141,
+      "complexity": "C",
+      "hanja": [
+        "初",
+        "旬"
+      ],
+      "breakdown": [
+        {
+          "chunk": "초순",
+          "type": "word",
+          "meaning": "초순",
+          "color": "text-gray-300"
+        }
+      ],
+      "example_sentence": "초순입니다. (The first third of a month.)",
+      "cloze_prompt": "___ 입니다. (The first third of a month)",
+      "cloze_answer": "초순"
+    },
+    {
+      "id": "w12175",
+      "korean": "퇴원하다",
+      "english": "To leave the hospital",
+      "pos": "동",
+      "rank": 12175,
+      "complexity": "C",
+      "hanja": [
+        "退",
+        "院"
+      ],
+      "breakdown": [
+        {
+          "chunk": "퇴원하",
+          "type": "stem",
+          "meaning": "word stem",
+          "color": "emerald"
+        },
+        {
+          "chunk": "다",
+          "type": "verb_ending",
+          "meaning": "verb ending",
+          "color": "emerald"
+        }
+      ],
+      "example_sentence": "퇴원하다입니다. (To leave the hospital.)",
+      "cloze_prompt": "___ 입니다. (To leave the hospital)",
+      "cloze_answer": "퇴원하다"
+    },
+    {
+      "id": "w12197",
+      "korean": "하순",
+      "english": "The final third of the month",
+      "pos": "명",
+      "rank": 12197,
+      "complexity": "C",
+      "hanja": [
+        "下",
+        "旬"
+      ],
+      "breakdown": [
+        {
+          "chunk": "하순",
+          "type": "word",
+          "meaning": "하순",
+          "color": "text-gray-300"
+        }
+      ],
+      "example_sentence": "하순입니다. (The final third of the month.)",
+      "cloze_prompt": "___ 입니다. (The final third of the month)",
+      "cloze_answer": "하순"
+    },
+    {
+      "id": "w12347",
+      "korean": "기혼",
+      "english": "Married",
+      "pos": "명",
+      "rank": 12347,
+      "complexity": "C",
+      "hanja": [
+        "旣",
+        "婚"
+      ],
+      "breakdown": [
+        {
+          "chunk": "기혼",
+          "type": "word",
+          "meaning": "기혼",
+          "color": "text-gray-300"
+        }
+      ],
+      "example_sentence": "기혼입니다. (Married.)",
+      "cloze_prompt": "___ 입니다. (Married)",
+      "cloze_answer": "기혼"
+    },
+    {
+      "id": "w12423",
+      "korean": "도장",
+      "english": "stamp; seal",
+      "pos": "명",
+      "rank": 12423,
+      "complexity": "C",
+      "hanja": [
+        "圖",
+        "章"
+      ],
+      "breakdown": [
+        {
+          "chunk": "도장",
+          "type": "word",
+          "meaning": "도장",
+          "color": "text-gray-300"
+        }
+      ],
+      "example_sentence": "도장입니다. (stamp; seal.)",
+      "cloze_prompt": "___ 입니다. (stamp; seal)",
+      "cloze_answer": "도장"
+    },
+    {
+      "id": "w12569",
+      "korean": "삼계탕",
+      "english": "Chicken soup",
+      "pos": "명",
+      "rank": 12569,
+      "complexity": "C",
+      "hanja": [
+        "蔘",
+        "鷄",
+        "湯"
+      ],
+      "breakdown": [
+        {
+          "chunk": "삼계탕",
+          "type": "word",
+          "meaning": "삼계탕",
+          "color": "text-gray-300"
+        }
+      ],
+      "example_sentence": "삼계탕입니다. (Chicken soup.)",
+      "cloze_prompt": "___ 입니다. (Chicken soup)",
+      "cloze_answer": "삼계탕"
+    },
+    {
+      "id": "w12720",
+      "korean": "예약하다",
+      "english": "To book in advance, pledge",
+      "pos": "동",
+      "rank": 12720,
+      "complexity": "C",
+      "hanja": [
+        "豫",
+        "約"
+      ],
+      "breakdown": [
+        {
+          "chunk": "예약하",
+          "type": "stem",
+          "meaning": "word stem",
+          "color": "emerald"
+        },
+        {
+          "chunk": "다",
+          "type": "verb_ending",
+          "meaning": "verb ending",
+          "color": "emerald"
+        }
+      ],
+      "example_sentence": "예약하다입니다. (To book in advance, pledge.)",
+      "cloze_prompt": "___ 입니다. (To book in advance, pledge)",
+      "cloze_answer": "예약하다"
+    }
+  ],
+  "blueprint": [
+    "Tier 4 vocabulary (Complexity C)",
+    "Advanced and specialized vocabulary",
+    "Build comprehensive lexical coverage",
+    "Use for context-rich reading practice"
+  ],
+  "mode": "pattern_recognition"
+}

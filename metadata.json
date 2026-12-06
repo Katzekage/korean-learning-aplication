@@ -1,0 +1,8 @@
+{
+  "name": "Korean Speed Learner",
+  "description": "A neurobiology-optimized spaced repetition learning system for rapid Korean language acquisition using prediction-error training, XP-based gamification, and multimodal encoding.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}

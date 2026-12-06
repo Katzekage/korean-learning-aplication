@@ -1,0 +1,707 @@
+{
+  "id": "ch26",
+  "chapter": 26,
+  "title": "Tier B Batch 2",
+  "tier": 3,
+  "word_count": 30,
+  "cards": [
+    {
+      "id": "w162",
+      "korean": "지역",
+      "english": "An area, region",
+      "pos": "명",
+      "rank": 162,
+      "complexity": "B",
+      "hanja": [
+        "地",
+        "域"
+      ],
+      "breakdown": [
+        {
+          "chunk": "지역",
+          "type": "word",
+          "meaning": "지역",
+          "color": "text-gray-300"
+        }
+      ],
+      "example_sentence": "지역입니다. (An area, region.)",
+      "cloze_prompt": "___ 입니다. (An area, region)",
+      "cloze_answer": "지역"
+    },
+    {
+      "id": "w164",
+      "korean": "모습",
+      "english": "shape,body",
+      "pos": "명",
+      "rank": 164,
+      "complexity": "B",
+      "hanja": [],
+      "breakdown": [
+        {
+          "chunk": "모습",
+          "type": "word",
+          "meaning": "모습",
+          "color": "text-gray-300"
+        }
+      ],
+      "example_sentence": "모습입니다. (shape,body.)",
+      "cloze_prompt": "___ 입니다. (shape,body)",
+      "cloze_answer": "모습"
+    },
+    {
+      "id": "w171",
+      "korean": "없이",
+      "english": "Without",
+      "pos": "부",
+      "rank": 171,
+      "complexity": "B",
+      "hanja": [],
+      "breakdown": [
+        {
+          "chunk": "없",
+          "type": "stem",
+          "meaning": "word stem",
+          "color": "text-gray-300"
+        },
+        {
+          "chunk": "이",
+          "type": "subject_particle",
+          "meaning": "subject particle",
+          "color": "cyan"
+        }
+      ],
+      "example_sentence": "없이입니다. (Without.)",
+      "cloze_prompt": "___ 입니다. (Without)",
+      "cloze_answer": "없이"
+    },
+    {
+      "id": "w177",
+      "korean": "뿐",
+      "english": "only,alone,merely",
+      "pos": "의",
+      "rank": 177,
+      "complexity": "B",
+      "hanja": [],
+      "breakdown": [
+        {
+          "chunk": "뿐",
+          "type": "word",
+          "meaning": "뿐",
+          "color": "text-gray-300"
+        }
+      ],
+      "example_sentence": "뿐입니다. (only,alone,merely.)",
+      "cloze_prompt": "___ 입니다. (only,alone,merely)",
+      "cloze_answer": "뿐"
+    },
+    {
+      "id": "w179",
+      "korean": "방법",
+      "english": "Way, method",
+      "pos": "명",
+      "rank": 179,
+      "complexity": "B",
+      "hanja": [
+        "方",
+        "法"
+      ],
+      "breakdown": [
+        {
+          "chunk": "방법",
+          "type": "word",
+          "meaning": "방법",
+          "color": "text-gray-300"
+        }
+      ],
+      "example_sentence": "방법입니다. (Way, method.)",
+      "cloze_prompt": "___ 입니다. (Way, method)",
+      "cloze_answer": "방법"
+    },
+    {
+      "id": "w190",
+      "korean": "갖다",
+      "english": "to have, hold, own",
+      "pos": "동",
+      "rank": 190,
+      "complexity": "B",
+      "hanja": [],
+      "breakdown": [
+        {
+          "chunk": "갖",
+          "type": "stem",
+          "meaning": "word stem",
+          "color": "emerald"
+        },
+        {
+          "chunk": "다",
+          "type": "verb_ending",
+          "meaning": "verb ending",
+          "color": "emerald"
+        }
+      ],
+      "example_sentence": "갖다입니다. (to have, hold, own.)",
+      "cloze_prompt": "___ 입니다. (to have, hold, own)",
+      "cloze_answer": "갖다"
+    },
+    {
+      "id": "w192",
+      "korean": "특히",
+      "english": "Especially",
+      "pos": "부",
+      "rank": 192,
+      "complexity": "B",
+      "hanja": [
+        "特"
+      ],
+      "breakdown": [
+        {
+          "chunk": "특히",
+          "type": "word",
+          "meaning": "특히",
+          "color": "text-gray-300"
+        }
+      ],
+      "example_sentence": "특히입니다. (Especially.)",
+      "cloze_prompt": "___ 입니다. (Especially)",
+      "cloze_answer": "특히"
+    },
+    {
+      "id": "w194",
+      "korean": "이상",
+      "english": "More than, above",
+      "pos": "명",
+      "rank": 194,
+      "complexity": "B",
+      "hanja": [
+        "以",
+        "上"
+      ],
+      "breakdown": [
+        {
+          "chunk": "이상",
+          "type": "word",
+          "meaning": "이상",
+          "color": "text-gray-300"
+        }
+      ],
+      "example_sentence": "이상입니다. (More than, above.)",
+      "cloze_prompt": "___ 입니다. (More than, above)",
+      "cloze_answer": "이상"
+    },
+    {
+      "id": "w198",
+      "korean": "교육",
+      "english": "Education",
+      "pos": "명",
+      "rank": 198,
+      "complexity": "B",
+      "hanja": [
+        "敎",
+        "育"
+      ],
+      "breakdown": [
+        {
+          "chunk": "교육",
+          "type": "word",
+          "meaning": "교육",
+          "color": "text-gray-300"
+        }
+      ],
+      "example_sentence": "교육입니다. (Education.)",
+      "cloze_prompt": "___ 입니다. (Education)",
+      "cloze_answer": "교육"
+    },
+    {
+      "id": "w200",
+      "korean": "경제",
+      "english": "Economy",
+      "pos": "명",
+      "rank": 200,
+      "complexity": "B",
+      "hanja": [
+        "經",
+        "濟"
+      ],
+      "breakdown": [
+        {
+          "chunk": "경제",
+          "type": "word",
+          "meaning": "경제",
+          "color": "text-gray-300"
+        }
+      ],
+      "example_sentence": "경제입니다. (Economy.)",
+      "cloze_prompt": "___ 입니다. (Economy)",
+      "cloze_answer": "경제"
+    },
+    {
+      "id": "w205",
+      "korean": "예술",
+      "english": "Art, an art",
+      "pos": "명",
+      "rank": 205,
+      "complexity": "B",
+      "hanja": [
+        "藝",
+        "術"
+      ],
+      "breakdown": [
+        {
+          "chunk": "예술",
+          "type": "word",
+          "meaning": "예술",
+          "color": "text-gray-300"
+        }
+      ],
+      "example_sentence": "예술입니다. (Art, an art.)",
+      "cloze_prompt": "___ 입니다. (Art, an art)",
+      "cloze_answer": "예술"
+    },
+    {
+      "id": "w211",
+      "korean": "결과",
+      "english": "Result",
+      "pos": "명",
+      "rank": 211,
+      "complexity": "B",
+      "hanja": [
+        "結",
+        "果"
+      ],
+      "breakdown": [
+        {
+          "chunk": "결과",
+          "type": "word",
+          "meaning": "결과",
+          "color": "text-gray-300"
+        }
+      ],
+      "example_sentence": "결과입니다. (Result.)",
+      "cloze_prompt": "___ 입니다. (Result)",
+      "cloze_answer": "결과"
+    },
+    {
+      "id": "w212",
+      "korean": "내용",
+      "english": "Contents",
+      "pos": "명",
+      "rank": 212,
+      "complexity": "B",
+      "hanja": [
+        "內",
+        "容"
+      ],
+      "breakdown": [
+        {
+          "chunk": "내용",
+          "type": "word",
+          "meaning": "내용",
+          "color": "text-gray-300"
+        }
+      ],
+      "example_sentence": "내용입니다. (Contents.)",
+      "cloze_prompt": "___ 입니다. (Contents)",
+      "cloze_answer": "내용"
+    },
+    {
+      "id": "w217",
+      "korean": "당신",
+      "english": "Formal you",
+      "pos": "대",
+      "rank": 217,
+      "complexity": "B",
+      "hanja": [
+        "當",
+        "身"
+      ],
+      "breakdown": [
+        {
+          "chunk": "당신",
+          "type": "word",
+          "meaning": "당신",
+          "color": "text-gray-300"
+        }
+      ],
+      "example_sentence": "당신입니다. (Formal you.)",
+      "cloze_prompt": "___ 입니다. (Formal you)",
+      "cloze_answer": "당신"
+    },
+    {
+      "id": "w222",
+      "korean": "느끼다",
+      "english": "To feel",
+      "pos": "동",
+      "rank": 222,
+      "complexity": "B",
+      "hanja": [],
+      "breakdown": [
+        {
+          "chunk": "느끼",
+          "type": "stem",
+          "meaning": "word stem",
+          "color": "emerald"
+        },
+        {
+          "chunk": "다",
+          "type": "verb_ending",
+          "meaning": "verb ending",
+          "color": "emerald"
+        }
+      ],
+      "example_sentence": "느끼다입니다. (To feel.)",
+      "cloze_prompt": "___ 입니다. (To feel)",
+      "cloze_answer": "느끼다"
+    },
+    {
+      "id": "w228",
+      "korean": "의미",
+      "english": "A meaning, a sense",
+      "pos": "명",
+      "rank": 228,
+      "complexity": "B",
+      "hanja": [
+        "意",
+        "味"
+      ],
+      "breakdown": [
+        {
+          "chunk": "의미",
+          "type": "word",
+          "meaning": "의미",
+          "color": "text-gray-300"
+        }
+      ],
+      "example_sentence": "의미입니다. (A meaning, a sense.)",
+      "cloze_prompt": "___ 입니다. (A meaning, a sense)",
+      "cloze_answer": "의미"
+    },
+    {
+      "id": "w230",
+      "korean": "밝히다",
+      "english": "To light up",
+      "pos": "동",
+      "rank": 230,
+      "complexity": "B",
+      "hanja": [],
+      "breakdown": [
+        {
+          "chunk": "밝히",
+          "type": "stem",
+          "meaning": "word stem",
+          "color": "emerald"
+        },
+        {
+          "chunk": "다",
+          "type": "verb_ending",
+          "meaning": "verb ending",
+          "color": "emerald"
+        }
+      ],
+      "example_sentence": "밝히다입니다. (To light up.)",
+      "cloze_prompt": "___ 입니다. (To light up)",
+      "cloze_answer": "밝히다"
+    },
+    {
+      "id": "w232",
+      "korean": "이미",
+      "english": "Already",
+      "pos": "부",
+      "rank": 232,
+      "complexity": "B",
+      "hanja": [],
+      "breakdown": [
+        {
+          "chunk": "이미",
+          "type": "word",
+          "meaning": "이미",
+          "color": "text-gray-300"
+        }
+      ],
+      "example_sentence": "이미입니다. (Already.)",
+      "cloze_prompt": "___ 입니다. (Already)",
+      "cloze_answer": "이미"
+    },
+    {
+      "id": "w234",
+      "korean": "정치",
+      "english": "Politics",
+      "pos": "명",
+      "rank": 234,
+      "complexity": "B",
+      "hanja": [
+        "政",
+        "治"
+      ],
+      "breakdown": [
+        {
+          "chunk": "정치",
+          "type": "word",
+          "meaning": "정치",
+          "color": "text-gray-300"
+        }
+      ],
+      "example_sentence": "정치입니다. (Politics.)",
+      "cloze_prompt": "___ 입니다. (Politics)",
+      "cloze_answer": "정치"
+    },
+    {
+      "id": "w235",
+      "korean": "국민",
+      "english": "The people or a nationality",
+      "pos": "명",
+      "rank": 235,
+      "complexity": "B",
+      "hanja": [
+        "國",
+        "民"
+      ],
+      "breakdown": [
+        {
+          "chunk": "국민",
+          "type": "word",
+          "meaning": "국민",
+          "color": "text-gray-300"
+        }
+      ],
+      "example_sentence": "국민입니다. (The people or a nationality.)",
+      "cloze_prompt": "___ 입니다. (The people or a nationality)",
+      "cloze_answer": "국민"
+    },
+    {
+      "id": "w239",
+      "korean": "연구",
+      "english": "Research",
+      "pos": "명",
+      "rank": 239,
+      "complexity": "B",
+      "hanja": [
+        "硏",
+        "究"
+      ],
+      "breakdown": [
+        {
+          "chunk": "연구",
+          "type": "word",
+          "meaning": "연구",
+          "color": "text-gray-300"
+        }
+      ],
+      "example_sentence": "연구입니다. (Research.)",
+      "cloze_prompt": "___ 입니다. (Research)",
+      "cloze_answer": "연구"
+    },
+    {
+      "id": "w245",
+      "korean": "및",
+      "english": "As well as",
+      "pos": "부",
+      "rank": 245,
+      "complexity": "B",
+      "hanja": [],
+      "breakdown": [
+        {
+          "chunk": "및",
+          "type": "word",
+          "meaning": "및",
+          "color": "text-gray-300"
+        }
+      ],
+      "example_sentence": "및입니다. (As well as.)",
+      "cloze_prompt": "___ 입니다. (As well as)",
+      "cloze_answer": "및"
+    },
+    {
+      "id": "w247",
+      "korean": "짓다",
+      "english": "To make, build ; to form a line (a group)",
+      "pos": "동",
+      "rank": 247,
+      "complexity": "B",
+      "hanja": [],
+      "breakdown": [
+        {
+          "chunk": "짓",
+          "type": "stem",
+          "meaning": "word stem",
+          "color": "emerald"
+        },
+        {
+          "chunk": "다",
+          "type": "verb_ending",
+          "meaning": "verb ending",
+          "color": "emerald"
+        }
+      ],
+      "example_sentence": "짓다입니다. (To make, build ; to form a line (a group).)",
+      "cloze_prompt": "___ 입니다. (To make, build ; to form a line (a group))",
+      "cloze_answer": "짓다"
+    },
+    {
+      "id": "w248",
+      "korean": "또한",
+      "english": "also, too, furthermore",
+      "pos": "부",
+      "rank": 248,
+      "complexity": "B",
+      "hanja": [],
+      "breakdown": [
+        {
+          "chunk": "또한",
+          "type": "word",
+          "meaning": "또한",
+          "color": "text-gray-300"
+        }
+      ],
+      "example_sentence": "또한입니다. (also, too, furthermore.)",
+      "cloze_prompt": "___ 입니다. (also, too, furthermore)",
+      "cloze_answer": "또한"
+    },
+    {
+      "id": "w249",
+      "korean": "이유",
+      "english": "Reason",
+      "pos": "명",
+      "rank": 249,
+      "complexity": "B",
+      "hanja": [
+        "理",
+        "由"
+      ],
+      "breakdown": [
+        {
+          "chunk": "이유",
+          "type": "word",
+          "meaning": "이유",
+          "color": "text-gray-300"
+        }
+      ],
+      "example_sentence": "이유입니다. (Reason.)",
+      "cloze_prompt": "___ 입니다. (Reason)",
+      "cloze_answer": "이유"
+    },
+    {
+      "id": "w250",
+      "korean": "또는",
+      "english": "if not; alternatively",
+      "pos": "부",
+      "rank": 250,
+      "complexity": "B",
+      "hanja": [],
+      "breakdown": [
+        {
+          "chunk": "또",
+          "type": "stem",
+          "meaning": "word stem",
+          "color": "text-gray-300"
+        },
+        {
+          "chunk": "는",
+          "type": "topic_particle",
+          "meaning": "topic particle",
+          "color": "amber"
+        }
+      ],
+      "example_sentence": "또는입니다. (if not; alternatively.)",
+      "cloze_prompt": "___ 입니다. (if not; alternatively)",
+      "cloze_answer": "또는"
+    },
+    {
+      "id": "w252",
+      "korean": "글",
+      "english": "words, a verse",
+      "pos": "명",
+      "rank": 252,
+      "complexity": "B",
+      "hanja": [],
+      "breakdown": [
+        {
+          "chunk": "글",
+          "type": "word",
+          "meaning": "글",
+          "color": "text-gray-300"
+        }
+      ],
+      "example_sentence": "글입니다. (words, a verse.)",
+      "cloze_prompt": "___ 입니다. (words, a verse)",
+      "cloze_answer": "글"
+    },
+    {
+      "id": "w258",
+      "korean": "세상",
+      "english": "The world,society",
+      "pos": "명",
+      "rank": 258,
+      "complexity": "B",
+      "hanja": [
+        "世",
+        "上"
+      ],
+      "breakdown": [
+        {
+          "chunk": "세상",
+          "type": "word",
+          "meaning": "세상",
+          "color": "text-gray-300"
+        }
+      ],
+      "example_sentence": "세상입니다. (The world,society.)",
+      "cloze_prompt": "___ 입니다. (The world,society)",
+      "cloze_answer": "세상"
+    },
+    {
+      "id": "w266",
+      "korean": "두다",
+      "english": "To put, to leave behind, to preseive",
+      "pos": "동",
+      "rank": 266,
+      "complexity": "B",
+      "hanja": [],
+      "breakdown": [
+        {
+          "chunk": "두",
+          "type": "stem",
+          "meaning": "word stem",
+          "color": "emerald"
+        },
+        {
+          "chunk": "다",
+          "type": "verb_ending",
+          "meaning": "verb ending",
+          "color": "emerald"
+        }
+      ],
+      "example_sentence": "두다입니다. (To put, to leave behind, to preseive.)",
+      "cloze_prompt": "___ 입니다. (To put, to leave behind, to preseive)",
+      "cloze_answer": "두다"
+    },
+    {
+      "id": "w267",
+      "korean": "즉",
+      "english": "namely,that is to say",
+      "pos": "부",
+      "rank": 267,
+      "complexity": "B",
+      "hanja": [
+        "卽"
+      ],
+      "breakdown": [
+        {
+          "chunk": "즉",
+          "type": "word",
+          "meaning": "즉",
+          "color": "text-gray-300"
+        }
+      ],
+      "example_sentence": "즉입니다. (namely,that is to say.)",
+      "cloze_prompt": "___ 입니다. (namely,that is to say)",
+      "cloze_answer": "즉"
+    }
+  ],
+  "blueprint": [
+    "Tier 3 vocabulary (Complexity B)",
+    "Intermediate patterns and less frequent words",
+    "Review frequently to maintain retention",
+    "Combine with Tiers 1-2 for comprehensive drills"
+  ],
+  "mode": "pattern_recognition"
+}

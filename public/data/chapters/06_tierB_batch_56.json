@@ -1,0 +1,681 @@
+{
+  "id": "ch80",
+  "chapter": 80,
+  "title": "Tier B Batch 56",
+  "tier": 3,
+  "word_count": 30,
+  "cards": [
+    {
+      "id": "w5874",
+      "korean": "나비",
+      "english": "Butterfly",
+      "pos": "명",
+      "rank": 5874,
+      "complexity": "B",
+      "hanja": [],
+      "breakdown": [
+        {
+          "chunk": "나비",
+          "type": "word",
+          "meaning": "나비",
+          "color": "text-gray-300"
+        }
+      ],
+      "example_sentence": "나비입니다. (Butterfly.)",
+      "cloze_prompt": "___ 입니다. (Butterfly)",
+      "cloze_answer": "나비"
+    },
+    {
+      "id": "w5892",
+      "korean": "레스토랑",
+      "english": "restaurant",
+      "pos": "명",
+      "rank": 5892,
+      "complexity": "B",
+      "hanja": [],
+      "breakdown": [
+        {
+          "chunk": "레스토랑",
+          "type": "word",
+          "meaning": "레스토랑",
+          "color": "text-gray-300"
+        }
+      ],
+      "example_sentence": "레스토랑입니다. (restaurant.)",
+      "cloze_prompt": "___ 입니다. (restaurant)",
+      "cloze_answer": "레스토랑"
+    },
+    {
+      "id": "w5906",
+      "korean": "버섯",
+      "english": "Mushroom",
+      "pos": "명",
+      "rank": 5906,
+      "complexity": "B",
+      "hanja": [],
+      "breakdown": [
+        {
+          "chunk": "버섯",
+          "type": "word",
+          "meaning": "버섯",
+          "color": "text-gray-300"
+        }
+      ],
+      "example_sentence": "버섯입니다. (Mushroom.)",
+      "cloze_prompt": "___ 입니다. (Mushroom)",
+      "cloze_answer": "버섯"
+    },
+    {
+      "id": "w5918",
+      "korean": "비키다",
+      "english": "Move aside",
+      "pos": "동",
+      "rank": 5918,
+      "complexity": "B",
+      "hanja": [],
+      "breakdown": [
+        {
+          "chunk": "비키",
+          "type": "stem",
+          "meaning": "word stem",
+          "color": "emerald"
+        },
+        {
+          "chunk": "다",
+          "type": "verb_ending",
+          "meaning": "verb ending",
+          "color": "emerald"
+        }
+      ],
+      "example_sentence": "비키다입니다. (Move aside.)",
+      "cloze_prompt": "___ 입니다. (Move aside)",
+      "cloze_answer": "비키다"
+    },
+    {
+      "id": "w5921",
+      "korean": "사모님",
+      "english": "Older more respected ajuma",
+      "pos": "명",
+      "rank": 5921,
+      "complexity": "B",
+      "hanja": [
+        "師",
+        "母"
+      ],
+      "breakdown": [
+        {
+          "chunk": "사모님",
+          "type": "word",
+          "meaning": "사모님",
+          "color": "text-gray-300"
+        }
+      ],
+      "example_sentence": "사모님입니다. (Older more respected ajuma.)",
+      "cloze_prompt": "___ 입니다. (Older more respected ajuma)",
+      "cloze_answer": "사모님"
+    },
+    {
+      "id": "w5974",
+      "korean": "중요",
+      "english": "importance,consequence",
+      "pos": "명",
+      "rank": 5974,
+      "complexity": "B",
+      "hanja": [
+        "重",
+        "要"
+      ],
+      "breakdown": [
+        {
+          "chunk": "중요",
+          "type": "word",
+          "meaning": "중요",
+          "color": "text-gray-300"
+        }
+      ],
+      "example_sentence": "중요입니다. (importance,consequence.)",
+      "cloze_prompt": "___ 입니다. (importance,consequence)",
+      "cloze_answer": "중요"
+    },
+    {
+      "id": "w5978",
+      "korean": "챔피언",
+      "english": "Champion",
+      "pos": "명",
+      "rank": 5978,
+      "complexity": "B",
+      "hanja": [],
+      "breakdown": [
+        {
+          "chunk": "챔피언",
+          "type": "word",
+          "meaning": "챔피언",
+          "color": "text-gray-300"
+        }
+      ],
+      "example_sentence": "챔피언입니다. (Champion.)",
+      "cloze_prompt": "___ 입니다. (Champion)",
+      "cloze_answer": "챔피언"
+    },
+    {
+      "id": "w5982",
+      "korean": "축하",
+      "english": "Congratulation, celebration",
+      "pos": "명",
+      "rank": 5982,
+      "complexity": "B",
+      "hanja": [
+        "祝",
+        "賀"
+      ],
+      "breakdown": [
+        {
+          "chunk": "축하",
+          "type": "word",
+          "meaning": "축하",
+          "color": "text-gray-300"
+        }
+      ],
+      "example_sentence": "축하입니다. (Congratulation, celebration.)",
+      "cloze_prompt": "___ 입니다. (Congratulation, celebration)",
+      "cloze_answer": "축하"
+    },
+    {
+      "id": "w5983",
+      "korean": "취소",
+      "english": "Cancellation, anulment",
+      "pos": "명",
+      "rank": 5983,
+      "complexity": "B",
+      "hanja": [
+        "取",
+        "消"
+      ],
+      "breakdown": [
+        {
+          "chunk": "취소",
+          "type": "word",
+          "meaning": "취소",
+          "color": "text-gray-300"
+        }
+      ],
+      "example_sentence": "취소입니다. (Cancellation, anulment.)",
+      "cloze_prompt": "___ 입니다. (Cancellation, anulment)",
+      "cloze_answer": "취소"
+    },
+    {
+      "id": "w5987",
+      "korean": "커튼",
+      "english": "Curtain",
+      "pos": "명",
+      "rank": 5987,
+      "complexity": "B",
+      "hanja": [],
+      "breakdown": [
+        {
+          "chunk": "커튼",
+          "type": "word",
+          "meaning": "커튼",
+          "color": "text-gray-300"
+        }
+      ],
+      "example_sentence": "커튼입니다. (Curtain.)",
+      "cloze_prompt": "___ 입니다. (Curtain)",
+      "cloze_answer": "커튼"
+    },
+    {
+      "id": "w6009",
+      "korean": "겨울철",
+      "english": "The winter season",
+      "pos": "명",
+      "rank": 6009,
+      "complexity": "B",
+      "hanja": [],
+      "breakdown": [
+        {
+          "chunk": "겨울철",
+          "type": "word",
+          "meaning": "겨울철",
+          "color": "text-gray-300"
+        }
+      ],
+      "example_sentence": "겨울철입니다. (The winter season.)",
+      "cloze_prompt": "___ 입니다. (The winter season)",
+      "cloze_answer": "겨울철"
+    },
+    {
+      "id": "w6014",
+      "korean": "고추장",
+      "english": "Red pepper paste",
+      "pos": "명",
+      "rank": 6014,
+      "complexity": "B",
+      "hanja": [
+        "醬"
+      ],
+      "breakdown": [
+        {
+          "chunk": "고추장",
+          "type": "word",
+          "meaning": "고추장",
+          "color": "text-gray-300"
+        }
+      ],
+      "example_sentence": "고추장입니다. (Red pepper paste.)",
+      "cloze_prompt": "___ 입니다. (Red pepper paste)",
+      "cloze_answer": "고추장"
+    },
+    {
+      "id": "w6015",
+      "korean": "골프장",
+      "english": "Golf course",
+      "pos": "명",
+      "rank": 6015,
+      "complexity": "B",
+      "hanja": [
+        "場"
+      ],
+      "breakdown": [
+        {
+          "chunk": "골프장",
+          "type": "word",
+          "meaning": "골프장",
+          "color": "text-gray-300"
+        }
+      ],
+      "example_sentence": "골프장입니다. (Golf course.)",
+      "cloze_prompt": "___ 입니다. (Golf course)",
+      "cloze_answer": "골프장"
+    },
+    {
+      "id": "w6022",
+      "korean": "국수",
+      "english": "Noodles",
+      "pos": "명",
+      "rank": 6022,
+      "complexity": "B",
+      "hanja": [],
+      "breakdown": [
+        {
+          "chunk": "국수",
+          "type": "word",
+          "meaning": "국수",
+          "color": "text-gray-300"
+        }
+      ],
+      "example_sentence": "국수입니다. (Noodles.)",
+      "cloze_prompt": "___ 입니다. (Noodles)",
+      "cloze_answer": "국수"
+    },
+    {
+      "id": "w6036",
+      "korean": "달빛",
+      "english": "Moonlight",
+      "pos": "명",
+      "rank": 6036,
+      "complexity": "B",
+      "hanja": [],
+      "breakdown": [
+        {
+          "chunk": "달빛",
+          "type": "word",
+          "meaning": "달빛",
+          "color": "text-gray-300"
+        }
+      ],
+      "example_sentence": "달빛입니다. (Moonlight.)",
+      "cloze_prompt": "___ 입니다. (Moonlight)",
+      "cloze_answer": "달빛"
+    },
+    {
+      "id": "w6046",
+      "korean": "뒷산",
+      "english": "The back side of a mountain",
+      "pos": "명",
+      "rank": 6046,
+      "complexity": "B",
+      "hanja": [
+        "山"
+      ],
+      "breakdown": [
+        {
+          "chunk": "뒷산",
+          "type": "word",
+          "meaning": "뒷산",
+          "color": "text-gray-300"
+        }
+      ],
+      "example_sentence": "뒷산입니다. (The back side of a mountain.)",
+      "cloze_prompt": "___ 입니다. (The back side of a mountain)",
+      "cloze_answer": "뒷산"
+    },
+    {
+      "id": "w6047",
+      "korean": "땜",
+      "english": "because, because of",
+      "pos": "의",
+      "rank": 6047,
+      "complexity": "B",
+      "hanja": [],
+      "breakdown": [
+        {
+          "chunk": "땜",
+          "type": "word",
+          "meaning": "땜",
+          "color": "text-gray-300"
+        }
+      ],
+      "example_sentence": "땜입니다. (because, because of.)",
+      "cloze_prompt": "___ 입니다. (because, because of)",
+      "cloze_answer": "땜"
+    },
+    {
+      "id": "w6049",
+      "korean": "만족하다",
+      "english": "To be content",
+      "pos": "동",
+      "rank": 6049,
+      "complexity": "B",
+      "hanja": [
+        "滿",
+        "足"
+      ],
+      "breakdown": [
+        {
+          "chunk": "만족하",
+          "type": "stem",
+          "meaning": "word stem",
+          "color": "emerald"
+        },
+        {
+          "chunk": "다",
+          "type": "verb_ending",
+          "meaning": "verb ending",
+          "color": "emerald"
+        }
+      ],
+      "example_sentence": "만족하다입니다. (To be content.)",
+      "cloze_prompt": "___ 입니다. (To be content)",
+      "cloze_answer": "만족하다"
+    },
+    {
+      "id": "w6051",
+      "korean": "메다",
+      "english": "Put on one’s shoulder",
+      "pos": "동",
+      "rank": 6051,
+      "complexity": "B",
+      "hanja": [],
+      "breakdown": [
+        {
+          "chunk": "메",
+          "type": "stem",
+          "meaning": "word stem",
+          "color": "emerald"
+        },
+        {
+          "chunk": "다",
+          "type": "verb_ending",
+          "meaning": "verb ending",
+          "color": "emerald"
+        }
+      ],
+      "example_sentence": "메다입니다. (Put on one’s shoulder.)",
+      "cloze_prompt": "___ 입니다. (Put on one’s shoulder)",
+      "cloze_answer": "메다"
+    },
+    {
+      "id": "w6056",
+      "korean": "미인",
+      "english": "A beautiful girl",
+      "pos": "명",
+      "rank": 6056,
+      "complexity": "B",
+      "hanja": [
+        "美",
+        "人"
+      ],
+      "breakdown": [
+        {
+          "chunk": "미인",
+          "type": "word",
+          "meaning": "미인",
+          "color": "text-gray-300"
+        }
+      ],
+      "example_sentence": "미인입니다. (A beautiful girl.)",
+      "cloze_prompt": "___ 입니다. (A beautiful girl)",
+      "cloze_answer": "미인"
+    },
+    {
+      "id": "w6060",
+      "korean": "반지",
+      "english": "Ring",
+      "pos": "명",
+      "rank": 6060,
+      "complexity": "B",
+      "hanja": [
+        "半",
+        "指"
+      ],
+      "breakdown": [
+        {
+          "chunk": "반지",
+          "type": "word",
+          "meaning": "반지",
+          "color": "text-gray-300"
+        }
+      ],
+      "example_sentence": "반지입니다. (Ring.)",
+      "cloze_prompt": "___ 입니다. (Ring)",
+      "cloze_answer": "반지"
+    },
+    {
+      "id": "w6070",
+      "korean": "부르다",
+      "english": "to be full (from eating)",
+      "pos": "형",
+      "rank": 6070,
+      "complexity": "B",
+      "hanja": [],
+      "breakdown": [
+        {
+          "chunk": "부르",
+          "type": "stem",
+          "meaning": "word stem",
+          "color": "emerald"
+        },
+        {
+          "chunk": "다",
+          "type": "verb_ending",
+          "meaning": "verb ending",
+          "color": "emerald"
+        }
+      ],
+      "example_sentence": "부르다입니다. (to be full (from eating).)",
+      "cloze_prompt": "___ 입니다. (to be full (from eating))",
+      "cloze_answer": "부르다"
+    },
+    {
+      "id": "w6075",
+      "korean": "비타민",
+      "english": "Vitamin",
+      "pos": "명",
+      "rank": 6075,
+      "complexity": "B",
+      "hanja": [],
+      "breakdown": [
+        {
+          "chunk": "비타민",
+          "type": "word",
+          "meaning": "비타민",
+          "color": "text-gray-300"
+        }
+      ],
+      "example_sentence": "비타민입니다. (Vitamin.)",
+      "cloze_prompt": "___ 입니다. (Vitamin)",
+      "cloze_answer": "비타민"
+    },
+    {
+      "id": "w6076",
+      "korean": "빌딩",
+      "english": "Building",
+      "pos": "명",
+      "rank": 6076,
+      "complexity": "B",
+      "hanja": [],
+      "breakdown": [
+        {
+          "chunk": "빌딩",
+          "type": "word",
+          "meaning": "빌딩",
+          "color": "text-gray-300"
+        }
+      ],
+      "example_sentence": "빌딩입니다. (Building.)",
+      "cloze_prompt": "___ 입니다. (Building)",
+      "cloze_answer": "빌딩"
+    },
+    {
+      "id": "w6078",
+      "korean": "산속",
+      "english": "The heart of a mountain",
+      "pos": "명",
+      "rank": 6078,
+      "complexity": "B",
+      "hanja": [
+        "山"
+      ],
+      "breakdown": [
+        {
+          "chunk": "산속",
+          "type": "word",
+          "meaning": "산속",
+          "color": "text-gray-300"
+        }
+      ],
+      "example_sentence": "산속입니다. (The heart of a mountain.)",
+      "cloze_prompt": "___ 입니다. (The heart of a mountain)",
+      "cloze_answer": "산속"
+    },
+    {
+      "id": "w6085",
+      "korean": "송이",
+      "english": "A bunch,cluster",
+      "pos": "명",
+      "rank": 6085,
+      "complexity": "B",
+      "hanja": [],
+      "breakdown": [
+        {
+          "chunk": "송",
+          "type": "stem",
+          "meaning": "word stem",
+          "color": "text-gray-300"
+        },
+        {
+          "chunk": "이",
+          "type": "subject_particle",
+          "meaning": "subject particle",
+          "color": "cyan"
+        }
+      ],
+      "example_sentence": "송이입니다. (A bunch,cluster.)",
+      "cloze_prompt": "___ 입니다. (A bunch,cluster)",
+      "cloze_answer": "송이"
+    },
+    {
+      "id": "w6091",
+      "korean": "식초",
+      "english": "Vinegar",
+      "pos": "명",
+      "rank": 6091,
+      "complexity": "B",
+      "hanja": [
+        "食",
+        "醋"
+      ],
+      "breakdown": [
+        {
+          "chunk": "식초",
+          "type": "word",
+          "meaning": "식초",
+          "color": "text-gray-300"
+        }
+      ],
+      "example_sentence": "식초입니다. (Vinegar.)",
+      "cloze_prompt": "___ 입니다. (Vinegar)",
+      "cloze_answer": "식초"
+    },
+    {
+      "id": "w6095",
+      "korean": "심부름",
+      "english": "Errand",
+      "pos": "명",
+      "rank": 6095,
+      "complexity": "B",
+      "hanja": [],
+      "breakdown": [
+        {
+          "chunk": "심부름",
+          "type": "word",
+          "meaning": "심부름",
+          "color": "text-gray-300"
+        }
+      ],
+      "example_sentence": "심부름입니다. (Errand.)",
+      "cloze_prompt": "___ 입니다. (Errand)",
+      "cloze_answer": "심부름"
+    },
+    {
+      "id": "w6098",
+      "korean": "야외",
+      "english": "The fields, the outskirts",
+      "pos": "명",
+      "rank": 6098,
+      "complexity": "B",
+      "hanja": [
+        "野",
+        "外"
+      ],
+      "breakdown": [
+        {
+          "chunk": "야외",
+          "type": "word",
+          "meaning": "야외",
+          "color": "text-gray-300"
+        }
+      ],
+      "example_sentence": "야외입니다. (The fields, the outskirts.)",
+      "cloze_prompt": "___ 입니다. (The fields, the outskirts)",
+      "cloze_answer": "야외"
+    },
+    {
+      "id": "w6107",
+      "korean": "옆집",
+      "english": "The house next door",
+      "pos": "명",
+      "rank": 6107,
+      "complexity": "B",
+      "hanja": [],
+      "breakdown": [
+        {
+          "chunk": "옆집",
+          "type": "word",
+          "meaning": "옆집",
+          "color": "text-gray-300"
+        }
+      ],
+      "example_sentence": "옆집입니다. (The house next door.)",
+      "cloze_prompt": "___ 입니다. (The house next door)",
+      "cloze_answer": "옆집"
+    }
+  ],
+  "blueprint": [
+    "Tier 3 vocabulary (Complexity B)",
+    "Intermediate patterns and less frequent words",
+    "Review frequently to maintain retention",
+    "Combine with Tiers 1-2 for comprehensive drills"
+  ],
+  "mode": "pattern_recognition"
+}

@@ -1,0 +1,769 @@
+{
+  "id": "ch180",
+  "chapter": 180,
+  "title": "Tier C Batch 87",
+  "tier": 4,
+  "word_count": 30,
+  "cards": [
+    {
+      "id": "w9999_069",
+      "korean": "벗꽃",
+      "english": "cherry blossom",
+      "pos": "noun",
+      "rank": 9999,
+      "complexity": "C",
+      "hanja": [],
+      "breakdown": [
+        {
+          "chunk": "벗꽃",
+          "type": "word",
+          "meaning": "벗꽃",
+          "color": "text-gray-300"
+        }
+      ],
+      "example_sentence": "이것은 벗꽃이에요. (This is a cherry blossom.)",
+      "cloze_prompt": "이것은 ___이에요. (cherry blossom)",
+      "cloze_answer": "벗꽃"
+    },
+    {
+      "id": "w9999_070",
+      "korean": "공화국의 영원한 주석",
+      "english": "Eternal President of the Republic",
+      "pos": "noun",
+      "rank": 9999,
+      "complexity": "C",
+      "hanja": [
+        "共",
+        "和",
+        "國",
+        "永",
+        "遠",
+        "主",
+        "席"
+      ],
+      "breakdown": [
+        {
+          "chunk": "공화국의 영원한 주석",
+          "type": "word",
+          "meaning": "공화국의 영원한 주석",
+          "color": "text-gray-300"
+        }
+      ],
+      "example_sentence": "이것은 공화국의 영원한 주석이에요. (This is a Eternal President of the Republic.)",
+      "cloze_prompt": "이것은 ___이에요. (Eternal President of the Republic)",
+      "cloze_answer": "공화국의 영원한 주석"
+    },
+    {
+      "id": "w9999_071",
+      "korean": "영원한 주석 김일성",
+      "english": "Kim Il-Sung",
+      "pos": "Name",
+      "rank": 9999,
+      "complexity": "C",
+      "hanja": [
+        "金",
+        "日",
+        "成"
+      ],
+      "breakdown": [
+        {
+          "chunk": "영원한 주석 김일성",
+          "type": "word",
+          "meaning": "영원한 주석 김일성",
+          "color": "text-gray-300"
+        }
+      ],
+      "example_sentence": "영원한 주석 김일성입니다. (Kim Il-Sung.)",
+      "cloze_prompt": "___ 입니다. (Kim Il-Sung)",
+      "cloze_answer": "영원한 주석 김일성"
+    },
+    {
+      "id": "w9999_072",
+      "korean": "김정일",
+      "english": "Kim Jong-Il",
+      "pos": "Name",
+      "rank": 9999,
+      "complexity": "C",
+      "hanja": [
+        "金",
+        "正",
+        "日"
+      ],
+      "breakdown": [
+        {
+          "chunk": "김정일",
+          "type": "word",
+          "meaning": "김정일",
+          "color": "text-gray-300"
+        }
+      ],
+      "example_sentence": "김정일입니다. (Kim Jong-Il.)",
+      "cloze_prompt": "___ 입니다. (Kim Jong-Il)",
+      "cloze_answer": "김정일"
+    },
+    {
+      "id": "w9999_073",
+      "korean": "최고령도자",
+      "english": "Supreme Leader",
+      "pos": "noun",
+      "rank": 9999,
+      "complexity": "C",
+      "hanja": [
+        "最",
+        "高",
+        "齡",
+        "道",
+        "者"
+      ],
+      "breakdown": [
+        {
+          "chunk": "최고령도자",
+          "type": "word",
+          "meaning": "최고령도자",
+          "color": "text-gray-300"
+        }
+      ],
+      "example_sentence": "이것은 최고령도자이에요. (This is a Supreme Leader.)",
+      "cloze_prompt": "이것은 ___이에요. (Supreme Leader)",
+      "cloze_answer": "최고령도자"
+    },
+    {
+      "id": "w9999_074",
+      "korean": "위대한 수령",
+      "english": "Great Leader",
+      "pos": "noun",
+      "rank": 9999,
+      "complexity": "C",
+      "hanja": [
+        "偉",
+        "大",
+        "首",
+        "領"
+      ],
+      "breakdown": [
+        {
+          "chunk": "위대한 수령",
+          "type": "word",
+          "meaning": "위대한 수령",
+          "color": "text-gray-300"
+        }
+      ],
+      "example_sentence": "이것은 위대한 수령이에요. (This is a Great Leader.)",
+      "cloze_prompt": "이것은 ___이에요. (Great Leader)",
+      "cloze_answer": "위대한 수령"
+    },
+    {
+      "id": "w9999_075",
+      "korean": "친애하는 령도자",
+      "english": "Dear Leader",
+      "pos": "noun",
+      "rank": 9999,
+      "complexity": "C",
+      "hanja": [
+        "親",
+        "愛",
+        "領",
+        "導",
+        "者"
+      ],
+      "breakdown": [
+        {
+          "chunk": "친애하는 령도자",
+          "type": "word",
+          "meaning": "친애하는 령도자",
+          "color": "text-gray-300"
+        }
+      ],
+      "example_sentence": "이것은 친애하는 령도자이에요. (This is a Dear Leader.)",
+      "cloze_prompt": "이것은 ___이에요. (Dear Leader)",
+      "cloze_answer": "친애하는 령도자"
+    },
+    {
+      "id": "w9999_076",
+      "korean": "김정은",
+      "english": "Kim Jong-Un",
+      "pos": "Name",
+      "rank": 9999,
+      "complexity": "C",
+      "hanja": [
+        "金",
+        "正",
+        "恩"
+      ],
+      "breakdown": [
+        {
+          "chunk": "김정",
+          "type": "stem",
+          "meaning": "word stem",
+          "color": "text-gray-300"
+        },
+        {
+          "chunk": "은",
+          "type": "topic_particle",
+          "meaning": "topic particle",
+          "color": "amber"
+        }
+      ],
+      "example_sentence": "김정은입니다. (Kim Jong-Un.)",
+      "cloze_prompt": "___ 입니다. (Kim Jong-Un)",
+      "cloze_answer": "김정은"
+    },
+    {
+      "id": "w9999_077",
+      "korean": "조국해방전쟁",
+      "english": "Korean War",
+      "pos": "Name",
+      "rank": 9999,
+      "complexity": "C",
+      "hanja": [
+        "祖",
+        "國",
+        "解",
+        "放",
+        "戰",
+        "爭"
+      ],
+      "breakdown": [
+        {
+          "chunk": "조국해방전쟁",
+          "type": "word",
+          "meaning": "조국해방전쟁",
+          "color": "text-gray-300"
+        }
+      ],
+      "example_sentence": "조국해방전쟁입니다. (Korean War.)",
+      "cloze_prompt": "___ 입니다. (Korean War)",
+      "cloze_answer": "조국해방전쟁"
+    },
+    {
+      "id": "w9999_078",
+      "korean": "주체",
+      "english": "Juche (ideology of North Korea)",
+      "pos": "noun",
+      "rank": 9999,
+      "complexity": "C",
+      "hanja": [
+        "主",
+        "體"
+      ],
+      "breakdown": [
+        {
+          "chunk": "주체",
+          "type": "word",
+          "meaning": "주체",
+          "color": "text-gray-300"
+        }
+      ],
+      "example_sentence": "이것은 주체이에요. (This is a Juche (ideology of North Korea).)",
+      "cloze_prompt": "이것은 ___이에요. (Juche (ideology of North Korea))",
+      "cloze_answer": "주체"
+    },
+    {
+      "id": "w9999_079",
+      "korean": "아리랑",
+      "english": "Arirang, famous Korean folk song in North and South",
+      "pos": "Name",
+      "rank": 9999,
+      "complexity": "C",
+      "hanja": [],
+      "breakdown": [
+        {
+          "chunk": "아리랑",
+          "type": "word",
+          "meaning": "아리랑",
+          "color": "text-gray-300"
+        }
+      ],
+      "example_sentence": "아리랑입니다. (Arirang, famous Korean folk song in North and South.)",
+      "cloze_prompt": "___ 입니다. (Arirang, famous Korean folk song in North and South)",
+      "cloze_answer": "아리랑"
+    },
+    {
+      "id": "w9999_080",
+      "korean": "맵시난다",
+      "english": "stylish, cool (North)",
+      "pos": "adjective",
+      "rank": 9999,
+      "complexity": "C",
+      "hanja": [],
+      "breakdown": [
+        {
+          "chunk": "맵시난",
+          "type": "stem",
+          "meaning": "word stem",
+          "color": "emerald"
+        },
+        {
+          "chunk": "다",
+          "type": "verb_ending",
+          "meaning": "verb ending",
+          "color": "emerald"
+        }
+      ],
+      "example_sentence": "이것은 맵시난다해요. (This is stylish, cool (North).)",
+      "cloze_prompt": "이것은 ___해요. (stylish, cool (North))",
+      "cloze_answer": "맵시난"
+    },
+    {
+      "id": "w9999_081",
+      "korean": "일없습니다",
+      "english": "\"No worries\" (North) \"That's useless\" (South)",
+      "pos": "expression",
+      "rank": 9999,
+      "complexity": "C",
+      "hanja": [],
+      "breakdown": [
+        {
+          "chunk": "일없습니",
+          "type": "stem",
+          "meaning": "word stem",
+          "color": "emerald"
+        },
+        {
+          "chunk": "다",
+          "type": "verb_ending",
+          "meaning": "verb ending",
+          "color": "emerald"
+        }
+      ],
+      "example_sentence": "일없습니다입니다. (\"No worries\" (North) \"That's useless\" (South).)",
+      "cloze_prompt": "___ 입니다. (\"No worries\" (North) \"That's useless\" (South))",
+      "cloze_answer": "일없습니다"
+    },
+    {
+      "id": "w10002",
+      "korean": "라이벌",
+      "english": "rival, rivalry",
+      "pos": "명",
+      "rank": 10002,
+      "complexity": "C",
+      "hanja": [],
+      "breakdown": [
+        {
+          "chunk": "라이벌",
+          "type": "word",
+          "meaning": "라이벌",
+          "color": "text-gray-300"
+        }
+      ],
+      "example_sentence": "라이벌입니다. (rival, rivalry.)",
+      "cloze_prompt": "___ 입니다. (rival, rivalry)",
+      "cloze_answer": "라이벌"
+    },
+    {
+      "id": "w10013",
+      "korean": "매번",
+      "english": "Every time",
+      "pos": "부",
+      "rank": 10013,
+      "complexity": "C",
+      "hanja": [
+        "每",
+        "番"
+      ],
+      "breakdown": [
+        {
+          "chunk": "매번",
+          "type": "word",
+          "meaning": "매번",
+          "color": "text-gray-300"
+        }
+      ],
+      "example_sentence": "매번입니다. (Every time.)",
+      "cloze_prompt": "___ 입니다. (Every time)",
+      "cloze_answer": "매번"
+    },
+    {
+      "id": "w10024",
+      "korean": "무관심하다",
+      "english": "Be indifferent to",
+      "pos": "형",
+      "rank": 10024,
+      "complexity": "C",
+      "hanja": [
+        "無",
+        "關",
+        "心"
+      ],
+      "breakdown": [
+        {
+          "chunk": "무관심하",
+          "type": "stem",
+          "meaning": "word stem",
+          "color": "emerald"
+        },
+        {
+          "chunk": "다",
+          "type": "verb_ending",
+          "meaning": "verb ending",
+          "color": "emerald"
+        }
+      ],
+      "example_sentence": "무관심하다입니다. (Be indifferent to.)",
+      "cloze_prompt": "___ 입니다. (Be indifferent to)",
+      "cloze_answer": "무관심하다"
+    },
+    {
+      "id": "w10027",
+      "korean": "무사하다",
+      "english": "Be safe, peaceful",
+      "pos": "형",
+      "rank": 10027,
+      "complexity": "C",
+      "hanja": [
+        "無",
+        "事"
+      ],
+      "breakdown": [
+        {
+          "chunk": "무사하",
+          "type": "stem",
+          "meaning": "word stem",
+          "color": "emerald"
+        },
+        {
+          "chunk": "다",
+          "type": "verb_ending",
+          "meaning": "verb ending",
+          "color": "emerald"
+        }
+      ],
+      "example_sentence": "무사하다입니다. (Be safe, peaceful.)",
+      "cloze_prompt": "___ 입니다. (Be safe, peaceful)",
+      "cloze_answer": "무사하다"
+    },
+    {
+      "id": "w10051",
+      "korean": "번역하다",
+      "english": "To translate",
+      "pos": "동",
+      "rank": 10051,
+      "complexity": "C",
+      "hanja": [
+        "飜",
+        "譯"
+      ],
+      "breakdown": [
+        {
+          "chunk": "번역하",
+          "type": "stem",
+          "meaning": "word stem",
+          "color": "emerald"
+        },
+        {
+          "chunk": "다",
+          "type": "verb_ending",
+          "meaning": "verb ending",
+          "color": "emerald"
+        }
+      ],
+      "example_sentence": "번역하다입니다. (To translate.)",
+      "cloze_prompt": "___ 입니다. (To translate)",
+      "cloze_answer": "번역하다"
+    },
+    {
+      "id": "w10058",
+      "korean": "병아리",
+      "english": "Chick, baby chicken",
+      "pos": "명",
+      "rank": 10058,
+      "complexity": "C",
+      "hanja": [],
+      "breakdown": [
+        {
+          "chunk": "병아리",
+          "type": "word",
+          "meaning": "병아리",
+          "color": "text-gray-300"
+        }
+      ],
+      "example_sentence": "병아리입니다. (Chick, baby chicken.)",
+      "cloze_prompt": "___ 입니다. (Chick, baby chicken)",
+      "cloze_answer": "병아리"
+    },
+    {
+      "id": "w10070",
+      "korean": "부피",
+      "english": "bulk,size",
+      "pos": "명",
+      "rank": 10070,
+      "complexity": "C",
+      "hanja": [],
+      "breakdown": [
+        {
+          "chunk": "부피",
+          "type": "word",
+          "meaning": "부피",
+          "color": "text-gray-300"
+        }
+      ],
+      "example_sentence": "부피입니다. (bulk,size.)",
+      "cloze_prompt": "___ 입니다. (bulk,size)",
+      "cloze_answer": "부피"
+    },
+    {
+      "id": "w10077",
+      "korean": "비기다",
+      "english": "End in a tie, to be even-even. Same as 무승부를 기록하다",
+      "pos": "동",
+      "rank": 10077,
+      "complexity": "C",
+      "hanja": [],
+      "breakdown": [
+        {
+          "chunk": "비기",
+          "type": "stem",
+          "meaning": "word stem",
+          "color": "emerald"
+        },
+        {
+          "chunk": "다",
+          "type": "verb_ending",
+          "meaning": "verb ending",
+          "color": "emerald"
+        }
+      ],
+      "example_sentence": "비기다입니다. (End in a tie, to be even-even. Same as 무승부를 기록하다.)",
+      "cloze_prompt": "___ 입니다. (End in a tie, to be even-even. Same as 무승부를 기록하다)",
+      "cloze_answer": "비기다"
+    },
+    {
+      "id": "w10093",
+      "korean": "생활용품",
+      "english": "Necessities for daily life",
+      "pos": "명",
+      "rank": 10093,
+      "complexity": "C",
+      "hanja": [
+        "生",
+        "活",
+        "用",
+        "品"
+      ],
+      "breakdown": [
+        {
+          "chunk": "생활용품",
+          "type": "word",
+          "meaning": "생활용품",
+          "color": "text-gray-300"
+        }
+      ],
+      "example_sentence": "생활용품입니다. (Necessities for daily life.)",
+      "cloze_prompt": "___ 입니다. (Necessities for daily life)",
+      "cloze_answer": "생활용품"
+    },
+    {
+      "id": "w10106",
+      "korean": "섹시하다",
+      "english": "To be sexy",
+      "pos": "형",
+      "rank": 10106,
+      "complexity": "C",
+      "hanja": [],
+      "breakdown": [
+        {
+          "chunk": "섹시하",
+          "type": "stem",
+          "meaning": "word stem",
+          "color": "emerald"
+        },
+        {
+          "chunk": "다",
+          "type": "verb_ending",
+          "meaning": "verb ending",
+          "color": "emerald"
+        }
+      ],
+      "example_sentence": "섹시하다입니다. (To be sexy.)",
+      "cloze_prompt": "___ 입니다. (To be sexy)",
+      "cloze_answer": "섹시하다"
+    },
+    {
+      "id": "w10110",
+      "korean": "소비하다",
+      "english": "to consume, spend (time or money)",
+      "pos": "동",
+      "rank": 10110,
+      "complexity": "C",
+      "hanja": [
+        "消",
+        "費"
+      ],
+      "breakdown": [
+        {
+          "chunk": "소비하",
+          "type": "stem",
+          "meaning": "word stem",
+          "color": "emerald"
+        },
+        {
+          "chunk": "다",
+          "type": "verb_ending",
+          "meaning": "verb ending",
+          "color": "emerald"
+        }
+      ],
+      "example_sentence": "소비하다입니다. (to consume, spend (time or money).)",
+      "cloze_prompt": "___ 입니다. (to consume, spend (time or money))",
+      "cloze_answer": "소비하다"
+    },
+    {
+      "id": "w10119",
+      "korean": "수리하다",
+      "english": "repair,mending",
+      "pos": "동",
+      "rank": 10119,
+      "complexity": "C",
+      "hanja": [
+        "修",
+        "理"
+      ],
+      "breakdown": [
+        {
+          "chunk": "수리하",
+          "type": "stem",
+          "meaning": "word stem",
+          "color": "emerald"
+        },
+        {
+          "chunk": "다",
+          "type": "verb_ending",
+          "meaning": "verb ending",
+          "color": "emerald"
+        }
+      ],
+      "example_sentence": "수리하다입니다. (repair,mending.)",
+      "cloze_prompt": "___ 입니다. (repair,mending)",
+      "cloze_answer": "수리하다"
+    },
+    {
+      "id": "w10131",
+      "korean": "식료품",
+      "english": "Articles for food",
+      "pos": "명",
+      "rank": 10131,
+      "complexity": "C",
+      "hanja": [
+        "食",
+        "料",
+        "品"
+      ],
+      "breakdown": [
+        {
+          "chunk": "식료품",
+          "type": "word",
+          "meaning": "식료품",
+          "color": "text-gray-300"
+        }
+      ],
+      "example_sentence": "식료품입니다. (Articles for food.)",
+      "cloze_prompt": "___ 입니다. (Articles for food)",
+      "cloze_answer": "식료품"
+    },
+    {
+      "id": "w10132",
+      "korean": "식히다",
+      "english": "To cool, let cool. 차게 하다",
+      "pos": "동",
+      "rank": 10132,
+      "complexity": "C",
+      "hanja": [],
+      "breakdown": [
+        {
+          "chunk": "식히",
+          "type": "stem",
+          "meaning": "word stem",
+          "color": "emerald"
+        },
+        {
+          "chunk": "다",
+          "type": "verb_ending",
+          "meaning": "verb ending",
+          "color": "emerald"
+        }
+      ],
+      "example_sentence": "식히다입니다. (To cool, let cool. 차게 하다.)",
+      "cloze_prompt": "___ 입니다. (To cool, let cool. 차게 하다)",
+      "cloze_answer": "식히다"
+    },
+    {
+      "id": "w10149",
+      "korean": "얼리다",
+      "english": "Freeze, make ice",
+      "pos": "동",
+      "rank": 10149,
+      "complexity": "C",
+      "hanja": [],
+      "breakdown": [
+        {
+          "chunk": "얼리",
+          "type": "stem",
+          "meaning": "word stem",
+          "color": "emerald"
+        },
+        {
+          "chunk": "다",
+          "type": "verb_ending",
+          "meaning": "verb ending",
+          "color": "emerald"
+        }
+      ],
+      "example_sentence": "얼리다입니다. (Freeze, make ice.)",
+      "cloze_prompt": "___ 입니다. (Freeze, make ice)",
+      "cloze_answer": "얼리다"
+    },
+    {
+      "id": "w10168",
+      "korean": "올가을",
+      "english": "This fall",
+      "pos": "명",
+      "rank": 10168,
+      "complexity": "C",
+      "hanja": [],
+      "breakdown": [
+        {
+          "chunk": "올가",
+          "type": "stem",
+          "meaning": "word stem",
+          "color": "text-gray-300"
+        },
+        {
+          "chunk": "을",
+          "type": "object_particle",
+          "meaning": "object particle",
+          "color": "cyan"
+        }
+      ],
+      "example_sentence": "올가을입니다. (This fall.)",
+      "cloze_prompt": "___ 입니다. (This fall)",
+      "cloze_answer": "올가을"
+    },
+    {
+      "id": "w10169",
+      "korean": "와이셔츠",
+      "english": "A white dress shirt",
+      "pos": "명",
+      "rank": 10169,
+      "complexity": "C",
+      "hanja": [],
+      "breakdown": [
+        {
+          "chunk": "와이셔츠",
+          "type": "word",
+          "meaning": "와이셔츠",
+          "color": "text-gray-300"
+        }
+      ],
+      "example_sentence": "와이셔츠입니다. (A white dress shirt.)",
+      "cloze_prompt": "___ 입니다. (A white dress shirt)",
+      "cloze_answer": "와이셔츠"
+    }
+  ],
+  "blueprint": [
+    "Tier 4 vocabulary (Complexity C)",
+    "Advanced and specialized vocabulary",
+    "Build comprehensive lexical coverage",
+    "Use for context-rich reading practice"
+  ],
+  "mode": "pattern_recognition"
+}

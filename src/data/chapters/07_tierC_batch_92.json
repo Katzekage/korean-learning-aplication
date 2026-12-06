@@ -1,0 +1,410 @@
+{
+  "id": "ch185",
+  "chapter": 185,
+  "title": "Tier C Batch 92",
+  "tier": 4,
+  "word_count": 17,
+  "cards": [
+    {
+      "id": "w28175",
+      "korean": "어저께",
+      "english": "Yesterday",
+      "pos": "명",
+      "rank": 28175,
+      "complexity": "C",
+      "hanja": [],
+      "breakdown": [
+        {
+          "chunk": "어저께",
+          "type": "word",
+          "meaning": "어저께",
+          "color": "text-gray-300"
+        }
+      ],
+      "example_sentence": "어저께입니다. (Yesterday.)",
+      "cloze_prompt": "___ 입니다. (Yesterday)",
+      "cloze_answer": "어저께"
+    },
+    {
+      "id": "w28337",
+      "korean": "예습",
+      "english": "Preparation of lessons",
+      "pos": "명",
+      "rank": 28337,
+      "complexity": "C",
+      "hanja": [
+        "豫",
+        "習"
+      ],
+      "breakdown": [
+        {
+          "chunk": "예습",
+          "type": "word",
+          "meaning": "예습",
+          "color": "text-gray-300"
+        }
+      ],
+      "example_sentence": "예습입니다. (Preparation of lessons.)",
+      "cloze_prompt": "___ 입니다. (Preparation of lessons)",
+      "cloze_answer": "예습"
+    },
+    {
+      "id": "w28338",
+      "korean": "예습하다",
+      "english": "To prepare lessons, rehearse",
+      "pos": "동",
+      "rank": 28338,
+      "complexity": "C",
+      "hanja": [
+        "豫",
+        "習"
+      ],
+      "breakdown": [
+        {
+          "chunk": "예습하",
+          "type": "stem",
+          "meaning": "word stem",
+          "color": "emerald"
+        },
+        {
+          "chunk": "다",
+          "type": "verb_ending",
+          "meaning": "verb ending",
+          "color": "emerald"
+        }
+      ],
+      "example_sentence": "예습하다입니다. (To prepare lessons, rehearse.)",
+      "cloze_prompt": "___ 입니다. (To prepare lessons, rehearse)",
+      "cloze_answer": "예습하다"
+    },
+    {
+      "id": "w29478",
+      "korean": "출석하다",
+      "english": "attendance,presence",
+      "pos": "동",
+      "rank": 29478,
+      "complexity": "C",
+      "hanja": [
+        "出",
+        "席"
+      ],
+      "breakdown": [
+        {
+          "chunk": "출석하",
+          "type": "stem",
+          "meaning": "word stem",
+          "color": "emerald"
+        },
+        {
+          "chunk": "다",
+          "type": "verb_ending",
+          "meaning": "verb ending",
+          "color": "emerald"
+        }
+      ],
+      "example_sentence": "출석하다입니다. (attendance,presence.)",
+      "cloze_prompt": "___ 입니다. (attendance,presence)",
+      "cloze_answer": "출석하다"
+    },
+    {
+      "id": "w29578",
+      "korean": "큰어머니",
+      "english": "The wife of the elder brother of one’s father",
+      "pos": "명",
+      "rank": 29578,
+      "complexity": "C",
+      "hanja": [],
+      "breakdown": [
+        {
+          "chunk": "큰어머니",
+          "type": "word",
+          "meaning": "큰어머니",
+          "color": "text-gray-300"
+        }
+      ],
+      "example_sentence": "큰어머니입니다. (The wife of the elder brother of one’s father.)",
+      "cloze_prompt": "___ 입니다. (The wife of the elder brother of one’s father)",
+      "cloze_answer": "큰어머니"
+    },
+    {
+      "id": "w32365",
+      "korean": "멍멍",
+      "english": "A bruise",
+      "pos": "부",
+      "rank": 32365,
+      "complexity": "C",
+      "hanja": [],
+      "breakdown": [
+        {
+          "chunk": "멍멍",
+          "type": "word",
+          "meaning": "멍멍",
+          "color": "text-gray-300"
+        }
+      ],
+      "example_sentence": "멍멍입니다. (A bruise.)",
+      "cloze_prompt": "___ 입니다. (A bruise)",
+      "cloze_answer": "멍멍"
+    },
+    {
+      "id": "w33246",
+      "korean": "분필",
+      "english": "Chalk",
+      "pos": "명",
+      "rank": 33246,
+      "complexity": "C",
+      "hanja": [
+        "粉",
+        "筆"
+      ],
+      "breakdown": [
+        {
+          "chunk": "분필",
+          "type": "word",
+          "meaning": "분필",
+          "color": "text-gray-300"
+        }
+      ],
+      "example_sentence": "분필입니다. (Chalk.)",
+      "cloze_prompt": "___ 입니다. (Chalk)",
+      "cloze_answer": "분필"
+    },
+    {
+      "id": "w34677",
+      "korean": "약혼자",
+      "english": "A fiance, an engaged person",
+      "pos": "명",
+      "rank": 34677,
+      "complexity": "C",
+      "hanja": [
+        "約",
+        "婚",
+        "者"
+      ],
+      "breakdown": [
+        {
+          "chunk": "약혼자",
+          "type": "word",
+          "meaning": "약혼자",
+          "color": "text-gray-300"
+        }
+      ],
+      "example_sentence": "약혼자입니다. (A fiance, an engaged person.)",
+      "cloze_prompt": "___ 입니다. (A fiance, an engaged person)",
+      "cloze_answer": "약혼자"
+    },
+    {
+      "id": "w35141",
+      "korean": "외과",
+      "english": "Surgery",
+      "pos": "명",
+      "rank": 35141,
+      "complexity": "C",
+      "hanja": [
+        "外",
+        "科"
+      ],
+      "breakdown": [
+        {
+          "chunk": "외과",
+          "type": "word",
+          "meaning": "외과",
+          "color": "text-gray-300"
+        }
+      ],
+      "example_sentence": "외과입니다. (Surgery.)",
+      "cloze_prompt": "___ 입니다. (Surgery)",
+      "cloze_answer": "외과"
+    },
+    {
+      "id": "w36191",
+      "korean": "제과점",
+      "english": "Confectionary store",
+      "pos": "명",
+      "rank": 36191,
+      "complexity": "C",
+      "hanja": [
+        "製",
+        "菓",
+        "店"
+      ],
+      "breakdown": [
+        {
+          "chunk": "제과점",
+          "type": "word",
+          "meaning": "제과점",
+          "color": "text-gray-300"
+        }
+      ],
+      "example_sentence": "제과점입니다. (Confectionary store.)",
+      "cloze_prompt": "___ 입니다. (Confectionary store)",
+      "cloze_answer": "제과점"
+    },
+    {
+      "id": "w36464",
+      "korean": "중식",
+      "english": "Chinese food",
+      "pos": "명",
+      "rank": 36464,
+      "complexity": "C",
+      "hanja": [
+        "中",
+        "食"
+      ],
+      "breakdown": [
+        {
+          "chunk": "중식",
+          "type": "word",
+          "meaning": "중식",
+          "color": "text-gray-300"
+        }
+      ],
+      "example_sentence": "중식입니다. (Chinese food.)",
+      "cloze_prompt": "___ 입니다. (Chinese food)",
+      "cloze_answer": "중식"
+    },
+    {
+      "id": "w37160",
+      "korean": "케첩",
+      "english": "Ketchup",
+      "pos": "명",
+      "rank": 37160,
+      "complexity": "C",
+      "hanja": [],
+      "breakdown": [
+        {
+          "chunk": "케첩",
+          "type": "word",
+          "meaning": "케첩",
+          "color": "text-gray-300"
+        }
+      ],
+      "example_sentence": "케첩입니다. (Ketchup.)",
+      "cloze_prompt": "___ 입니다. (Ketchup)",
+      "cloze_answer": "케첩"
+    },
+    {
+      "id": "w37520",
+      "korean": "편의점",
+      "english": "Convenient store",
+      "pos": "명",
+      "rank": 37520,
+      "complexity": "C",
+      "hanja": [
+        "便",
+        "宜",
+        "店"
+      ],
+      "breakdown": [
+        {
+          "chunk": "편의점",
+          "type": "word",
+          "meaning": "편의점",
+          "color": "text-gray-300"
+        }
+      ],
+      "example_sentence": "편의점입니다. (Convenient store.)",
+      "cloze_prompt": "___ 입니다. (Convenient store)",
+      "cloze_answer": "편의점"
+    },
+    {
+      "id": "w44499",
+      "korean": "미용실",
+      "english": "Beauty salon",
+      "pos": "명",
+      "rank": 44499,
+      "complexity": "C",
+      "hanja": [
+        "美",
+        "容",
+        "室"
+      ],
+      "breakdown": [
+        {
+          "chunk": "미용실",
+          "type": "word",
+          "meaning": "미용실",
+          "color": "text-gray-300"
+        }
+      ],
+      "example_sentence": "미용실입니다. (Beauty salon.)",
+      "cloze_prompt": "___ 입니다. (Beauty salon)",
+      "cloze_answer": "미용실"
+    },
+    {
+      "id": "w52043",
+      "korean": "일식",
+      "english": "Japanese food",
+      "pos": "명",
+      "rank": 52043,
+      "complexity": "C",
+      "hanja": [
+        "日",
+        "食"
+      ],
+      "breakdown": [
+        {
+          "chunk": "일식",
+          "type": "word",
+          "meaning": "일식",
+          "color": "text-gray-300"
+        }
+      ],
+      "example_sentence": "일식입니다. (Japanese food.)",
+      "cloze_prompt": "___ 입니다. (Japanese food)",
+      "cloze_answer": "일식"
+    },
+    {
+      "id": "w52406",
+      "korean": "작은딸",
+      "english": "Younger daughter",
+      "pos": "명",
+      "rank": 52406,
+      "complexity": "C",
+      "hanja": [],
+      "breakdown": [
+        {
+          "chunk": "작은딸",
+          "type": "word",
+          "meaning": "작은딸",
+          "color": "text-gray-300"
+        }
+      ],
+      "example_sentence": "작은딸입니다. (Younger daughter.)",
+      "cloze_prompt": "___ 입니다. (Younger daughter)",
+      "cloze_answer": "작은딸"
+    },
+    {
+      "id": "w55056",
+      "korean": "초등학생",
+      "english": "An elementary school student",
+      "pos": "명",
+      "rank": 55056,
+      "complexity": "C",
+      "hanja": [
+        "初",
+        "等",
+        "學",
+        "生"
+      ],
+      "breakdown": [
+        {
+          "chunk": "초등학생",
+          "type": "word",
+          "meaning": "초등학생",
+          "color": "text-gray-300"
+        }
+      ],
+      "example_sentence": "초등학생입니다. (An elementary school student.)",
+      "cloze_prompt": "___ 입니다. (An elementary school student)",
+      "cloze_answer": "초등학생"
+    }
+  ],
+  "blueprint": [
+    "Tier 4 vocabulary (Complexity C)",
+    "Advanced and specialized vocabulary",
+    "Build comprehensive lexical coverage",
+    "Use for context-rich reading practice"
+  ],
+  "mode": "pattern_recognition"
+}

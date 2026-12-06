@@ -1,0 +1,250 @@
+{
+  "id": "ch24",
+  "chapter": 24,
+  "title": "Tier A Batch 23",
+  "tier": 2,
+  "word_count": 11,
+  "cards": [
+    {
+      "id": "w21340",
+      "korean": "예순",
+      "english": "Sixty",
+      "pos": "수",
+      "rank": 21340,
+      "complexity": "A",
+      "hanja": [],
+      "breakdown": [
+        {
+          "chunk": "예순",
+          "type": "word",
+          "meaning": "예순",
+          "color": "text-gray-300"
+        }
+      ],
+      "example_sentence": "예순입니다. (Sixty.)",
+      "cloze_prompt": "___ 입니다. (Sixty)",
+      "cloze_answer": "예순"
+    },
+    {
+      "id": "w21348",
+      "korean": "오",
+      "english": "five",
+      "pos": "수",
+      "rank": 21348,
+      "complexity": "A",
+      "hanja": [
+        "五"
+      ],
+      "breakdown": [
+        {
+          "chunk": "오",
+          "type": "word",
+          "meaning": "오",
+          "color": "text-gray-300"
+        }
+      ],
+      "example_sentence": "오입니다. (five.)",
+      "cloze_prompt": "___ 입니다. (five)",
+      "cloze_answer": "오"
+    },
+    {
+      "id": "w24036",
+      "korean": "십",
+      "english": "10",
+      "pos": "수",
+      "rank": 24036,
+      "complexity": "A",
+      "hanja": [
+        "十"
+      ],
+      "breakdown": [
+        {
+          "chunk": "십",
+          "type": "word",
+          "meaning": "십",
+          "color": "text-gray-300"
+        }
+      ],
+      "example_sentence": "십입니다. (10.)",
+      "cloze_prompt": "___ 입니다. (10)",
+      "cloze_answer": "십"
+    },
+    {
+      "id": "w24937",
+      "korean": "천",
+      "english": "thousand",
+      "pos": "수",
+      "rank": 24937,
+      "complexity": "A",
+      "hanja": [
+        "千"
+      ],
+      "breakdown": [
+        {
+          "chunk": "천",
+          "type": "word",
+          "meaning": "천",
+          "color": "text-gray-300"
+        }
+      ],
+      "example_sentence": "천입니다. (thousand.)",
+      "cloze_prompt": "___ 입니다. (thousand)",
+      "cloze_answer": "천"
+    },
+    {
+      "id": "w27846",
+      "korean": "쉰",
+      "english": "50",
+      "pos": "수",
+      "rank": 27846,
+      "complexity": "A",
+      "hanja": [],
+      "breakdown": [
+        {
+          "chunk": "쉰",
+          "type": "word",
+          "meaning": "쉰",
+          "color": "text-gray-300"
+        }
+      ],
+      "example_sentence": "쉰입니다. (50.)",
+      "cloze_prompt": "___ 입니다. (50)",
+      "cloze_answer": "쉰"
+    },
+    {
+      "id": "w28580",
+      "korean": "육십",
+      "english": "Sixty",
+      "pos": "수",
+      "rank": 28580,
+      "complexity": "A",
+      "hanja": [
+        "十"
+      ],
+      "breakdown": [
+        {
+          "chunk": "육십",
+          "type": "word",
+          "meaning": "육십",
+          "color": "text-gray-300"
+        }
+      ],
+      "example_sentence": "육십입니다. (Sixty.)",
+      "cloze_prompt": "___ 입니다. (Sixty)",
+      "cloze_answer": "육십"
+    },
+    {
+      "id": "w29719",
+      "korean": "팔십",
+      "english": "80",
+      "pos": "수",
+      "rank": 29719,
+      "complexity": "A",
+      "hanja": [
+        "八",
+        "十"
+      ],
+      "breakdown": [
+        {
+          "chunk": "팔십",
+          "type": "word",
+          "meaning": "팔십",
+          "color": "text-gray-300"
+        }
+      ],
+      "example_sentence": "팔십입니다. (80.)",
+      "cloze_prompt": "___ 입니다. (80)",
+      "cloze_answer": "팔십"
+    },
+    {
+      "id": "w34841",
+      "korean": "여덟",
+      "english": "Eight",
+      "pos": "수",
+      "rank": 34841,
+      "complexity": "A",
+      "hanja": [],
+      "breakdown": [
+        {
+          "chunk": "여덟",
+          "type": "word",
+          "meaning": "여덟",
+          "color": "text-gray-300"
+        }
+      ],
+      "example_sentence": "여덟입니다. (Eight.)",
+      "cloze_prompt": "___ 입니다. (Eight)",
+      "cloze_answer": "여덟"
+    },
+    {
+      "id": "w49265",
+      "korean": "아흔",
+      "english": "Ninety",
+      "pos": "수",
+      "rank": 49265,
+      "complexity": "A",
+      "hanja": [],
+      "breakdown": [
+        {
+          "chunk": "아흔",
+          "type": "word",
+          "meaning": "아흔",
+          "color": "text-gray-300"
+        }
+      ],
+      "example_sentence": "아흔입니다. (Ninety.)",
+      "cloze_prompt": "___ 입니다. (Ninety)",
+      "cloze_answer": "아흔"
+    },
+    {
+      "id": "w51771",
+      "korean": "이십",
+      "english": "Twenty",
+      "pos": "수",
+      "rank": 51771,
+      "complexity": "A",
+      "hanja": [
+        "二",
+        "十"
+      ],
+      "breakdown": [
+        {
+          "chunk": "이십",
+          "type": "word",
+          "meaning": "이십",
+          "color": "text-gray-300"
+        }
+      ],
+      "example_sentence": "이십입니다. (Twenty.)",
+      "cloze_prompt": "___ 입니다. (Twenty)",
+      "cloze_answer": "이십"
+    },
+    {
+      "id": "w52763",
+      "korean": "저곳",
+      "english": "That place over there",
+      "pos": "대",
+      "rank": 52763,
+      "complexity": "A",
+      "hanja": [],
+      "breakdown": [
+        {
+          "chunk": "저곳",
+          "type": "word",
+          "meaning": "저곳",
+          "color": "text-gray-300"
+        }
+      ],
+      "example_sentence": "저곳입니다. (That place over there.)",
+      "cloze_prompt": "___ 입니다. (That place over there)",
+      "cloze_answer": "저곳"
+    }
+  ],
+  "blueprint": [
+    "Tier 2 vocabulary (Complexity A, rank >500)",
+    "Extend your foundation with mid-frequency words",
+    "Mix with Tier 1 in Boss Mode for interleaving",
+    "Aim for 85%+ accuracy before moving to Tier 3"
+  ],
+  "mode": "pattern_recognition"
+}

@@ -1,0 +1,752 @@
+{
+  "id": "ch106",
+  "chapter": 106,
+  "title": "Tier C Batch 13",
+  "tier": 4,
+  "word_count": 30,
+  "cards": [
+    {
+      "id": "w1850",
+      "korean": "둘러싸다",
+      "english": "To surround.",
+      "pos": "동",
+      "rank": 1850,
+      "complexity": "C",
+      "hanja": [],
+      "breakdown": [
+        {
+          "chunk": "둘러싸",
+          "type": "stem",
+          "meaning": "word stem",
+          "color": "emerald"
+        },
+        {
+          "chunk": "다",
+          "type": "verb_ending",
+          "meaning": "verb ending",
+          "color": "emerald"
+        }
+      ],
+      "example_sentence": "둘러싸다입니다. (To surround..)",
+      "cloze_prompt": "___ 입니다. (To surround.)",
+      "cloze_answer": "둘러싸다"
+    },
+    {
+      "id": "w1854",
+      "korean": "민주화",
+      "english": "Democratization",
+      "pos": "명",
+      "rank": 1854,
+      "complexity": "C",
+      "hanja": [
+        "民",
+        "主",
+        "化"
+      ],
+      "breakdown": [
+        {
+          "chunk": "민주화",
+          "type": "word",
+          "meaning": "민주화",
+          "color": "text-gray-300"
+        }
+      ],
+      "example_sentence": "민주화입니다. (Democratization.)",
+      "cloze_prompt": "___ 입니다. (Democratization)",
+      "cloze_answer": "민주화"
+    },
+    {
+      "id": "w1855",
+      "korean": "보도",
+      "english": "news, report",
+      "pos": "명",
+      "rank": 1855,
+      "complexity": "C",
+      "hanja": [
+        "報",
+        "道"
+      ],
+      "breakdown": [
+        {
+          "chunk": "보도",
+          "type": "word",
+          "meaning": "보도",
+          "color": "text-gray-300"
+        }
+      ],
+      "example_sentence": "보도입니다. (news, report.)",
+      "cloze_prompt": "___ 입니다. (news, report)",
+      "cloze_answer": "보도"
+    },
+    {
+      "id": "w1856",
+      "korean": "살피다",
+      "english": "Take a good look at",
+      "pos": "동",
+      "rank": 1856,
+      "complexity": "C",
+      "hanja": [],
+      "breakdown": [
+        {
+          "chunk": "살피",
+          "type": "stem",
+          "meaning": "word stem",
+          "color": "emerald"
+        },
+        {
+          "chunk": "다",
+          "type": "verb_ending",
+          "meaning": "verb ending",
+          "color": "emerald"
+        }
+      ],
+      "example_sentence": "살피다입니다. (Take a good look at.)",
+      "cloze_prompt": "___ 입니다. (Take a good look at)",
+      "cloze_answer": "살피다"
+    },
+    {
+      "id": "w1864",
+      "korean": "거부하다",
+      "english": "Deny or reject or disapprove",
+      "pos": "동",
+      "rank": 1864,
+      "complexity": "C",
+      "hanja": [
+        "拒",
+        "否"
+      ],
+      "breakdown": [
+        {
+          "chunk": "거부하",
+          "type": "stem",
+          "meaning": "word stem",
+          "color": "emerald"
+        },
+        {
+          "chunk": "다",
+          "type": "verb_ending",
+          "meaning": "verb ending",
+          "color": "emerald"
+        }
+      ],
+      "example_sentence": "거부하다입니다. (Deny or reject or disapprove.)",
+      "cloze_prompt": "___ 입니다. (Deny or reject or disapprove)",
+      "cloze_answer": "거부하다"
+    },
+    {
+      "id": "w1870",
+      "korean": "실시",
+      "english": "execution, enforcement",
+      "pos": "명",
+      "rank": 1870,
+      "complexity": "C",
+      "hanja": [
+        "實",
+        "施"
+      ],
+      "breakdown": [
+        {
+          "chunk": "실시",
+          "type": "word",
+          "meaning": "실시",
+          "color": "text-gray-300"
+        }
+      ],
+      "example_sentence": "실시입니다. (execution, enforcement.)",
+      "cloze_prompt": "___ 입니다. (execution, enforcement)",
+      "cloze_answer": "실시"
+    },
+    {
+      "id": "w1871",
+      "korean": "운명",
+      "english": "fate, fortune",
+      "pos": "명",
+      "rank": 1871,
+      "complexity": "C",
+      "hanja": [
+        "運",
+        "命"
+      ],
+      "breakdown": [
+        {
+          "chunk": "운명",
+          "type": "word",
+          "meaning": "운명",
+          "color": "text-gray-300"
+        }
+      ],
+      "example_sentence": "운명입니다. (fate, fortune.)",
+      "cloze_prompt": "___ 입니다. (fate, fortune)",
+      "cloze_answer": "운명"
+    },
+    {
+      "id": "w1873",
+      "korean": "재정",
+      "english": "finances, economy",
+      "pos": "명",
+      "rank": 1873,
+      "complexity": "C",
+      "hanja": [
+        "財",
+        "政"
+      ],
+      "breakdown": [
+        {
+          "chunk": "재정",
+          "type": "word",
+          "meaning": "재정",
+          "color": "text-gray-300"
+        }
+      ],
+      "example_sentence": "재정입니다. (finances, economy.)",
+      "cloze_prompt": "___ 입니다. (finances, economy)",
+      "cloze_answer": "재정"
+    },
+    {
+      "id": "w1874",
+      "korean": "차라리",
+      "english": "rather, preferably",
+      "pos": "부",
+      "rank": 1874,
+      "complexity": "C",
+      "hanja": [],
+      "breakdown": [
+        {
+          "chunk": "차라리",
+          "type": "word",
+          "meaning": "차라리",
+          "color": "text-gray-300"
+        }
+      ],
+      "example_sentence": "차라리입니다. (rather, preferably.)",
+      "cloze_prompt": "___ 입니다. (rather, preferably)",
+      "cloze_answer": "차라리"
+    },
+    {
+      "id": "w1875",
+      "korean": "학자",
+      "english": "Scholar",
+      "pos": "명",
+      "rank": 1875,
+      "complexity": "C",
+      "hanja": [
+        "學",
+        "者"
+      ],
+      "breakdown": [
+        {
+          "chunk": "학자",
+          "type": "word",
+          "meaning": "학자",
+          "color": "text-gray-300"
+        }
+      ],
+      "example_sentence": "학자입니다. (Scholar.)",
+      "cloze_prompt": "___ 입니다. (Scholar)",
+      "cloze_answer": "학자"
+    },
+    {
+      "id": "w1878",
+      "korean": "대규모",
+      "english": "2. to be delicious",
+      "pos": "명",
+      "rank": 1878,
+      "complexity": "C",
+      "hanja": [
+        "大",
+        "規",
+        "模"
+      ],
+      "breakdown": [
+        {
+          "chunk": "대규모",
+          "type": "word",
+          "meaning": "대규모",
+          "color": "text-gray-300"
+        }
+      ],
+      "example_sentence": "대규모입니다. (2. to be delicious.)",
+      "cloze_prompt": "___ 입니다. (2. to be delicious)",
+      "cloze_answer": "대규모"
+    },
+    {
+      "id": "w1879",
+      "korean": "동",
+      "english": "the same",
+      "pos": "관",
+      "rank": 1879,
+      "complexity": "C",
+      "hanja": [
+        "同"
+      ],
+      "breakdown": [
+        {
+          "chunk": "동",
+          "type": "word",
+          "meaning": "동",
+          "color": "text-gray-300"
+        }
+      ],
+      "example_sentence": "동입니다. (the same.)",
+      "cloze_prompt": "___ 입니다. (the same)",
+      "cloze_answer": "동"
+    },
+    {
+      "id": "w1880",
+      "korean": "민간",
+      "english": "civil, private",
+      "pos": "명",
+      "rank": 1880,
+      "complexity": "C",
+      "hanja": [
+        "民",
+        "間"
+      ],
+      "breakdown": [
+        {
+          "chunk": "민간",
+          "type": "word",
+          "meaning": "민간",
+          "color": "text-gray-300"
+        }
+      ],
+      "example_sentence": "민간입니다. (civil, private.)",
+      "cloze_prompt": "___ 입니다. (civil, private)",
+      "cloze_answer": "민간"
+    },
+    {
+      "id": "w1881",
+      "korean": "법원",
+      "english": "Court of justice",
+      "pos": "명",
+      "rank": 1881,
+      "complexity": "C",
+      "hanja": [
+        "法",
+        "院"
+      ],
+      "breakdown": [
+        {
+          "chunk": "법원",
+          "type": "word",
+          "meaning": "법원",
+          "color": "text-gray-300"
+        }
+      ],
+      "example_sentence": "법원입니다. (Court of justice.)",
+      "cloze_prompt": "___ 입니다. (Court of justice)",
+      "cloze_answer": "법원"
+    },
+    {
+      "id": "w1883",
+      "korean": "사실상",
+      "english": "Actually, in truth",
+      "pos": "부",
+      "rank": 1883,
+      "complexity": "C",
+      "hanja": [
+        "事",
+        "實",
+        "上"
+      ],
+      "breakdown": [
+        {
+          "chunk": "사실상",
+          "type": "word",
+          "meaning": "사실상",
+          "color": "text-gray-300"
+        }
+      ],
+      "example_sentence": "사실상입니다. (Actually, in truth.)",
+      "cloze_prompt": "___ 입니다. (Actually, in truth)",
+      "cloze_answer": "사실상"
+    },
+    {
+      "id": "w1884",
+      "korean": "아끼다",
+      "english": "grudge, spare",
+      "pos": "동",
+      "rank": 1884,
+      "complexity": "C",
+      "hanja": [],
+      "breakdown": [
+        {
+          "chunk": "아끼",
+          "type": "stem",
+          "meaning": "word stem",
+          "color": "emerald"
+        },
+        {
+          "chunk": "다",
+          "type": "verb_ending",
+          "meaning": "verb ending",
+          "color": "emerald"
+        }
+      ],
+      "example_sentence": "아끼다입니다. (grudge, spare.)",
+      "cloze_prompt": "___ 입니다. (grudge, spare)",
+      "cloze_answer": "아끼다"
+    },
+    {
+      "id": "w1888",
+      "korean": "지대",
+      "english": "Zone, belt, district",
+      "pos": "명",
+      "rank": 1888,
+      "complexity": "C",
+      "hanja": [
+        "地",
+        "帶"
+      ],
+      "breakdown": [
+        {
+          "chunk": "지대",
+          "type": "word",
+          "meaning": "지대",
+          "color": "text-gray-300"
+        }
+      ],
+      "example_sentence": "지대입니다. (Zone, belt, district.)",
+      "cloze_prompt": "___ 입니다. (Zone, belt, district)",
+      "cloze_answer": "지대"
+    },
+    {
+      "id": "w1890",
+      "korean": "판단하다",
+      "english": "To make a conclusion",
+      "pos": "동",
+      "rank": 1890,
+      "complexity": "C",
+      "hanja": [
+        "判",
+        "斷"
+      ],
+      "breakdown": [
+        {
+          "chunk": "판단하",
+          "type": "stem",
+          "meaning": "word stem",
+          "color": "emerald"
+        },
+        {
+          "chunk": "다",
+          "type": "verb_ending",
+          "meaning": "verb ending",
+          "color": "emerald"
+        }
+      ],
+      "example_sentence": "판단하다입니다. (To make a conclusion.)",
+      "cloze_prompt": "___ 입니다. (To make a conclusion)",
+      "cloze_answer": "판단하다"
+    },
+    {
+      "id": "w1894",
+      "korean": "실천하다",
+      "english": "To practice, put in theory",
+      "pos": "동",
+      "rank": 1894,
+      "complexity": "C",
+      "hanja": [
+        "實",
+        "踐"
+      ],
+      "breakdown": [
+        {
+          "chunk": "실천하",
+          "type": "stem",
+          "meaning": "word stem",
+          "color": "emerald"
+        },
+        {
+          "chunk": "다",
+          "type": "verb_ending",
+          "meaning": "verb ending",
+          "color": "emerald"
+        }
+      ],
+      "example_sentence": "실천하다입니다. (To practice, put in theory.)",
+      "cloze_prompt": "___ 입니다. (To practice, put in theory)",
+      "cloze_answer": "실천하다"
+    },
+    {
+      "id": "w1898",
+      "korean": "용어",
+      "english": "Technical terminology",
+      "pos": "명",
+      "rank": 1898,
+      "complexity": "C",
+      "hanja": [
+        "用",
+        "語"
+      ],
+      "breakdown": [
+        {
+          "chunk": "용어",
+          "type": "word",
+          "meaning": "용어",
+          "color": "text-gray-300"
+        }
+      ],
+      "example_sentence": "용어입니다. (Technical terminology.)",
+      "cloze_prompt": "___ 입니다. (Technical terminology)",
+      "cloze_answer": "용어"
+    },
+    {
+      "id": "w1899",
+      "korean": "익히다",
+      "english": "to become proficient in something, Habituate oneself to",
+      "pos": "동",
+      "rank": 1899,
+      "complexity": "C",
+      "hanja": [],
+      "breakdown": [
+        {
+          "chunk": "익히",
+          "type": "stem",
+          "meaning": "word stem",
+          "color": "emerald"
+        },
+        {
+          "chunk": "다",
+          "type": "verb_ending",
+          "meaning": "verb ending",
+          "color": "emerald"
+        }
+      ],
+      "example_sentence": "익히다입니다. (to become proficient in something, Habituate oneself to.)",
+      "cloze_prompt": "___ 입니다. (to become proficient in something, Habituate oneself to)",
+      "cloze_answer": "익히다"
+    },
+    {
+      "id": "w1902",
+      "korean": "지위",
+      "english": "Position, status",
+      "pos": "명",
+      "rank": 1902,
+      "complexity": "C",
+      "hanja": [
+        "地",
+        "位"
+      ],
+      "breakdown": [
+        {
+          "chunk": "지위",
+          "type": "word",
+          "meaning": "지위",
+          "color": "text-gray-300"
+        }
+      ],
+      "example_sentence": "지위입니다. (Position, status.)",
+      "cloze_prompt": "___ 입니다. (Position, status)",
+      "cloze_answer": "지위"
+    },
+    {
+      "id": "w1903",
+      "korean": "풍부하다",
+      "english": "To be abundant, copious, plentiful",
+      "pos": "형",
+      "rank": 1903,
+      "complexity": "C",
+      "hanja": [
+        "豊",
+        "富"
+      ],
+      "breakdown": [
+        {
+          "chunk": "풍부하",
+          "type": "stem",
+          "meaning": "word stem",
+          "color": "emerald"
+        },
+        {
+          "chunk": "다",
+          "type": "verb_ending",
+          "meaning": "verb ending",
+          "color": "emerald"
+        }
+      ],
+      "example_sentence": "풍부하다입니다. (To be abundant, copious, plentiful.)",
+      "cloze_prompt": "___ 입니다. (To be abundant, copious, plentiful)",
+      "cloze_answer": "풍부하다"
+    },
+    {
+      "id": "w1907",
+      "korean": "식량",
+      "english": "food, provisions",
+      "pos": "명",
+      "rank": 1907,
+      "complexity": "C",
+      "hanja": [
+        "食",
+        "糧"
+      ],
+      "breakdown": [
+        {
+          "chunk": "식량",
+          "type": "word",
+          "meaning": "식량",
+          "color": "text-gray-300"
+        }
+      ],
+      "example_sentence": "식량입니다. (food, provisions.)",
+      "cloze_prompt": "___ 입니다. (food, provisions)",
+      "cloze_answer": "식량"
+    },
+    {
+      "id": "w1908",
+      "korean": "실험",
+      "english": "An experiment, test",
+      "pos": "명",
+      "rank": 1908,
+      "complexity": "C",
+      "hanja": [
+        "實",
+        "驗"
+      ],
+      "breakdown": [
+        {
+          "chunk": "실험",
+          "type": "word",
+          "meaning": "실험",
+          "color": "text-gray-300"
+        }
+      ],
+      "example_sentence": "실험입니다. (An experiment, test.)",
+      "cloze_prompt": "___ 입니다. (An experiment, test)",
+      "cloze_answer": "실험"
+    },
+    {
+      "id": "w1909",
+      "korean": "용기",
+      "english": "Bravery",
+      "pos": "명",
+      "rank": 1909,
+      "complexity": "C",
+      "hanja": [
+        "勇",
+        "氣"
+      ],
+      "breakdown": [
+        {
+          "chunk": "용기",
+          "type": "word",
+          "meaning": "용기",
+          "color": "text-gray-300"
+        }
+      ],
+      "example_sentence": "용기입니다. (Bravery.)",
+      "cloze_prompt": "___ 입니다. (Bravery)",
+      "cloze_answer": "용기"
+    },
+    {
+      "id": "w1914",
+      "korean": "핵",
+      "english": "A nucleus, core",
+      "pos": "명",
+      "rank": 1914,
+      "complexity": "C",
+      "hanja": [
+        "核"
+      ],
+      "breakdown": [
+        {
+          "chunk": "핵",
+          "type": "word",
+          "meaning": "핵",
+          "color": "text-gray-300"
+        }
+      ],
+      "example_sentence": "핵입니다. (A nucleus, core.)",
+      "cloze_prompt": "___ 입니다. (A nucleus, core)",
+      "cloze_answer": "핵"
+    },
+    {
+      "id": "w1920",
+      "korean": "상당하다",
+      "english": "Be proper, suitable",
+      "pos": "형",
+      "rank": 1920,
+      "complexity": "C",
+      "hanja": [
+        "相",
+        "當"
+      ],
+      "breakdown": [
+        {
+          "chunk": "상당하",
+          "type": "stem",
+          "meaning": "word stem",
+          "color": "emerald"
+        },
+        {
+          "chunk": "다",
+          "type": "verb_ending",
+          "meaning": "verb ending",
+          "color": "emerald"
+        }
+      ],
+      "example_sentence": "상당하다입니다. (Be proper, suitable.)",
+      "cloze_prompt": "___ 입니다. (Be proper, suitable)",
+      "cloze_answer": "상당하다"
+    },
+    {
+      "id": "w1922",
+      "korean": "수석",
+      "english": "The top seat",
+      "pos": "명",
+      "rank": 1922,
+      "complexity": "C",
+      "hanja": [
+        "首",
+        "席"
+      ],
+      "breakdown": [
+        {
+          "chunk": "수석",
+          "type": "word",
+          "meaning": "수석",
+          "color": "text-gray-300"
+        }
+      ],
+      "example_sentence": "수석입니다. (The top seat.)",
+      "cloze_prompt": "___ 입니다. (The top seat)",
+      "cloze_answer": "수석"
+    },
+    {
+      "id": "w1930",
+      "korean": "적절하다",
+      "english": "Appropriateness",
+      "pos": "형",
+      "rank": 1930,
+      "complexity": "C",
+      "hanja": [
+        "適",
+        "切"
+      ],
+      "breakdown": [
+        {
+          "chunk": "적절하",
+          "type": "stem",
+          "meaning": "word stem",
+          "color": "emerald"
+        },
+        {
+          "chunk": "다",
+          "type": "verb_ending",
+          "meaning": "verb ending",
+          "color": "emerald"
+        }
+      ],
+      "example_sentence": "적절하다입니다. (Appropriateness.)",
+      "cloze_prompt": "___ 입니다. (Appropriateness)",
+      "cloze_answer": "적절하다"
+    }
+  ],
+  "blueprint": [
+    "Tier 4 vocabulary (Complexity C)",
+    "Advanced and specialized vocabulary",
+    "Build comprehensive lexical coverage",
+    "Use for context-rich reading practice"
+  ],
+  "mode": "pattern_recognition"
+}
